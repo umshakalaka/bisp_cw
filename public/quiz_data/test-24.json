@@ -1,0 +1,1020 @@
+{
+  "testNumber": "24",
+  "testUrl": " /comprehension-oral-test-24/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q1.mp3",
+      "correctAnswer": "C",
+      "transcript": "Ah, j'aimerais ouvrir ce collier. C'est un cadeau. B, je n'arrive pas à écrire le courrier pour le directeur. C, je voudrais envoyer cette lettre, s'il vous plaît. D, le facteur est passé. Tu vas chercher le courrier ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q2.mp3",
+      "correctAnswer": "D",
+      "transcript": "Regardez il mange deux. A, Malin, c'est libre ici. B, Malin, je peux ma soeur ? C, Malin, où est votre bien ? D, Malin, vous voulez la place ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q3.mp3",
+      "correctAnswer": "A",
+      "transcript": "Un j'y te crois. Un ? Je vais rendre mon livre. Attends-moi. Mais... J'ai besoin d'un nouveau pull. Entrons ici. C. Le restaurant est encore ouvert. Viens avec moi. D. C'est vraiment trop lourd. Appel un taxi.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q4.mp3",
+      "correctAnswer": "A",
+      "transcript": "Regardez l'image 4. A, il est interdit de courir. B, le temps en camp est fermé. C, mais il va te remberner de bas. D, vous devez sortir de l'eau.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q5.mp3",
+      "correctAnswer": "A",
+      "transcript": "Qu'est-ce que tu as 5 ? Est-ce que tu peux m'oprêter ce livre, s'il te plaît ? Ah ! Bien sûr ! S'il te plaît ? B. Oui ! Tu aimes cette musique ? C'est pas de problème. Qui vient ? Tu vas à la bibliothèque ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q6.mp3",
+      "correctAnswer": "B",
+      "transcript": "Tu viens aussi Nema avec moi ? Ah ! Bonne journée, à ce soir ! B, c'est une bonne idée ! C'est, merci de ta visite ! D, oui, ça va bien !",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q7.mp3",
+      "correctAnswer": "A",
+      "transcript": "Question 7 Je vais au concert de Zaz au francophonie de Montréal. Qu'est-ce que tu penses de cet artiste? Ah! J'aime beaucoup ces chansons. B. Je préfère les petites salles. C. Je sais jouer de la guitare. T. Je te remercie de l'invitation.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q8.mp3",
+      "correctAnswer": "A",
+      "transcript": "Question 8 C'est Drick, où a lieu la fête d'anniversaire d'amède ? A Chez ses parents B Il a 23 ans C Il y a 30 personnes D Le 12 janvier",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q9.mp3",
+      "correctAnswer": "A",
+      "transcript": "Question 9. Qui s'occupe d'acheter les fleurs pour l'anniversaire de Marina ? Ah. Eh bien, je crois que c'est vous. B. Non, occupe-toi des invités plutôt. C'est. Non, pas maintenant, j'ai pas le temps. D. Très bien. Non, c'est une très bonne idée.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-24_q10.mp3",
+      "correctAnswer": "C",
+      "transcript": "question 10 Allô bonjour je voudrais parler à madame Fajais s'il vous plaît Je suis désolé madame Fajais est d'absente toute la matinée As-ut, c'est en béton Ah Parler après le bipselore B patienter un instant C rappeler après 14 heures RG A Ah",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a acheté des objets originaux."
+        },
+        {
+          "option": "B",
+          "text": "Elle a appris des recettes locales."
+        },
+        {
+          "option": "C",
+          "text": "Elle a réalisé un projet artistique.."
+        },
+        {
+          "option": "D",
+          "text": "Elle s’est fait de nouveaux amis."
+        }
+      ],
+      "audioFile": "test-24_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Alors Karine, c'était bien ton voyage ? Oui, c'était génial. J'ai rencontré des gens très sympas. Je me suis promenée dans des paysages magnifiques. J'ai mangé des spécialités étonnantes. Mais surtout, j'ai réalisé un reportage photo dans un très beau marché au Pérou. C'était la première fois. Je suis fier d'avoir été si créative. Et d'ailleurs, je vais bientôt faire une exposition. Tu viendras avec plaisir. Question 11. Pour Karine, qu'est-ce qui a été le plus important dans son voyage ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir une bonne mémoire."
+        },
+        {
+          "option": "B",
+          "text": "Être ouvert aux autres."
+        },
+        {
+          "option": "C",
+          "text": "Parler plusieurs langues."
+        },
+        {
+          "option": "D",
+          "text": "Posséder une bonne culture."
+        }
+      ],
+      "audioFile": "test-24_q12.mp3",
+      "correctAnswer": "B",
+      "transcript": "La première qualité pour être un bon vide interprète, je dirais que c'est la curiosité. La deuxième qualité, c'est de savoir écouter son public. Mais le plus important, c'est qu'il faut aimer les gens. J'ai de très bon souvenirs de personnes, par exemple, de Canadiens à l'Opera de Paris, qui sont revenus le lendemain pour me faire la surprise et m'offrir du sirodérable. J'ai trouvé cela très gentil. Qu'est-ce qu'il en dose ? Selon cet intervenante, qu'est-ce qui est essentiel pour être un bon guide interprète ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De leur voyage en Angleterre."
+        },
+        {
+          "option": "B",
+          "text": "Des résultats des examens."
+        },
+        {
+          "option": "C",
+          "text": "Du cout de la vie en ville."
+        },
+        {
+          "option": "D",
+          "text": "D’un séjour linguistique."
+        }
+      ],
+      "audioFile": "test-24_q13.mp3",
+      "correctAnswer": "D",
+      "transcript": "Maintenant que les examens universitaires sont fini, qu'est-ce que tu vas faire ? Je voudrais faire un stage de l'anguele espagnol pendant un mois. Bonne idée ! J'en ai fait un l'année dernière en Argentine. C'était super ! Je ne veux pas aller si loin, je pense plutôt à l'Estan. Tu devrais aller dans le sud, à Seville. C'est une ville magnifique. Pourquoi pas ? Mais j'ai un petit budget. Je dois avoir si je peux trouver un logement pas trop cher. Qu'est-ce qu'on traîne ? De quoi part le site de personne ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elle interdit à sa fille d’en manger."
+        },
+        {
+          "option": "B",
+          "text": "Parce qu’elle déteste les sucreries."
+        },
+        {
+          "option": "C",
+          "text": "Parce que sa fille a un problème de poids."
+        },
+        {
+          "option": "D",
+          "text": "Parce qu’il en reste encore chez elles."
+        }
+      ],
+      "audioFile": "test-24_q14.mp3",
+      "correctAnswer": "D",
+      "transcript": "Tu m'achètes, c'est bon, brun ? Ce sont mes préférés. Non, il y en a encore à la maison. Ah bon ? Lesquels ? Ce que ta grand-mère t'a donné. Ah oui, c'est vrai. Mais ils ne sont pas aussi bons et cela sont census. Qu'est-ce qui en 14 ? Pourquoi la mère refistante d'acheter des bonbons ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La création d’un réseau de médiateurs."
+        },
+        {
+          "option": "B",
+          "text": "Le financement nécessaire aux médiateurs."
+        },
+        {
+          "option": "C",
+          "text": "Le partage d’expérience entre médiateurs."
+        },
+        {
+          "option": "D",
+          "text": "Le rôle des médiateurs en milieu scolaire."
+        }
+      ],
+      "audioFile": "test-24_q15.mp3",
+      "correctAnswer": "D",
+      "transcript": "Votre association génération médiataire réunit en cette fin de semaine près de 150 jeunes médiateurs à la Grande-Arche de l'Ade de France. Ils sont au collégien, lycéen ou étudiant mais qu'est-ce qu'un médiateur ? A quoi faire-t-il dans un collège lycé ? C'est un jeune qui a suivi une formation particulière. Il est ensuite au service de ces camarades dont son établissement. Il peut intervenir si c'est camarade le lui demande. Ou bien il propose lui-même son aide quand il y a des copains qui sont en conflit, qui connaissent une rivalité. Souvent le médiateur va pouvoir intervenir avant que le conflit ne se metta des généries et à se transformer en violence. Question 15 Quelle est le sujet de cet interview ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les conducteurs qui Klaxonnent au feu rouge."
+        },
+        {
+          "option": "B",
+          "text": "Les motards qui s’amusent sur le parking."
+        },
+        {
+          "option": "C",
+          "text": "Les ouvriers qui travaillent sur l’autoroute."
+        },
+        {
+          "option": "D",
+          "text": "Les véhiculent qui circulent près de chez lui."
+        }
+      ],
+      "audioFile": "test-24_q16.mp3",
+      "correctAnswer": "D",
+      "transcript": "Le bruit est aussi une source de fatigue et de tension. Moi, le bruit, je dois me dire absolument. J'arrive à un âge où on a peut-être besoin de moins de sommeil. Mais il est évident que, en bord d'huile de couleur perter, je ne rive pas à supporter ce niveau solaire qui est permanent. En trop, il faut aussi ne pas oublier que, même si l'intensité routière diminue en nuie, on est réveillé par des bruits exceptionnels, une moto pétaradente qui passe, ou une voiture qui passe à 200 à l'heure, son boulot à perterrique, c'est ce qu'on constate régulièrement. Qu'est-ce qui en seise ? Qu'est-ce qui empêche cette tomme de dormir ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La découverte des palais de l’empereur."
+        },
+        {
+          "option": "B",
+          "text": "L’élargissement de Paris à ses environs."
+        },
+        {
+          "option": "C",
+          "text": "Les lieux qui ont changé sous Napoléon."
+        },
+        {
+          "option": "D",
+          "text": "Les traces des batailles napoléoniennes."
+        }
+      ],
+      "audioFile": "test-24_q17.mp3",
+      "correctAnswer": "C",
+      "transcript": "Amiditor, voici une idée de lecture originale. Les éditions pari-grammes ont publié un ouvrage intitulé Paris et ses alentours au temps de Napoléon. Histoire de nous faire découvrir les lieux qui ont compté au cours de cette période, mais aussi les principaux travaux, les constructions les plus emblématiques et les transformations les plus remarquables voulu par Napoléon car quand il n'est pas à la guerre, il nourrit de grands dessins pour la capitale. La chrion, la colonne Vendôme... Question 17. Quel est le sujet du livre ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’état de la recherche mondiale sur le cancer."
+        },
+        {
+          "option": "B",
+          "text": "L’élargissement des ministres européens de l’écologie."
+        },
+        {
+          "option": "C",
+          "text": "La lutte contre le réchauffement climatique en Asie."
+        },
+        {
+          "option": "D",
+          "text": "Un reportage sur les lieux d’un tremblement de terre."
+        }
+      ],
+      "audioFile": "test-24_q18.mp3",
+      "correctAnswer": "D",
+      "transcript": "Disapprent à Gaspé, merci d'être afin d'Halla, à l'Azure du monde. En commence par les titres de l'actualité de ce jeu dit. Comme y'a le premier titre, c'est le tremblement de taille en Asie. La communauté dans la Chèvane se mobilise pour aider la population. Le reportage de le trembleuillé spécial dans l'Azure est ça. À votre avoir, les premiers ministres des provinces et me rendent justement les conséquences de réchauffement climatiques. En fin, cinq dix soirs, en lieu des conseils gèrent, simultanément dans cinq ans de ville du monde, afin de récolter des fonds pour lutter contre les cancers. Question 18. Que sera le premier sujet développé au cours de ce jour dans la formation d'Alefanie ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les accidents sont importants."
+        },
+        {
+          "option": "B",
+          "text": "Les arrêts sont interdits."
+        },
+        {
+          "option": "C",
+          "text": "Les départs sont nombreux."
+        },
+        {
+          "option": "D",
+          "text": "Les embouteillages sont finis."
+        }
+      ],
+      "audioFile": "test-24_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour à tous, voici des informations sur la circulation et les premiers problèmes sur les hautes de France. Pour le premier muquette des vacances scolaires, il y a beaucoup de monde sur les hautes, donc faites très attention quand vous êtes en voiture. Et n'oubliez pas de vous arrêter toutes les deux heures pour faire une pause. Question 19 Quelle information de Jean Álste de la Commission tatalée",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’apprendre une langue."
+        },
+        {
+          "option": "B",
+          "text": "D’arrêter des études."
+        },
+        {
+          "option": "C",
+          "text": "De partir à l’étranger."
+        },
+        {
+          "option": "D",
+          "text": "De rencontrer du monde."
+        }
+      ],
+      "audioFile": "test-24_q20.mp3",
+      "correctAnswer": "C",
+      "transcript": "Délaine Carrère d'Encos, votre article nous informe du danger qui menace l'existence et le développement des lycées françaises de l'étranger. Oui, ce lycée était payant. Ils sont devenus gratuites en 2007. Cette décision, ou des pargénieuses, se retourne finalement contre l'élicée, car les entreprises qui t'aillènent ne le préprennent plus. C'est l'état seul qui soutient les lycées. Donc, quand cela deviendra trop lourd pour l'État, il risque de vouloir en faire mes certains. Qu'est-ce qu'il y en vint ? Pour Elaine Carrère d'Encos, quels sont les problèmes de lycée français de l'étranger ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Interviewer un réalisateur."
+        },
+        {
+          "option": "B",
+          "text": "Participer à un festival."
+        },
+        {
+          "option": "C",
+          "text": "Tourner un film."
+        },
+        {
+          "option": "D",
+          "text": "Visiter des studios de cinéma."
+        }
+      ],
+      "audioFile": "test-24_q21.mp3",
+      "correctAnswer": "C",
+      "transcript": "Regisse solivaires, bonjour ! Bonjour, Bonjour Féck ! Regisse, vous lancez une aventure, enfin vous, lisez dans une aventure assez incroyable, qui est de participer à la réalisation d'un film, un film avec un réalisateur professionnel, avec des professionnels du cinéma, et il s'appelle François Chayou. Oui, à l'opposition du Festival de L'Ufron. J'ai rencontré François, je dis que je voulais faire un film. Quel est le projet de Regisse Oliver S et de ses élèves ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il est ironique."
+        },
+        {
+          "option": "B",
+          "text": "Il est favorable."
+        },
+        {
+          "option": "C",
+          "text": "Il est plein d’espoir."
+        },
+        {
+          "option": "D",
+          "text": "Il est méprisant."
+        }
+      ],
+      "audioFile": "test-24_q22.mp3",
+      "correctAnswer": "A",
+      "transcript": "Monsieur Morales, vous êtes donc secrétaire de la Fédération syndicale des travailleurs de l'alimentation de la gros industrie et industrie similaire. Comment jugez-vous les rapports entre votre organisation syndicale et les patrons ? Dans le cadre des discussions avec les partenaires sociaux, l'organisation patronale nous a récemment proposé à titre expérimental un système de résolution alternative des conflits. Ce système prévoit la formation par le patronat de médiateurs soi disant indépendant et permettrait, je cite le représentant, d'intervenir en amont des conflits sociaux pour éviter le recours lent et coûteux aux inspections du travail et au tribunaux. Quel belle initiative ! Mais une question me taraude. Comment peut-on prétendre être à la fois juges et partis ? Question 22. Comment cet individu reçoit-il la proposition patronale ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour lui annoncer le rejet de sa proposition."
+        },
+        {
+          "option": "B",
+          "text": "Pour lui confirmer un rendez-vous de travail."
+        },
+        {
+          "option": "C",
+          "text": "Pour lui demander des documents supplémentaires."
+        },
+        {
+          "option": "D",
+          "text": "Pour lui fixer un entretien d’embauche."
+        }
+      ],
+      "audioFile": "test-24_q23.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour, monsieur Nougat. Madame le Faire de la direction des ressources humaines de la société AGPRO. Je vous appelle au sujet de votre candidature pour le poste de graphiste. Votre CV a été pressélectionné par la directrice des ressources humaines. Si ce poste vous intéresse toujours, nous aimerions vous rencontrer dans les prochains jours. Merci de me rappeler au 01 25 38 67 54. Au revoir. Question 23. Pourquoi Madame le Faire a-t-elle appelé Monsieur Nougat ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour conserver le poisson."
+        },
+        {
+          "option": "B",
+          "text": "Pour ranger leur matériel."
+        },
+        {
+          "option": "C",
+          "text": "Pour se réchauffer."
+        },
+        {
+          "option": "D",
+          "text": "Pour se reposer."
+        }
+      ],
+      "audioFile": "test-24_q24.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dis-moi, Paul, c'est quoi la pêche blanche au Québec? On l'appelle blanche parce qu'on pèse l'hiver à la ligne en creusant des trous dans la glace des lacs et des guillères gelées. Mais vous, vous devez geler à attendre le poisson sans bouger. Non, car chaque pêcheur se protège du froid en installant une cabane en roi au-dessus des trous. C'est une pêche d'altérieure. On voit quelque sorte. En tout cas, le poisson est bien frais. Question 24. Où est la pêcheur utilisée du cabane?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’impact financier de la pollution sur les citoyens."
+        },
+        {
+          "option": "B",
+          "text": "L’ordonnance autoritaire de la Cour européenne."
+        },
+        {
+          "option": "C",
+          "text": "Le coût de l’assainissement de l’eau par les industriels."
+        },
+        {
+          "option": "D",
+          "text": "Les retombées du pacte écologique sur la production."
+        }
+      ],
+      "audioFile": "test-24_q25.mp3",
+      "correctAnswer": "A",
+      "transcript": "La Commission de Bruxelles a décidé de poursuivre la France devant la Cour européenne de Justice pour n'avoir pas débarrassé les obroutons des nitrates qui les polluent. Le montant de la mande réclamé est déjà fixé, 28 millions d'euros. Reste le citoyen consommateur, il sera peut-être l'acteur du dénouement de ce drame arturien. Accéptoratie l'encore longtemps, à l'heure du consensus autour du Pâque écologique, de subventionner l'agriculture industrielle une fois, de payer une deuxième fois pour éliminer les pollutions qu'elle laisse dans ses sillons et de passer à la caisse une troisième fois pour acheter plus cher des produits aussi vitaux que l'eau du robinet parce qu'elle n'est pas plus vape, centraînement massif. Qu'est-ce qu'il y en vingt-cinq ? Que dénonce le journaliste ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il faut obtenir l’accord de la famille."
+        },
+        {
+          "option": "B",
+          "text": "Il faut prouver la nécessité de la démarche."
+        },
+        {
+          "option": "C",
+          "text": "Il y’a de nombreux documents à l’assemblée."
+        },
+        {
+          "option": "D",
+          "text": "Il y’a des frais de procédures élevés."
+        }
+      ],
+      "audioFile": "test-24_q26.mp3",
+      "correctAnswer": "B",
+      "transcript": "Le prénom que vos parents vous ont donné vos rebuts, vous pouvez en changer, mais ce n'est pas une simple formalité. Il faut obligatoirement faire appel à un avocat qui dépose le dossier auprès du tribunal de grand instance du lieu de naissance ou du domicile du demandeur. La principale difficulté, comme le souligne maître David Bachelard, est de parvenir à convaincre les juges du bien-fondé de sa requête. On peut changer de prénom à condition de justifier d'un intérêt légitime. La franchisation par exemple, mais ça peut être également des personnes qui souhaitent mettre en adéquation, leur prénom avec leur conviction religieuse, et puis il y a des cas beaucoup plus atypiques. Une personne qui souffre de son prénom parce qu'il a un caractère quelque peu ridicule qui rencontre des difficultés ? Pourquoi changer de prénom peut-il s'avérer difficile ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un tour de la capitale en bus découvert."
+        },
+        {
+          "option": "B",
+          "text": "Un parcours à pied long des quais."
+        },
+        {
+          "option": "C",
+          "text": "Une visite guidée du musée du Louvre."
+        },
+        {
+          "option": "D",
+          "text": "Une croisière promenade sur la Seine."
+        }
+      ],
+      "audioFile": "test-24_q27.mp3",
+      "correctAnswer": "D",
+      "transcript": "Mesdames et Messieurs, bienvenue sur le bateau de la société Satime au service de notre chien. Après, on va bien. Nous allons découvrir ensemble Paris au Gré de la Saine, et comme un mieux capit, ou dans le tocar. Voici votre enfant, le disant de ce que nous avons longu chez des pieds et passés si de nous nous repions. Nous nous arrêtions de rendre notre date de Paris et nous avons dû nous édorser. Enfin, nous arrivons au Troc-Adebe. Pour vous remettre tous ces émotions, un déjeuner épris ici même à 12 autres. Un plus bien d'avoir reprends à 13 autres, pour vous conduire à votre tel. C'est un très agréable moment en le recommandant. Qu'est-ce qu'il y en a de celle ? Qu'est-ce qu'il y a de la vie de votre histoire ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La répartition des taches dans le service."
+        },
+        {
+          "option": "B",
+          "text": "Le manque d’expérience de l’équipe."
+        },
+        {
+          "option": "C",
+          "text": "Le retard pris dans la réalisation d’un projet."
+        },
+        {
+          "option": "D",
+          "text": "Les désaccords entre employeur et employés."
+        }
+      ],
+      "audioFile": "test-24_q28.mp3",
+      "correctAnswer": "A",
+      "transcript": "Je pense que le chef de département a raison. Il faudrait modifier la façon dont nous fonctionnais et redéfinir clairement les missions de chacun. Oui, je suis d'accord. D'autant que nous avons eu des incompréhensions entre nous ces derniers temps. D'après moi, elles sont directement liées aux fêtes que personne ne s'est précisément ou comment son rôle et surtout où il s'arrête dans le projet. Tout à fait d'accord. Moi-même, je suis un peu perdu. Si tout le monde essaie de tout faire, on ne sera jamais d'accord au sein de ce service. Sans compter que ça ne nous fait pas gagner de temps. Bien. Alors, mettons ça à l'ordre de la réunion d'équipe de demain ? Question 28. Quelle est l'objet de la discussion ? Question 28. Quelle est l'objet de la discussion ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Annoncer la diffusion exceptionnelle, en direct, d’un festival de musique."
+        },
+        {
+          "option": "B",
+          "text": "Dire pourquoi des journalistes et des techniciens ont cessé le travail."
+        },
+        {
+          "option": "C",
+          "text": "Expliquer pourquoi on attend de la musique au lieu des programmes habituels."
+        },
+        {
+          "option": "D",
+          "text": "Rappeler les changements de programme dus à la nouvelle grille horaire."
+        }
+      ],
+      "audioFile": "test-24_q29.mp3",
+      "correctAnswer": "C",
+      "transcript": "Nous informons nos auditeurs qu'un raison d'un arrêt de travail observé par certaines catégories de personnel, l'ensemble de nos journaux et de nos émissions de la journée sera remplacée par un programme musical continu. Deux bulletins d'information assurés par des personnels n'engrivistes seront diffusés à 13 heures et à 20 heures. Nous prions nos auditeurs de nous excuser de cette situation. C'était un communiqué de la direction de la station. Quel est le but de se communiquer ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aide à lutter efficacement contre la tristesse."
+        },
+        {
+          "option": "B",
+          "text": "Il est indispensable pour l’activité de notre cerveau."
+        },
+        {
+          "option": "C",
+          "text": "Il montre les progrès dans l’apprentissage des émotions."
+        },
+        {
+          "option": "D",
+          "text": "Il permet d’entrer en relation avec les autres."
+        }
+      ],
+      "audioFile": "test-24_q30.mp3",
+      "correctAnswer": "D",
+      "transcript": "Avoir un beau sourire est un atout majeur de notre bien-être et un élément important dans notre relation avec les autres. Nous en parlons avec le docteur Frank Amoyel, ton jour. Bonjour, comment on d'abord définiriez-vous le sourire ? C'est un atout extraordinaire qui produit une grande confiance qui attire le regard des autres. En plus, il participe à leur relation sociale. Vous savez, un sourire heureux nous rend heureux, un sourire triste et nous rend triste. Et toutes ces expressions de visage finalement pénènent notre inconscient et c'est notre cerveau qu'il est décode. Ce qu'il faut savoir aussi, c'est que le sourire il est inné, il est déterminé génétiquement. Qu'est-ce qui ont 30 ? Qui est le rôle du sourire d'après ce docteur ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ce sont surtout ses adversaires qui s’expriment."
+        },
+        {
+          "option": "B",
+          "text": "Les médias consacrent trop de temps au sujet."
+        },
+        {
+          "option": "C",
+          "text": "On met rarement en avant tous les domaines concernés."
+        },
+        {
+          "option": "D",
+          "text": "Sa définition exacte reste encore à établir."
+        }
+      ],
+      "audioFile": "test-24_q31.mp3",
+      "correctAnswer": "C",
+      "transcript": "Et une utile d'aller chercher plus loin pour en entendre parler, télévision, internet, radio, magazine sont envahies de messages prononçant les bienfaits du développement durable, des émissions d'information aux messages publicitaires, des entreprises qui, à les écouter, sont toutes devenues responsables, le développement durable et selon la définition proposée en 1987 par la Commission mondiale sur l'environnement et le développement, un développement qui répond au besoin des générations du présent sans compremaître la capacité des générations futures à répondre aux l'heure. Le développement durable repose sur trois piliers, environnemental, social et économique, qui devrait être étroitement lié. Or, bien souvent, seule la dimension écologique est évoquée au détriment de la spéciale économique. Question 31. Selon ce journaliste, qu'est-ce qui pose problème dans la façon dont le développement durable est présenté ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’absence de formes d’altruisme."
+        },
+        {
+          "option": "B",
+          "text": "La place accordée à l’apparence."
+        },
+        {
+          "option": "C",
+          "text": "La superficialité des relations."
+        },
+        {
+          "option": "D",
+          "text": "Le manque d’estime de soi."
+        }
+      ],
+      "audioFile": "test-24_q32.mp3",
+      "correctAnswer": "D",
+      "transcript": "Je me suis rendu compte que nous visions dans un monde où nous autorisons pas à être nous-mêmes, à nous écouter, à nous respecter. Et c'est surtout cette manière dont nous sommes pris par une forme d'auto-exploitation qui en même temps de gens jusqu'à l'épuisement, jusqu'au Burnout qui m'adonne et envie de dire juste sauver votre peau de venée narcissique. Et je crois qu'en fait être narcissique, c'est pouvoir s'écouter, se rencontrer, se respecter. Et je crois que ça c'est vraiment aujourd'hui crucial. Question propre de... Que déplorce étonne à propos des individus dans le monde actuel.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour accélérer la rénovation d’anciennes constructions."
+        },
+        {
+          "option": "B",
+          "text": "Pour comparer les styles des maisons nord-américaines."
+        },
+        {
+          "option": "C",
+          "text": "Pour conserver la trace du patrimoine architectural."
+        },
+        {
+          "option": "D",
+          "text": "Pour dénoncer la dégradation des logements urbains."
+        }
+      ],
+      "audioFile": "test-24_q33.mp3",
+      "correctAnswer": "C",
+      "transcript": "Quand vous rentrez de Chicago, vous font des débats évitages Montréal. Vous savez, quand je suis revenu de Chicago, puis t'es là, pendant les quelques années, à prendre des photographies, des bâtiments puis à Grays. Ah, Montréal ? Oui, parce que je trouvais ça formidable et ça a délibuté. C'était une façon de marquer chaque quartier de Montréal. Alors, je fais de ça avec un photographe très bien. Et puis, quand le CETR dansent, par exemple, un écovant, on a dit, mais pourquoi se pesait dans cet bâtiment ? C'est de fait juste en ralent de démolir, comme ça partout. Alors finalement, la compréhition, il fallait vraiment s'occuper des sains. C'est surtout que je venais de Chicago et puis tu l'avis, au-dessus des trois sites sanitisés peu partout. Et il y avait peut-être un bâtiment qui est resté debout, un bâtiment de victoria. Et puis, tout était à 20 et ça était le périoc, faire os. Qu'est-ce qui en 33 ? Dans quel but a été fait sur Repartage Photo ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La mauvaise qualité de l’alimentation."
+        },
+        {
+          "option": "B",
+          "text": "L’absence de protection du consommateur."
+        },
+        {
+          "option": "C",
+          "text": "Le manque d’esprit critique des médias."
+        },
+        {
+          "option": "D",
+          "text": "Le peu de fiabilité des travaux scientifiques."
+        }
+      ],
+      "audioFile": "test-24_q34.mp3",
+      "correctAnswer": "C",
+      "transcript": "Plus chère, plus fragile, pas meilleur en goût les produits bio ? Oui parfois. Mais elle amalbouffe à bimbe l'environnement et la santé. Il faut savoir ce que l'on veut continuer vers le chaos ou sauver l'espoir. Qu'elle passe si il faut avoir pour subir à longueur de temps les inépsil de médias ? Chaque fois qu'une étude scientifique révèle que les aliments bio ne sont pas meilleures que les aliments non bio, la presse gète dessus. Comme si un tabout tombé, comme si une vérité fracassante venait enfin dénoncer une attox induisant le consommateur en erreur. Là, il se retrouve à la 1 des journaux. Ça y est, on les tient, le bio s'est du flan. Question 34. Que dénonces cette personne ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La difficulté d’ouvrir des lieux de fêtes dans l’espace urbain."
+        },
+        {
+          "option": "B",
+          "text": "La perte d’emplois liée à la disparition des cafés."
+        },
+        {
+          "option": "C",
+          "text": "Les politiques publiques dans le secteur culturel."
+        },
+        {
+          "option": "D",
+          "text": "Les réglementations économiques de l’hôtellerie-restauration."
+        }
+      ],
+      "audioFile": "test-24_q35.mp3",
+      "correctAnswer": "B",
+      "transcript": "Dans les années 60, il y avait 200 000 barres en France. Aujourd'hui, il ne sont plus que 36 000. Le secteur de l'annus emploie 230 000 personnes à Paris, pour Denis Thalédeck, directeur de la Fédération nationale des cafés culture, l'enjeu est donc de taille. Ce bassin d'emploi, en train de se faire être en France, ce sont des emplois non délocalisables, et dessiner un public locale. C'est véritable économie qui est à l'hôtelleré restauration, à la figure Poisson, mais aussi au secteur Chorene, qui produit aussi l'enquart mystique. Il faut aller en jeu économique, régulation de l'espace public, mais aussi, on pourra plaire droit à la fête. Question 35. Que dénonces de Denis Thalédeck ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour faire connaître leurs services."
+        },
+        {
+          "option": "B",
+          "text": "Pour rechercher des collaborateurs."
+        },
+        {
+          "option": "C",
+          "text": "Pour s’informer sur la concurrence."
+        },
+        {
+          "option": "D",
+          "text": "Pour vendre leurs produits en ligne."
+        }
+      ],
+      "audioFile": "test-24_q36.mp3",
+      "correctAnswer": "B",
+      "transcript": "Recruté grâce aux réseaux sociaux, ce n'est plus une tendance émergente, mais bien à un mouvement de fond selon l'incer et ça annonce Philippe de nouvelles façons d'embaucher. Oui en 4 ans, la part des entreprises qui utilisent des médias sociaux à plus que doubler, les entreprises sont donc de plus en plus présentes sur la toile et celles qui sont bien à son cerve, de plus en plus pour recruter, c'est le cas de 44% d'entre elles qui sont les plus façons. Qu'est-ce qu'on trente-six ? Dans quel but les entreprises utilisent-elles les nouveaux médias ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’industrialisation galopante des rives."
+        },
+        {
+          "option": "B",
+          "text": "La dégradation d’un site naturel rural."
+        },
+        {
+          "option": "C",
+          "text": "La pollution des nappes phréatiques."
+        },
+        {
+          "option": "D",
+          "text": "La raréfaction des énergies fossiles."
+        }
+      ],
+      "audioFile": "test-24_q37.mp3",
+      "correctAnswer": "B",
+      "transcript": "Qu'est-ce que vous avez en couverture ce mois-ci ? Ce mois-ci on se questionne sur la présence de pétrole dans le golf Saint-Laurent, un sous-sol du golf Saint-Laurent. Il y a beaucoup de controverses au sujet de son exploitation, son extraction sur les demages potentiels que ça pourrait causer au golf, qui est une écosystème assez précieux et assez unique aussi en romande. Mais il y a aussi cette richesse qu'on ne soupçonnait pas. Il y a une vingtaine, trataine d'années, ce pétrole dans ce sol. Alors, ça fait des débats, ce c'est pas assez important. Question 35. Qu'est-ce qui fait polémique ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle concerne de moins en moins d’articles."
+        },
+        {
+          "option": "B",
+          "text": "Elle est maitrisée grâce aux contrôles."
+        },
+        {
+          "option": "C",
+          "text": "Elle met en danger le marché du travail."
+        },
+        {
+          "option": "D",
+          "text": "Elle se concentre sur des objets précieux."
+        }
+      ],
+      "audioFile": "test-24_q38.mp3",
+      "correctAnswer": "C",
+      "transcript": "Alors aussi bien dans le public que dans le privé, ce mal-être au travail résulte selon vous d'une mutation sociale profonde et structurelle du marché du travail de notre rapport au travail ? Ce que l'on constate c'est que pour essayer de résumer ça, le travail est éthiçu et homologiquement du tripalium, le poteau de torture. Tu gagnes un rataville à la sœur de ton front, etc. c'est-à-dire la pénibilité physique. Or, en constate, c'est un paradoxe, qu'en fait le temps de travail et dans la vie a plutôt diminué et la pénibilité physique a considérablement diminué dans la plupart des métiers. Mais ça a été compensé par ou transformé par une charge psychique, une mobilisation psychique et une pénibilité subjective et donc le malaise est placé. Question 38. Que explique l'intervenant à propos de la pénibilité au travail ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Acheter des livres sur le bonheur rend heureux."
+        },
+        {
+          "option": "B",
+          "text": "Chacun de nous est prédisposé au bonheur."
+        },
+        {
+          "option": "C",
+          "text": "Des cours de bonheur s’imposent dès l’enfance."
+        },
+        {
+          "option": "D",
+          "text": "L’accès au bonheur nécessite du travail."
+        }
+      ],
+      "audioFile": "test-24_q39.mp3",
+      "correctAnswer": "D",
+      "transcript": "Peut-être au reste du mot aussi, faire l'acquisition de l'un de ces nombreux manuels du bonheur proposé par la Librérie Errol, cela m'aurait peut-être aidé à positiver, à voir les choses autrement comme le preu ne justement s'hésouvrage. Inségeu ne saurait pas rentrer avec la sensation un peu déprimante, je dois le dire, que pour être heureux, et bien il faut faire des efforts, le bonheur n'est pas iné, nous disent les spécialistes, il s'apprend. Et donc au rayon bonheur de la Librérie, donc je n'en demande pas, il y a bien une éthiquette bonheur sur un rayon, les manuels proposent le red, un grand coup d'exercice, de conseils, rédigé généralement à l'imperatif, ne vous souciez pas du regard des autres.",
+      "repeatedCount": 2
+    }
+  ]
+}

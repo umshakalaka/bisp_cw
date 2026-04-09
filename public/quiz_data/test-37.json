@@ -1,0 +1,1020 @@
+{
+  "testNumber": "37",
+  "testUrl": " /comprehension-orale-test-37/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q1.mp3",
+      "correctAnswer": "A",
+      "transcript": "Question 1. Écoutez les quatre propositions, choisissez celle qui correspond à l'image. A. Ce spectacle est vraiment intéressant. B. Ola-la, je m'en livre vraiment. C'est. J'adore le football. D. Je préfère le menu à 50 dollars.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q2.mp3",
+      "correctAnswer": "B",
+      "transcript": "question 2 à quel heure arrivez-vous au travail ? à à droite b à midi c'est à Paris d'é à vélo",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q3.mp3",
+      "correctAnswer": "D",
+      "transcript": "Question 3 Bonjour Madame la directrice, vous avez passé un bon week-end ? Ah, avec plaisir. B, c'est d'accord. C, excusez-moi. D, oui et vous ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q4.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce qu'on quatre? On se rappelle pour déjeuner ensemble. Oui, ça me ferait plaisir. Tu es libre qu'un? Ah! À la cafétérie, là. B. Au centre ville. C. Avec ma sœur. D. En début de semaine.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q5.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce que tu en sacs ? Tu dois choisir ton orientation ce mois-ci. Quelle métier est-ce que tu veux faire plus tard ? Ah. J'ai trouvé l'examen difficile. B. J'aurais bientôt la réponse. C. Je prends des cours d'anglais. Des ? Je rêve d'être musiciens.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q6.mp3",
+      "correctAnswer": "A",
+      "transcript": "Qu'est-ce qu'il y a aussi ? Bonjour, Madame. Est-ce que je peux vous aider ? Bonjour. Oui, j'ai rendez-vous avec Madame Caddard à 10h pour un poste de vendeuse. Ah ? Bien. Assayez-vous. B. Entendu. Allongez-vous. Fé. Pardon, désévous. Fé. Silence. Levez-vous.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q7.mp3",
+      "correctAnswer": "A",
+      "transcript": "Question 7 J'ai deux places pour aller voir Hamlet au théâtre la semaine prochaine. S'attente à rester à venir avec moi ? Ah ! Ah oui, c'est une bonne idée ! B Oui, j'ai aimé ce film. C Oui, on prend les billets ? T Oui, regarde le programme !",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-37_q8.mp3",
+      "correctAnswer": "D",
+      "transcript": "Testion 8 C'est incroyable ! Trois ministres vont quitter le gouvernement. Est-ce que tu as vu le journal télévisé ? A Non, c'est impossible. B Non, c'est trop tard. C Non, je l'ai déjà regardé. T Non, raconte-moi.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Attendre la réponse."
+        },
+        {
+          "option": "B",
+          "text": "Compléter son dossier."
+        },
+        {
+          "option": "C",
+          "text": "Demander un passeport."
+        },
+        {
+          "option": "D",
+          "text": "Envoyer son inscription."
+        }
+      ],
+      "audioFile": "test-37_q9.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour, je viens d'en ménager à Marseille et je voudrais déposer un dossier pour m'inscrire à l'université. Vous avez rempli le dossier ? Oui, le voilà avec les justifications. Très bien, mais je ne vois pas la copie de votre passport. C'est indispensable. Question 9. Que souhaite la jeune femme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Choisir un pantalon différent."
+        },
+        {
+          "option": "B",
+          "text": "Découvrir la nouvelle collection."
+        },
+        {
+          "option": "C",
+          "text": "Être remboursé de son achat."
+        },
+        {
+          "option": "D",
+          "text": "Trouver un vêtement en solde."
+        }
+      ],
+      "audioFile": "test-37_q10.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour, j'ai acheté ce pantalon la semaine dernière, mais il a un défaut. Dans ce cas, je peux vous les changer ? Je préférais un remboursement. C'est impossible pendant les soldes, mais vous pouvez choisir un autre article, même dans la nouvelle collection. Question 10. Que souhaite le client ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Dormir plus longtemps."
+        },
+        {
+          "option": "B",
+          "text": "Faire un bilan de santé."
+        },
+        {
+          "option": "C",
+          "text": "Manger équilibré."
+        },
+        {
+          "option": "D",
+          "text": "Pratiquer un sport."
+        }
+      ],
+      "audioFile": "test-37_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour, doctor. Ah, bonjour, Madame Saber. Qu'est-ce qui vous amène? J'ai encore mal aux genoux et je me sens de plus en plus fatigué. C'est peut-être à cause de l'hiver. Vous m'avez pourtant l'air en pleine forme. Pour la fatigue, je vais vous prescrire des vitamine et penser à varier pour repas. Pour votre genoux, nous allons regarder cela depuis près. Je suis les mois. Question 11. Que conseil le médecin à Madame Saber?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’un nouveau produit."
+        },
+        {
+          "option": "B",
+          "text": "De collègues de travail."
+        },
+        {
+          "option": "C",
+          "text": "De leur lieu d’habitation."
+        },
+        {
+          "option": "D",
+          "text": "De leurs derniers achats."
+        }
+      ],
+      "audioFile": "test-37_q12.mp3",
+      "correctAnswer": "A",
+      "transcript": "Salut Pauline. Salut Clément. Salut. J'ai lancé mon projet avec mon équipe. Ah oui, c'est le boîtier connecté pour trier les décheux. Oui, c'est ça. On le fixe à côté de ces poubelles et après c'est très simple. On scanne le code des emballages avant de les jeter et le boîtier indique dans quels poubelles il faut les jeter en fonction des règles de la ville où on réside. C'est génial ? Qu'est-ce qui en douze ? De quoi parle ces deux personnes ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il y a une manifestation sur les voies."
+        },
+        {
+          "option": "B",
+          "text": "Ils doivent changer de moyen de transport."
+        },
+        {
+          "option": "C",
+          "text": "Les tramways circulent avec du retard."
+        },
+        {
+          "option": "D",
+          "text": "Un accident bloque la circulation des bus."
+        }
+      ],
+      "audioFile": "test-37_q13.mp3",
+      "correctAnswer": "B",
+      "transcript": "En raison des travaux de construction de la nouvelle ligne de tramway, la circulation de la ligne 1 est interrompu entre les stations Place de l'Europe et Corome. Nous vous invitons à prendre les navettes de remplacement à votre disposition ou station pour poursuivre votre voyage. Nous nous excusons pour le dérangement, casionné et vous remerciez votre compréhension. Qu'est-ce qu'on traite ? Canonstant voyageur.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Construire des objets à partir de skis usés."
+        },
+        {
+          "option": "B",
+          "text": "Fabriquer des skis avec des produits écologiques."
+        },
+        {
+          "option": "C",
+          "text": "Faire découvrir le ski à des enfants défavorisés."
+        },
+        {
+          "option": "D",
+          "text": "Proposer des skis d’occasion en magasin."
+        }
+      ],
+      "audioFile": "test-37_q14.mp3",
+      "correctAnswer": "A",
+      "transcript": "François Boucher, professeur de sport près de Québec, a créé une petite entreprise qui valorise les skis et planche à neige en fin de vie. Dans un pays comme le Canada où les sports divers sont populaires, ce matériel est source de beaucoup de déchets car il est composé de matériaux non recyclables. Comme François cherchait un moyen de financer des sorties scolaires dans les stations de ski des endirants, il a pensé qu'il pourrait trouver dans ces déchets une source de revenu. Aujourd'hui, il transforme les skis en meblane. Question 14. Quelle idée de François Boucher?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Manger des plats typiques."
+        },
+        {
+          "option": "B",
+          "text": "Rencontrer sa famille."
+        },
+        {
+          "option": "C",
+          "text": "Travailler toute la journée."
+        },
+        {
+          "option": "D",
+          "text": "Voir une exposition."
+        }
+      ],
+      "audioFile": "test-37_q15.mp3",
+      "correctAnswer": "C",
+      "transcript": "Alors Marie prête pour le départ ? Oui. Tu as le guide touristique de Vienne ? Tu pourrais visiter la ville et goûter les spécialités locales ? Oh je ne sais pas. Je serai occupé du matin au soir, par des réunions et des rendez-vous avec des clients. Ah et tu vas voir tes amis au trichien ? Non pas cette fois. Question 15. Qu'est-ce que Marie va faire à Vienne ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a un restaurant."
+        },
+        {
+          "option": "B",
+          "text": "Il déteste les pizzas."
+        },
+        {
+          "option": "C",
+          "text": "Il préfère rester chez lui."
+        },
+        {
+          "option": "D",
+          "text": "Il sait bien faire la cuisine."
+        }
+      ],
+      "audioFile": "test-37_q16.mp3",
+      "correctAnswer": "D",
+      "transcript": "Laurent et toi, vous avez dîné en ville et à soi ? Ben non, notre restaurant préféré était fermé et il n'y avait plus de place à la pizzeria. Qu'est-ce que vous avez fait ? On est rentré chez nous. Laurent a préparé le repas. C'était excellent. Tu as de la chance de voir un chef à la maison. Qu'est-ce qu'il en seève ? Qu'est-ce qu'on apprend sur Laurent ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Devoir annuler son voyage"
+        },
+        {
+          "option": "B",
+          "text": "Devoir visiter les musées."
+        },
+        {
+          "option": "C",
+          "text": "Devoir écourter leur séjour."
+        },
+        {
+          "option": "D",
+          "text": "Devoir partir en voiture."
+        }
+      ],
+      "audioFile": "test-37_q17.mp3",
+      "correctAnswer": "D",
+      "transcript": "... Alors, c'est toujours ok. On part à Londres, ce week-end, en de restards. Oui, mais on voit dur. Comme ça, on pourra s'arrêter dans le sud de l'Angleterre. Je ne connais pas. Attends, tu rigoles. On a qu'un week-end. En train, ça va, mais... Londres et ses alentours. En voiture, c'est plus facile, non ? Mais non. Pas pour visiter les musées de Londres, non ? Eh bien, on y va pas ce week-end. Mais quand on a rien pour, parce que moi, les musées, quand t'es tu ? Ah, tu gânes toujours. Qu'est-ce qu'il y en dit sept ? Qu'est-ce qui dérange le jeune homme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Échanger des articles de seconde main."
+        },
+        {
+          "option": "B",
+          "text": "Louer du matériel de bureautique."
+        },
+        {
+          "option": "C",
+          "text": "Organiser des réunions professionnelles."
+        },
+        {
+          "option": "D",
+          "text": "Profiter d’une atmosphère familière."
+        }
+      ],
+      "audioFile": "test-37_q18.mp3",
+      "correctAnswer": "D",
+      "transcript": "... Allant y café, l'objet clé, c'est l'orloge. Ici on ne paye pas sa consommation, mais le temps qu'on y passe, 4 euros la première heure, puis 2 euros chaque heure supplémentaire avec un maximum de 14 euros la journée, le tout avec des consommations à volonté, objectif, être comme à la maison hors de chez soi. À tes cafés, un joueur à l'alc, c'est l'espace qui ressemble au Votre au Salon. Ici vous allez être conchassant. Et le sol, ce que vous payez chez vous, c'est le temps. Après, vous avez l'accès de tout ce qu'on propose. Le boule fait, c'est le bosson, le choix de froid, c'est les choses pour travailler comme les prémères, des cameurs, des projecteurs. Donc, en avant d'en s'aider de créer l'espace, qui ressemblera votre propos. Appartement, on m'aille qu'il soit un peu plus grande pour vous voir vos amis. Question 18. Qu'est-ce que tu as fait à l'anticafé?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il ne fera pas beau durant le week-end."
+        },
+        {
+          "option": "B",
+          "text": "La maison est mal chauffée."
+        },
+        {
+          "option": "C",
+          "text": "Le voyage est trop long."
+        },
+        {
+          "option": "D",
+          "text": "Il n’aime pas rester enfermé."
+        }
+      ],
+      "audioFile": "test-37_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dix j'en pols. T'as pas l'air d'avoir très envie d'aller à la campagne, c'est week-end. En tout cas, moi j'ai peur d'avoir froid. Le chauffage marche si mal. Moi, c'est pas ça. Ce qui m'enuit, c'est de faire tous les kilomètres pour rester à peine deux jours. Oh, la route, c'est pas grave. Mais la météo n'est pas très bonne. Ça ne me dit rien d'être bloqué tout le week-end dans la maison. Qu'est-ce qu'on disneuf ? Pourquoi, j'en pols, n'as-t-il pas envie d'aller à la campagne ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Manger au restaurant."
+        },
+        {
+          "option": "B",
+          "text": "Regarder un film."
+        },
+        {
+          "option": "C",
+          "text": "Rester à la maison."
+        },
+        {
+          "option": "D",
+          "text": "Voir un spectacle."
+        }
+      ],
+      "audioFile": "test-37_q20.mp3",
+      "correctAnswer": "A",
+      "transcript": "Et salut, Mell ! Alors tu vas au théâtre avec tes parents ce soir ? Non, finalement nous allons dîner en ville. Ah bon ? Pourquoi ? Ils ont changé d'avis, la pièce finit trop tard. Je leur ai proposé le cinéma mais c'est trop loin. Qu'est-ce qu'il y en vingt ? Qu'est-ce que Mell va faire ce soir ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’un projet de voyage."
+        },
+        {
+          "option": "B",
+          "text": "D’un changement de travail."
+        },
+        {
+          "option": "C",
+          "text": "D’un futur déménagement."
+        },
+        {
+          "option": "D",
+          "text": "D’une sortie au cinéma."
+        }
+      ],
+      "audioFile": "test-37_q21.mp3",
+      "correctAnswer": "A",
+      "transcript": "... Salut, ça va ? Ça va, mais mon petit ami est parti pour trois mois pour réaliser un documentaire sur la gaspaisie une région assez sauvage du Québec. Ah oui, je connais quelle chance. J'adore rire retourner. Et tu vas y aller aussi ? J'aimerais bien, mais j'ai des missions prévues prochainement, mais bon, je vois mon patron demain, je lui demandrais si je peux prendre des vacances. Bonne chance. J'y m'écrira pour me raconter ton expérience là-bas. Et préviens-moi quand le film est sorti-rat. Qu'est-ce qu'il y a ? De quoi par le ces personnes ?",
+      "repeatedCount": 5
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il est ironique."
+        },
+        {
+          "option": "B",
+          "text": "Il est favorable."
+        },
+        {
+          "option": "C",
+          "text": "Il est plein d’espoir."
+        },
+        {
+          "option": "D",
+          "text": "Il est méprisant."
+        }
+      ],
+      "audioFile": "test-37_q22.mp3",
+      "correctAnswer": "A",
+      "transcript": "Monsieur<|fr|> Mr. Borelès, vous êtes donc secrétaire de la Fédération syndicale des travailleurs de l'alimentation, de l'agro-industrie et industrie similaire. Comment jugez-vous les rapports entre votre organisation syndicale et les patrons ? Dans le cadre des discussions avec les partenaires sociaux, l'organisation patronale nous a récemment proposé à titre expérimental, un système de résolution alternative des conflits. Ce système prévoit à la formation par le patronat, de médiateurs soi-disant indépendants et permettrait, je cite le représentant, d'intervenir en amont des conflits sociaux pour éviter le recours lent écouteux aux inspections du travail et au tribunat. Quel belle initiatie. Mais une question me tarrode. Comment peut-on prétendre être à la fois juge et parti ? Qu'est-ce qu'on va te dire ? Comment cette individu reçoit-il de la proposition patronale ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À un poste de responsable du village."
+        },
+        {
+          "option": "B",
+          "text": "À un temps de loisir plus étendu."
+        },
+        {
+          "option": "C",
+          "text": "À une place spéciale dans l’histoire."
+        },
+        {
+          "option": "D",
+          "text": "À une plus grosse part de nourriture."
+        }
+      ],
+      "audioFile": "test-37_q23.mp3",
+      "correctAnswer": "A",
+      "transcript": "Le sport aurait commencé d'après les anthropologues, d'après les historiens d'abord, d'après les enquéhologues, quand la chasse est devenu un sport, c'est-à-dire qu'on a cessé de chasser pour se nourrir et se chasser pour le loisir, chasser pour le symbolique. Le meilleur chasseur, c'est celui qui va devenir le chef du village, celui qui rapporte le plus de tête d'animals, c'est le plus fort physiquement, donc il s'impose symboliquement. Donc le lien entre la chasse et la gagne est direct, parce que si on fait encore une autre lien, celui qui est un bon chasseur va être un bon guerrier. Qu'est-ce qu'il y en a 23 ? D'après c'est intervenant, à quoi peut-être dans le meilleur chasseur d'une communauté ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’inégalité salariale avec les hommes."
+        },
+        {
+          "option": "B",
+          "text": "Le manque de sérieux dans la sélection."
+        },
+        {
+          "option": "C",
+          "text": "Les discours discriminants stéréotypés."
+        },
+        {
+          "option": "D",
+          "text": "Les rares retransmissions des matchs."
+        }
+      ],
+      "audioFile": "test-37_q24.mp3",
+      "correctAnswer": "C",
+      "transcript": "La première des choses pour médiatiser les fous boluses de façon appropriée, ce serait de se centrer uniquement sur leur performance, sur le terrain, ce qui n'est clairement pas le cas alciellement. On entend régulièrement encore des remarques sexistes, voir misogynes. D'ailleurs, vous parlez de fous de féminin et de coupe du monde féminine. Pour moi, c'est déjà un problème, en fait, que d'abord des questions de cette façon-là, d'une part, parce que quand on dit fous de bol féminin, on se vous entend que finalement, c'est une autre discipline, un autre fous de bol, parce qu'on n'y jamais fous de bol masculin, comme si c'était la norme, le dogme. Et la deuxième chose, c'est que quand on dit fous de bol féminin, ça se vous entend encore une fois l'injunction à la féminité. Qu'est-ce qui en vingt-quatre ? Que déplors cette invité concernant les fous de bolouse ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est l’instituteur qui a proposé ce titre, qui lui plaisait, au réalisateur."
+        },
+        {
+          "option": "B",
+          "text": "Ce sont les parents d’élèves qui ont proposé ce titre au réalisateur."
+        },
+        {
+          "option": "C",
+          "text": "Les élèves faisaient un exercice de conjugaison quand le réalisateur les a rencontrés."
+        },
+        {
+          "option": "D",
+          "text": "Le réalisateur a trouvé que ces verbes résumaient les multiples aspects de la vie."
+        }
+      ],
+      "audioFile": "test-37_q25.mp3",
+      "correctAnswer": "D",
+      "transcript": "Le réalisateur de films documentaires Nicolas Philippaire a passé plusieurs semaines dans une école élémentaire composée d'une classe unique. Autour d'un son instituteur installé dans ce village d'auvergne depuis plus de 20 ans, une douzaine d'enfants étudie ensemble de la maternelle à l'entre eux au collège. Un beau film témoigne de ce petit monde et notre journaliste a rencontré son réalisateur. Pourquoi avez-vous intitulé votre film être et avoir ? Vous savez ce titre c'est imposé tout de suite. On a tous fait beaucoup d'exercices à l'école sur ces deux verbes. Et puis la conjugaison c'est toute une vie passé présent, futur, à voir. C'est aussi l'image d'un monde où nous sommes tentés par la possession, la consommation. Les parents veulent que les enfants et de bonnes notes t'est leur plus jeune âge mais dans le film. On rencontre un instituteur pour qu'ils les entier les enfants soient eux-mêmes. Ce constitue en tant que personne humaine. Qu'est-ce qu'il y en vingt-facles ? Comment le choix du titre de ce film s'est-il fait ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À l’emploi de produits chimiques."
+        },
+        {
+          "option": "B",
+          "text": "Au manque de considération des patrons."
+        },
+        {
+          "option": "C",
+          "text": "Aux conversations intimes avec les clients."
+        },
+        {
+          "option": "D",
+          "text": "Aux horaires de travail en décalé."
+        }
+      ],
+      "audioFile": "test-37_q26.mp3",
+      "correctAnswer": "C",
+      "transcript": "3 coffre sur 4 déclin avoir au moins un problème de santé alors il est bien sûr le fait de travailler le tout courber, la tête penchée et le coup de lever il y a aussi des produits utilisés, tintures ou autres enfin enfin il y a aussi la charge mentale comprenait les clients beaucoup, n'hésite pas à se décharger sur leur coffre un fidélité du conjoint, un problème au boulot, malade et incurable ou encore soucis, financier des coffre se transforment de plus en plus souvent en psych face à des clients en mal de confidants et ça a des repercussions sur leur santé à eux, une sollicitation émotionnelle trop forte les fragilisés, la patronne d'un salon confiunti est très épuisée à la fin de sa journée non pas par son travail en tant que tel mais pour avoir écouté ces clients elle fait carrément un détour désormais avant d'être chez elle pourquoi juste pour profiter du silence qu'est ce qui est en 26 ? selon l'intervenant, à quoi sont principalement liés les problèmes de santé des coffre ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle assure la sécurité en ville."
+        },
+        {
+          "option": "B",
+          "text": "Elle empêche d’admirer le ciel."
+        },
+        {
+          "option": "C",
+          "text": "Elle est indispensable à l’organisme."
+        },
+        {
+          "option": "D",
+          "text": "Elle est insuffisante à la campagne."
+        }
+      ],
+      "audioFile": "test-37_q27.mp3",
+      "correctAnswer": "B",
+      "transcript": "Pourquoi ne pas réclamer le droit au noir qui permettrait de contempler à nouveau les étoiles une manière de transporter les villes à la campagne, puisque à chaque fois que je suis à la campagne, je suis frappé par la richesse du ciel et après tout voir Jupiter, ça vaut bien des paysages, ce n'est plus à démontrer la lumière perpétuelle et de l'adrace une manière de dérégler notre organisme, dit-on, qui a besoin de ne rien voir un moment pour pouvoir voir à d'autres moments voilà, pour qu'on pourrait s'enger à demander une extinction des feux pour toutes les raisons d'ailleurs, on imagine les économies d'énergie au premier chef, mais pas uniquement demander d'étendre les lumières uniquement parce que c'est beau, non plus clair, zidées, son fille d'un travail obscur, disait, Paul Valérie alors, étenu à les lumières, il ne fait pas encore jour. Qu'est-ce qui ont 27 ? Que dit le journaliste sur la lumière artificielle ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce que l’apprentissage est une formation longue."
+        },
+        {
+          "option": "B",
+          "text": "Parce que le lieu de stage peut être difficile à trouver."
+        },
+        {
+          "option": "C",
+          "text": "Parce que les centres de formation sont surchargés."
+        },
+        {
+          "option": "D",
+          "text": "Parce que les patrons préfèrent les jeunes diplômés."
+        }
+      ],
+      "audioFile": "test-37_q28.mp3",
+      "correctAnswer": "B",
+      "transcript": "La apprentissage en centre de formation est une voix possible après la classe de troisième. Pour y parvenir, deux mots d'ordre, motivation et ténacité. Motivation car c'est l'un des critères majeurs de recrutement par des patrouilles. Ténacité car il faut impérativement décrocher un stage pour pouvoir s'inscrire dans tous centres de formation. Et là, ce n'est pas forcément gagné d'entrée. Il faut parfois démarcher plusieurs dizaines d'entreprises avant de trouver son bonheur. Question 28. Selon ce reportage, pourquoi les futurs apprenties doivent-ils se montrer ténac ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les déchets abandonnés rendent les pistes très dangereuses."
+        },
+        {
+          "option": "B",
+          "text": "Les skieurs contribuent en partie à la pollution des océans."
+        },
+        {
+          "option": "C",
+          "text": "Les stations veulent interdire la vente de certains produits."
+        },
+        {
+          "option": "D",
+          "text": "Les touristes doivent participer aux opérations de nettoyage."
+        }
+      ],
+      "audioFile": "test-37_q29.mp3",
+      "correctAnswer": "B",
+      "transcript": "La saison de ski se termine, les dernières stations encore ouvertes vont fermer, sous-gaine, place aux nettoyages, des associations vont organiser des ramassages de déchets car au pied des téléciages, Virginie on trouve des choses qui n'ont rien à y faire. Oui, des papiers de barchocolaté, des canettes, des tubes vides de crème solaire, jetés, au pied des sapins et ceux qui les oublient ni pensent pas forcément, mais avec la fonte des neiges, ces déchets se retrouvent souvent dans un ruisseau qui mène à une rivière qui mène jusqu'à la mer, donc on peut retrouver sur une plage en camargue des emballages en plastique jetés depuis un téléciage en Savoie et apporté par le rône. Qu'est-ce qu'il y en va, neuf ? Explique la journaliste.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De maigrir plus rapidement."
+        },
+        {
+          "option": "B",
+          "text": "De manger sans compter."
+        },
+        {
+          "option": "C",
+          "text": "De s’entraîner moins souvent."
+        },
+        {
+          "option": "D",
+          "text": "De vivre plus longtemps."
+        }
+      ],
+      "audioFile": "test-37_q30.mp3",
+      "correctAnswer": "A",
+      "transcript": "et on termine avec vous, Janie, qui pose une grande question. Existentiel, marcher ou courir. Ça, t'es pas, c'est ce qui ressort de quelques études récentes qui ont opposé les deux exercices et mesurer leurs effets. L'une d'elles a été publiées le mois dernier, dans la revue Medicine and Science in Sports and Exercise. Conclusion, en ce qui concerne la perte de poids, c'est la course qu'il emporte ou la main. Les coururs sont plus mains, moins de surcharge pondéral que les marcheurs et passés l'âge de 55 ans, c'est encore plus vrai, même si le nombre de kilomètres parcouru à la course par semaine ininime, il y a une différence entre les coururs et les marcheurs et la course pour être les faits de la course sur la pétit. Qu'est-ce qui ont 30 ? Selon le chroniqueur, que permet la course par rapport à la marche ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’influence sur l’aménagement urbain."
+        },
+        {
+          "option": "B",
+          "text": "La portée socio-environnementale."
+        },
+        {
+          "option": "C",
+          "text": "La solide formation des salariés."
+        },
+        {
+          "option": "D",
+          "text": "Le poids des retombées économiques."
+        }
+      ],
+      "audioFile": "test-37_q31.mp3",
+      "correctAnswer": "B",
+      "transcript": "Le prochain arabe on a faim découvrir une initiative inovre en alliant économisercilaires et économis sociales. Car si le projet de loi publique visait à réciquer le boit des arbres malades pour en faire des pièces de mobiliers urbain, sa force repose sur sa collaboration avec des ateliers des bénisteries qui misent sur l'insertion sociale. Un véritable travail d'équipe qui permet à la communauté qui a perdu ses arbres de les retrouver sous une autre forme. Qu'est-ce qu'il y en a 31 ? Qu'est l'aspect de ce projet et mis en avant ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Appeler à la fraternité dans le monde entier."
+        },
+        {
+          "option": "B",
+          "text": "Envoyer un message à tous les jeunes immigrés."
+        },
+        {
+          "option": "C",
+          "text": "Raconter un épisode sentimental de sa propre vie."
+        },
+        {
+          "option": "D",
+          "text": "Se faire rapidement connaître auprès du grand public."
+        }
+      ],
+      "audioFile": "test-37_q32.mp3",
+      "correctAnswer": "C",
+      "transcript": "Jean-Jouge Moustache qui tente de séduire une jeune femme. Les parents de celle-ci sont furieux et traite le courtisant de métache. Une malheureuse aventure qui lui inspire la chanson le métache. Elle a eu un succès immédiat. C'était absolument imprévisible. C'est une bonne chanson. Enfin, je suis en l'été assez content. Mais ce qu'elle racontait ne me paraissait pas être appelée à devenir une édércelle. Or, je ne compte plus les pays qui l'ont adopté. Elle existe en italien, en retuguètre, espagnol, turc. Très souvent, je reçois des versions dans des langues les plus inattendues. Je ne pensais pas que cette chanson pourrait être une carrière. La diffusion du métèque a durvenant un an après mes 68. Le public y entend un champ libère-terre, un refroid sur celles et ceux qui souffrent de leurs origines. Alors que, au départ, il ne s'agissait que d'une chanson sur un amour d'esti. Qu'est-ce qu'il y en trente-deux ? Qu'elle était l'objectif de George Musstak qui a dit cette chanson ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Anticiper au maximum les dommages qu’elles provoquent."
+        },
+        {
+          "option": "B",
+          "text": "Définir des politiques pour tenter de les enrayer."
+        },
+        {
+          "option": "C",
+          "text": "Informer sur leur dangerosité et leur accroissement."
+        },
+        {
+          "option": "D",
+          "text": "Soutenir financièrement les pays les plus touchés."
+        }
+      ],
+      "audioFile": "test-37_q33.mp3",
+      "correctAnswer": "B",
+      "transcript": "Actuellement, 90 % des catastrophes naturelles sont liées à des phénomènes extrêmes météorologiques, une hondation, de son ami ou bien ouragan. Et pour la plupart de ces phénomènes, il est possible de fournir des alertes pour des actions de prévention, pour sauver des vies mais aussi pour minimiser l'impact économique. C'est l'enjeu de la conférence qui serait uneie en ce moment à Genève. C'est de faire en sorte que l'accent soit mis sur les actions de prévention, de telle sorte qu'on est moins affaires après. Parce que n'oublions pas qu'avec le changement climatique, ces phénomènes extrêmes vont devenir plus fréquents et pour un certain nombre d'entre eux plus intense. Question 33. Quel est l'objectif de la conférence sur les catastrophes naturelles ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Établir des priorités s’avère très difficile."
+        },
+        {
+          "option": "B",
+          "text": "Grâce au numérique, les gains de temps sont importants."
+        },
+        {
+          "option": "C",
+          "text": "Il n’y a pas de limite à la quantité d’informations traitées."
+        },
+        {
+          "option": "D",
+          "text": "La communication en ligne est addictive."
+        }
+      ],
+      "audioFile": "test-37_q34.mp3",
+      "correctAnswer": "A",
+      "transcript": "Si vous voulez vraiment voir qui sont vos priorités dans une journée, vous verrez que vous n'avez pas 10 ou 20, ce qui est vraiment important, ça se compte sur les doigts d'une main. Et à ce moment-là, vous pouvez mettre en place des temps longs de 1h pour faire ceci, une 2 murs pour faire cela. Et à la fin, vous y arrivez. Le problème, c'est que le fil d'information aujourd'hui est tal avec tous ces outils et communication numérique, que on est submergés de 20 taines d'informations parmi lesquels on perd un petit peu le sens de la priorité. Question 34. Qu'explique la personne interviewée ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aider à une réflexion sur l’existence."
+        },
+        {
+          "option": "B",
+          "text": "Contribuer à l’évasion du quotidien."
+        },
+        {
+          "option": "C",
+          "text": "Dévoiler les sentiments d’un auteur."
+        },
+        {
+          "option": "D",
+          "text": "Solliciter l’imagination du public."
+        }
+      ],
+      "audioFile": "test-37_q35.mp3",
+      "correctAnswer": "B",
+      "transcript": "On détend comme les nôtres qu'elle rôle peut jouer la littérature. La littérature c'est une sorte de machine à décripter le réel. Le loup de travail de la littérature c'est l'émotion que vous crêchez le lecteur. C'est à dire que c'est parce que le lecteur va ressentir une émotion positive, une édative, ça va de l'attachement de la détestation. C'est grâce à ça qu'il va comprendre des choses, ce qui se passe dans le roman, ce qui se passe dans les personnels. C'est un miroir renvoyé en permanence à celui qui... Qu'est-ce qu'il y en trente-cinq ? Selon l'intervenant, quelle est le rôle de la littérature ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est un thème controversé."
+        },
+        {
+          "option": "B",
+          "text": "C’est une croyance invraisemblable."
+        },
+        {
+          "option": "C",
+          "text": "C’est une hypothèse vérifiée."
+        },
+        {
+          "option": "D",
+          "text": "C’est une invention de science-fiction."
+        }
+      ],
+      "audioFile": "test-37_q36.mp3",
+      "correctAnswer": "A",
+      "transcript": "... Est-ce que vous pensez que dans le cosmos, il y a une autre planète sur laquelle nous pourrions habiter? Que nous pourrions habiter? Je ne sais pas. Nous ne savons rien à cela. Je sais que mon opinion, mais c'est plus une opinion, ce n'est pas quelque chose que je peux appuyer par les professions scientifiques, c'est que dans cet univers, la vie est un phénomène très général. Je pense qu'il y a beaucoup de planètes d'exo-planète habité, mais je ne peux pas la firmer parce que je ne sais pas de problème. Et j'ai des collègues qui pensent le contraire. Donc c'est un bon sujet de discussion pour les jours où la télévision est en panne. Question 36. Que dit le scientifique sur l'existence extraterrestre?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des articles neufs à prix imbattable."
+        },
+        {
+          "option": "B",
+          "text": "Des chaussures en matières recyclées."
+        },
+        {
+          "option": "C",
+          "text": "Un mode de consommation durable."
+        },
+        {
+          "option": "D",
+          "text": "Un type inédit de magasin associatif."
+        }
+      ],
+      "audioFile": "test-37_q37.mp3",
+      "correctAnswer": "C",
+      "transcript": "Cette cliente achète en moyenne 7 pairs de chaussures à l'année. Pour ses nouvelles bottines, elle pourra même changer d'avis d'ici de moi. Moyen a un abonnement mensuel de 39 euros et la optée pour la location. Le budget se retrouve diminué et on consomme plus responsable, plutôt d'avoir plein de père que Justo, et c'est pas bien. La formule est testée auprès d'une trentaine de clients de vocages. La marque moyenneau de gamme du groupe Éram. Le principe, au bout des deux mois, la perte peut être racheté 60% moins cher qu'au prix d'une oeuvre, ou bien restituer en magasin afin d'être porté par une nouvelle personne. Question 37. Que propose cette entreprise ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ses avantages nutritionnels."
+        },
+        {
+          "option": "B",
+          "text": "Ses conséquences financières."
+        },
+        {
+          "option": "C",
+          "text": "Ses effets sur l’environnement."
+        },
+        {
+          "option": "D",
+          "text": "Ses répercussions sur la santé."
+        }
+      ],
+      "audioFile": "test-37_q38.mp3",
+      "correctAnswer": "C",
+      "transcript": "Qu'est-ce qui se passe, c'est tout nos petits amis, pendant ici, les espérés de nos assiettes. Et bien, selon une récente simulation conduite à l'université de Joe Nokin, c'est bien le résultat. Serait nette et sans bavure. Si les humains poussent le curseur jusqu'à se passer totalement des protéines animales, on obtient une baisse ou encore de moins 70 % des émissions de carbone liées à la alimentation, quand la consommation doit être diminuée dans le mur 20 %. Donc c'était énorme, mais pourtant c'était une conclue bas qu'il faut abandonner la audience des protéines animales. Question 38. Que révelle l'étude menée sur un régime alimentaire sans viande?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La collaboration des futurs occupants des logements."
+        },
+        {
+          "option": "B",
+          "text": "La conception de logements dans un bâtiment préexistant."
+        },
+        {
+          "option": "C",
+          "text": "La production rapide d’un nombre important de logements."
+        },
+        {
+          "option": "D",
+          "text": "La rénovation de vieux logements par la municipalité."
+        }
+      ],
+      "audioFile": "test-37_q39.mp3",
+      "correctAnswer": "B",
+      "transcript": "L'histoire de Guiguitar depuis le début jusqu'à la mise en oeuvre du chantier, c'est 600 de réflexions, le mise en commun, des laborations du tout l'historique de la construction et de la scène intéressante parce qu'ici où on est maintenant, c'était un ancien qui est difficile, environnemental, plutôt que de démolly, on a utilisé la structure qui était de bonne qualité pour pouvoir construire des logements neufs. La construction de Guiguitar permet la création de 42 unités de logements pour pouvoir raconter du personne seul et de retraiter des familles. Question 39. Quelle est la particularité de Guiguitar ?",
+      "repeatedCount": 0
+    }
+  ]
+}

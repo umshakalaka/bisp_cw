@@ -1,0 +1,64 @@
+.group {
+  width: 100%;
+}
+
+.card {
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.selected {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.correct {
+  border-color: #52c41a !important;
+  background-color: #f6ffed !important;
+}
+
+.correct .option,
+.correct span {
+  color: #000 !important;
+}
+
+[data-theme="dark"] .correct {
+  border-color: #73d13d !important;
+  background-color: #162312 !important;
+}
+
+[data-theme="dark"] .correct .option,
+[data-theme="dark"] .correct span {
+  color: #95de64 !important;
+}
+
+.wrong {
+  border-color: #ff4d4f !important;
+  background-color: #fff1f0 !important;
+}
+
+.wrong .option,
+.wrong span {
+  color: #000 !important;
+}
+
+[data-theme="dark"] .wrong {
+  border-color: #ff7875 !important;
+  background-color: #2a1215 !important;
+}
+
+[data-theme="dark"] .wrong .option,
+[data-theme="dark"] .wrong span {
+  color: #ff7875 !important;
+}
+
+.option {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.checkIcon {
+  margin-left: 8px;
+  color: #52c41a;
+}

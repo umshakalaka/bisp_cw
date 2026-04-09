@@ -1,0 +1,1020 @@
+{
+  "testNumber": "3",
+  "testUrl": " /comprehension-oral-test-3/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q1.mp3",
+      "correctAnswer": "B",
+      "transcript": "A, la séance débute tout de suite. Salte-roi. Bon film. B, voilà votre carte d'embarquement. Bon voyage. C'est, votre table est juste devant vous. Bon appétit ? D, votre train part dans 30 minutes. Bon après midi.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q2.mp3",
+      "correctAnswer": "C",
+      "transcript": "A, alors les cabines se trouvent à droite. B, bien, ça vous fait 49 dollars. C, oui, je vous apporte la taille en dessous. D, vraiment cette robe vous va très bien.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q3.mp3",
+      "correctAnswer": "B",
+      "transcript": "Je vous serre un café ? A à demain. B avec plaisir. C c'est joli. D es excusez-moi.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q4.mp3",
+      "correctAnswer": "D",
+      "transcript": "combien coûte un ticket de bus ? A 2 km B la ligne 4 C 3 heures D 1,20",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q5.mp3",
+      "correctAnswer": "B",
+      "transcript": "Tu voudrais bien t'inscrire à ce cours de danse avec moi? A C'est sûr. Elle va aimer la salsa. B D'accord. Si ça te fait plaisir? C'est J'ai étudié le piano l'an dernier. D Le professeur t'a appelé hier.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q6.mp3",
+      "correctAnswer": "B",
+      "transcript": "Qu'est-ce que tu prends pour aller à la plage ? Ah, avec quelques amis. B, juste mon maillot de bas. C, nous y allons à pied. D, oui, c'est un bel endroit.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-3_q7.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour, je fais une enquête sur les Français et leur temps libre. Pourriez-vous me parler de vos loisirs préférés ? Ah, j'adore jouer au tennis de table. B, je préfère faire les courses en semaine. C'est, je souhaite travailler en équipe. D, je voudrais acheter une maison.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À la piscine."
+        },
+        {
+          "option": "B",
+          "text": "À la poste."
+        },
+        {
+          "option": "C",
+          "text": "Au cinéma."
+        },
+        {
+          "option": "D",
+          "text": "Au marché."
+        }
+      ],
+      "audioFile": "test-3_q8.mp3",
+      "correctAnswer": "A",
+      "transcript": "On pourrait aller voir un film cet après-midi. Ça te dit ? Tu sais, je dois faire des courses, le frigidaire est vide. Et je dois chercher un paquet et d'étembre. Et puis, je préférais aller enager. Pourquoi pas ? Je prépare les maillots et les serviettes et on se retrouve à 16h. Où est-ce que ces personnes vont se retrouver à 16h ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Acheter un magazine."
+        },
+        {
+          "option": "B",
+          "text": "Choisir un sport."
+        },
+        {
+          "option": "C",
+          "text": "Trouver un logement."
+        },
+        {
+          "option": "D",
+          "text": "Visiter un quartier."
+        }
+      ],
+      "audioFile": "test-3_q9.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour Madame, j'habite à Québec depuis deux mois. Je cherche une activité sportive à faire dans le quartier mon calme. Pouvez-vous m'aider ? Certainement, monsieur. Voici un catalogue avec de nombreuses informations utiles. Qu'est-ce que cet homme veut faire ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il accepte la proposition de son ami."
+        },
+        {
+          "option": "B",
+          "text": "Il offre son aide à son ami."
+        },
+        {
+          "option": "C",
+          "text": "Il propose une sortie à son ami."
+        },
+        {
+          "option": "D",
+          "text": "Il refuse l’invitation de son ami."
+        }
+      ],
+      "audioFile": "test-3_q10.mp3",
+      "correctAnswer": "A",
+      "transcript": "Nicolas, tu as des projets pour ce week-end ? Non pas vraiment, et toi ? Ben oui, j'ai bien envie d'aller à la piscine samedi après midi. Ça te dit de venir avec moi ? Pourquoi pas ? J'ai besoin de me détendre après mes examens. On se retrouve devant l'université avant, et on fait le trajet ensemble. On dit 14 heures ? Oui, d'accord. Que fais Nicolas ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a besoin de réparations urgentes."
+        },
+        {
+          "option": "B",
+          "text": "Elle est localisée loin des commerces."
+        },
+        {
+          "option": "C",
+          "text": "Elle est située dans une rue bruyante."
+        },
+        {
+          "option": "D",
+          "text": "Elle possède un garage trop étroit."
+        }
+      ],
+      "audioFile": "test-3_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Alors, que pensez-vous de la maison ? Elle me plaît, elle correspond à ce que je recherche, un lieu de vie claire et spacieux. Vous pourrez refaire la peinture si vous voulez, elle est un peu vieille. Oui, peut-être. Pour l'instant, je préfère ré changer les fenêtres. On entend beaucoup les voitures dehors. En effet, il y a un supermarché à l'angle de la rue. C'est embêtant, je rêvais d'un endroit calme. Prenez le temps de réfléchir. Pour quel raison la femme hésite-elle à louer la maison ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a été très agréablement surpris."
+        },
+        {
+          "option": "B",
+          "text": "Il préfère attendre pour se prononcer."
+        },
+        {
+          "option": "C",
+          "text": "Il aurait aimé se mettre déjà au travail."
+        },
+        {
+          "option": "D",
+          "text": "Il a trouvé son supérieur peu disponible."
+        }
+      ],
+      "audioFile": "test-3_q12.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors, comment s'est passé cette première journée dans la vie active ? Plus tôt bien, les collègues ont été très accueillants. Et avec ton chef, tu m'avais dit qu'il était un peu froid ? Ben, en fait, il a été très sympa. Il m'a présenté à toute l'équipe, fait visiter les locaux et montré mon bureau, qui est très grand. Je n'en venais pas. Bienvenue dans le monde professionnel, Alex. Tu n'es pas au bout de tes découvertes. Quel bilan Alex tire-t-il de sa première journée de travail ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Inviter des amis chez elles."
+        },
+        {
+          "option": "B",
+          "text": "Rendre visite à un ami."
+        },
+        {
+          "option": "C",
+          "text": "Faire des courses."
+        },
+        {
+          "option": "D",
+          "text": "Manger en plein air."
+        }
+      ],
+      "audioFile": "test-3_q13.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors c'est d'accord, nous avons un pic nix à me dire prochain. Oui, mais cela dépendra aussi du temps. S'il pleut, Pierre a proposé d'aller chez lui. Il a une maison de campagne avec une grande verranda qui s'ouvre sur le jardin. Ah oui ? Alors c'est d'accord ? Tu as porté sa lad ? Oui, et toi défruis. Pierre s'occupera des boissons et du pain. Bon, espérons qu'il fera beau. Que veulent faire ces personnes ? Sam dit, s'il ne pleut pas.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle n’existe plus depuis un moment."
+        },
+        {
+          "option": "B",
+          "text": "Il n’est pas dans la bonne rue."
+        },
+        {
+          "option": "C",
+          "text": "Il s’est trompé d’adresse et de nom."
+        },
+        {
+          "option": "D",
+          "text": "Le passant ignore où elle se trouve."
+        }
+      ],
+      "audioFile": "test-3_q14.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour monsieur, je cherche la pharmacie bolée. C'est dans le coin je crois. Oh mon garçon ça fait longtemps que c'est plus une pharmacie, c'est une laverie automatique maintenant. Monsieur bolet il est mort, il y a cinq ans. Ah bon ? Mais c'est ma mère qui me l'indiquait. Vous êtes sûr qu'elle n'est plus là ? Bien sûr, ça fait 20 ans que j'habite le quartier alors je le connais une pharmacie. Il y en a une autre mais dans deux rues, à droite, c'est pas loin. Pourquoi le jeune homme ne trouve-t-il pas la pharmacie bolée ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour conseiller un livre."
+        },
+        {
+          "option": "B",
+          "text": "Pour discuter d’écologie."
+        },
+        {
+          "option": "C",
+          "text": "Pour parler de sa ville."
+        },
+        {
+          "option": "D",
+          "text": "Pour raconter un voyage."
+        }
+      ],
+      "audioFile": "test-3_q15.mp3",
+      "correctAnswer": "C",
+      "transcript": "Raffika de bufalo, bienvenue dans la Terre et Belle. Bonjour Marc. Alors, nous sommes ravis de vous avoir à l'entente parce qu'on n'a jamais eu personne de bufalo. Vous allez nous apprendre des choses. Ça se trouve vous déjà. Totalement à l'ouest de l'état de New York. C'est limite trop du Canada. C'est drôle comme non, il n'y a pas spécialement de bufles ou de choses comme ça. Non. D'après la légende, ça vient de bufleuves. Un nom donné par les explorateurs français. Enfin, c'est l'histoire qu'on raconte.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À quel moment il pourra poser des congés."
+        },
+        {
+          "option": "B",
+          "text": "Dans quelle ville il devra partir en mission."
+        },
+        {
+          "option": "C",
+          "text": "Qui sera de permanence au mois d’août."
+        },
+        {
+          "option": "D",
+          "text": "S’il sera autorisé à suivre un stage en été."
+        }
+      ],
+      "audioFile": "test-3_q16.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour Monique. Bonjour Olivier, que puisse pour vous ? Je viens vous voir au sujet de mes vacances. Je voudrais les prendre en juillet. Je sais que certains collègues seront en formation et d'autres en extérieur pour les présentations de nos produits sur les marchés d'Europe. Et ce que cela sera possible ? Nous aurons peut-être besoin de vous effectivement. Je vais réfléchir et je vous donne ma réponse cette semaine. Je vous remercie. Permettez-moi juste de vous rappeler que l'été dernier j'ai travaillé tout le mois d'août. Que demande Olivier ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour retirer le chéquier arrivé une semaine avant."
+        },
+        {
+          "option": "B",
+          "text": "Pour vérifier le renouvellement de son chéquier."
+        },
+        {
+          "option": "C",
+          "text": "Pour savoir quand il aura son carnet de chèques."
+        },
+        {
+          "option": "D",
+          "text": "Pour corriger l’orthographe de son nom sur son chéquier."
+        }
+      ],
+      "audioFile": "test-3_q17.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour Madame, je suis venu hier ouvrir un compte, mais je n'ai pas bien compris quand je recevrais le chiquier commandé par vos soins. – Vous me rappelez votre nom et votre numéro de compte ? – Bien sûr, je m'appelle Cloutier, Pierre Cloutier. Voici mon numéro de compte ouvert hier dans cette agence. – Très bien. Pour un premier chiquier, comptez au moins une petite semaine. Puis on le commande automatiquement et ça prend 48 heures. – Voilà, il sera votre disposition soit au guichet, soit envoyant d'accuser de réception votre domicile. – Que souhaitez-vous ? – Et bien, je préfère passer le prendre en fin de semaine. Je serai sûr de l'avoir. – Très bien. A bientôt, monsieur. Pourquoi l'homme se rentre-t-il dans une banque ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour confirmer un rendez-vous."
+        },
+        {
+          "option": "B",
+          "text": "Pour demander un entretien."
+        },
+        {
+          "option": "C",
+          "text": "Pour proposer un service."
+        },
+        {
+          "option": "D",
+          "text": "Pour signaler un retard."
+        }
+      ],
+      "audioFile": "test-3_q18.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour, c'est un message de GRD Solutions pour M. Lalande. Je vous appelais au sujet du problème que vous avez rencontré en installant notre logiciel des pays-mages. Nous avons un technicien qui pourrait vous dépâner et venir sur site rapidement. Vous pouvez me recontacter jusqu'à 18h30 au 01, 28, 12, 87, 43. Bonne journée. Pourquoi cette personne laisse-t-elle un message ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il dînera au restaurant."
+        },
+        {
+          "option": "B",
+          "text": "Il ira au cinéma."
+        },
+        {
+          "option": "C",
+          "text": "Il restera chez lui."
+        },
+        {
+          "option": "D",
+          "text": "Il se rendra au théâtre."
+        }
+      ],
+      "audioFile": "test-3_q19.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour Marc, c'est Marie. Tu viens aussi némas ce soir ? Non, je suis désolé, je suis trop fatigué. Je vais rester chez moi. Quelle dommage ! Et pour le théâtre, ce week-end ? Oui, je viendrai. Par contre, je ne pourrai pas manger au restaurant. Que fera Marc ce week-end ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les jouets éloignent ses enfants de leurs camarades de classe."
+        },
+        {
+          "option": "B",
+          "text": "Les derniers jeux offerts à ses enfants sont décevants."
+        },
+        {
+          "option": "C",
+          "text": "Ses enfants jouent beaucoup et travaillent moins à l’école."
+        },
+        {
+          "option": "D",
+          "text": "Un de ses enfants a du mal à respecter les règles du jeu."
+        }
+      ],
+      "audioFile": "test-3_q20.mp3",
+      "correctAnswer": "D",
+      "transcript": "Lucie a trois enfants et pour Noël, ils ont reçu des jeux de société. Ces jeux les passionnent, ils jouent beaucoup avec leurs copains ou encore avec leurs cousins. Mais nous dit Lucie, mon fils de 6 ans provoque régulièrement des drames parce qu'il triche. Une situation à laquelle tous les parents de jeunes enfants sont un jour ou l'autre confronté. Quel problème cette mère rencontre-t-elle ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De changer leurs pneus."
+        },
+        {
+          "option": "B",
+          "text": "De réviser leur voiture."
+        },
+        {
+          "option": "C",
+          "text": "De se montrer prudent."
+        },
+        {
+          "option": "D",
+          "text": "De suivre une formation."
+        }
+      ],
+      "audioFile": "test-3_q21.mp3",
+      "correctAnswer": "C",
+      "transcript": "Chers auditeurs, au volant, restez vigilant, l'hiver peut vous surprendre. Que vous soyez expérimenté ou non, surtout quand il neige beaucoup comme aujourd'hui, ralentissé et avant de prendre la route, n'oubliez pas de consulter Québec 511 sur le web. Et pour les jeunes conducteurs, nous rappelons que le concours des routes l'hiver vous offre la possibilité de gagner un cours de conduite préventive en condition évernale. N'hésitez pas à participer. Que conseil l'animateur radio aux automobilistes?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La chute de la production de miel."
+        },
+        {
+          "option": "B",
+          "text": "La diminution du nombre d’apiculteurs."
+        },
+        {
+          "option": "C",
+          "text": "La mutation de l’habitat des abeilles."
+        },
+        {
+          "option": "D",
+          "text": "Les menaces d’attaques d’essaims en ville."
+        }
+      ],
+      "audioFile": "test-3_q22.mp3",
+      "correctAnswer": "C",
+      "transcript": "Parmi les victimes de la folie destructrice de l'homme, les abeilles, en cause l'utilisation dans l'agriculture de pesticides très puissants qui sont des poisons mortelles pour les essins d'abeilles et conséquent s'inattendu, c'est finalement en ville que les abeilles finissent par trouver refuges. Écoutez le reportage de Gaël de Tanneux, c'est le monde à l'envers. Aujourd'hui, les abeilles préfèrent la ville à la campagne, car sur les toits, la culture n'a pas accrède les effets des pesticides. En ville, les abeilles meurent moins vite et elles produisent du miel en grande quantité. Paradoxe assez incroyable, on perd moins des sains et les apicuteurs demandent au gouvernement d'interdire tous les pesticides qui peuvent nuire à la santé des abeilles.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La créativité."
+        },
+        {
+          "option": "B",
+          "text": "La disponibilité."
+        },
+        {
+          "option": "C",
+          "text": "La mobilité."
+        },
+        {
+          "option": "D",
+          "text": "La persuasion."
+        }
+      ],
+      "audioFile": "test-3_q23.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bienvenue à tous. Ce colloque est intitulé travail et modernité car nous devons changer notre manière d'appréhender le travail au sein d'une société en pleine mutation. Nous entrons en effet dans l'air de la communication interplanétaire. Nul ne peut se contenter d'évoluer à l'intérieur des frontières de son pays. Il faut étudier, voyager, communiquer et surtout savoir changer de métier de pays avec souplesse.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il intéresse très peu les vacanciers."
+        },
+        {
+          "option": "B",
+          "text": "Il offre des services de qualité supérieure."
+        },
+        {
+          "option": "C",
+          "text": "Il permet le développement compagnes."
+        },
+        {
+          "option": "D",
+          "text": "Il souffre d’une augmentation des tarifs."
+        }
+      ],
+      "audioFile": "test-3_q24.mp3",
+      "correctAnswer": "B",
+      "transcript": "Les Français sont de plus en plus nombreux à rechercher les loisirs de planères, et le camping n'est plus seulement choisi pour de simple raison économique, puisque l'entreôve des terrains 5 étoiles qui proposent même des restaurants gastronomiques et des salles de bien privés. Le mot camping commence d'ailleurs à laisser la place à hôtellerie de planères. Capronton sur le camping.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a d’abord une vocation caritative."
+        },
+        {
+          "option": "B",
+          "text": "Elle concerne une seule branche d’activité."
+        },
+        {
+          "option": "C",
+          "text": "Elle est issue d’une initiative régionale."
+        },
+        {
+          "option": "D",
+          "text": "Elle permet la réduction du gaspillage."
+        }
+      ],
+      "audioFile": "test-3_q25.mp3",
+      "correctAnswer": "A",
+      "transcript": "L'économie circulaire, c'est le réemploi, la réparation, le partage, la location et le recyclage des matériaux, lorsque la matière redevient un matière, la boucle, le cercle et boucle. Oui, alors ? Et c'est le cas du cheveux pistol ? Oui, depuis 30 ans, l'entreprise le relait collecte et trit les vêtements que vous ne voulez plus porter. Et depuis 30 ans, elle fait de l'économie circulaire en fait sans le savoir, car à l'origine, il s'agissait surtout de réinsérer des personnes en difficulté. Que nous apprends l'intervenant sur l'économie circulaire ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il faut obtenir l’accord de la famille."
+        },
+        {
+          "option": "B",
+          "text": "Il faut prouver la nécessité de la démarche."
+        },
+        {
+          "option": "C",
+          "text": "Il y a de nombreux documents à rassembler."
+        },
+        {
+          "option": "D",
+          "text": "Il y a des frais de procédure élevés."
+        }
+      ],
+      "audioFile": "test-3_q26.mp3",
+      "correctAnswer": "B",
+      "transcript": "Le prénom que vos parents vous ont donné vos rebuts, vous pouvez en changer, mais ce n'est pas une simple formalité. Il faut obligatoirement faire appel à un avocat qui dépose le dossier auprès du tribunal de grand instance du lieu de naissance ou du domicile du demandeur. La principale difficulté, comme le souligne maître David Bachelard, est de parvenir à convaincre les juges du bien-fondé de sa requête. On peut changer de prénom à condition de justifier d'un intérêt légitime. La franchisation par exemple, mais ça peut être également des personnes qui souhaitent mettre en adéquation, leur prénom avec leur conviction religieuse, et puis il y a des cas beaucoup plus atypiques. Une personne qui souffre de son prénom parce qu'il a un caractère quelque peu ridicule qui rencontre des difficultés ? Pourquoi changer de prénom peut-il s'avérer difficile ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il trouve que cela lui coûte trop cher."
+        },
+        {
+          "option": "B",
+          "text": "Il pense que cela ne lui est plus utile."
+        },
+        {
+          "option": "C",
+          "text": "Il trouve que l’augmentation est injustifiée."
+        },
+        {
+          "option": "D",
+          "text": "Il pense qu’il aurait dû être prévenu."
+        }
+      ],
+      "audioFile": "test-3_q27.mp3",
+      "correctAnswer": "D",
+      "transcript": "Allô, bonjour, madame, c'est monsieur Etienne. J'ai reçu mon relevé bancaire et je vois que mon abonnement au service en ligne y a augmenté de 5%. C'est pas beaucoup certes mais est ce normal. Oui, oui, je vous rassure, c'est bien normal. Tout de nos tarifs ont subi une augmentation au premier janvier. Peut-être mais je n'ai reçu aucun courrier pour ma vertille. Vous avez raison, mais nos conditions par effet sont affichées à l'agence. Cela ne justifie pas que vous n'avertissez pas vos clients. Alors je vous demande de résilier cet abonnement au plus vite. Pourquoi le client demande-t-il la résiliation de son abonnement bancaire ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les critères de sélection sont particulièrement stricts."
+        },
+        {
+          "option": "B",
+          "text": "Les diplômes sont tous obtenus avec une mention."
+        },
+        {
+          "option": "C",
+          "text": "Les enseignants sont recrutés dans le monde entier."
+        },
+        {
+          "option": "D",
+          "text": "Les étudiants sont inscrits à des cours particuliers."
+        }
+      ],
+      "audioFile": "test-3_q28.mp3",
+      "correctAnswer": "A",
+      "transcript": "On est aujourd'hui à Saint-Louis du Sénégal à l'université Gaston Berger. C'est la deuxième université du pays avec 10 fois moins d'étudiants qu'à Dakar. Elle a échappé à l'arrivée en masse des étudiants pour une raison simple. C'est ce que nous explique le rector de l'université. L'université a été créée pour développer l'excellence. Nous avons mis en place la sélection pour assurer la réussite des étudiants que nous recrutons sur la base des résultats du bac qui doit être obtenu avec mention. Du coup le recrutement n'est pas seulement local, on vient de partout pour s'inscrire ici. Et comme les étudiants ont un encadrement fort, les taux de réussite sont présélevés.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De maigrir plus rapidement."
+        },
+        {
+          "option": "B",
+          "text": "De manger sans compter."
+        },
+        {
+          "option": "C",
+          "text": "De s’entraîner moins souvent."
+        },
+        {
+          "option": "D",
+          "text": "De vivre plus longtemps."
+        }
+      ],
+      "audioFile": "test-3_q29.mp3",
+      "correctAnswer": "A",
+      "transcript": "Et on termine avec vous, Janie, qui pose une grande question existentielle, marcher ou courir. Ça dépend, c'est ce qui ressort de quelques études récentes qui ont opposé les deux exercices et mesurer leurs effets. L'une d'elles a été publiées le mois dernier dans la revue Medicine and Science and Sports and Exercise, conclusion. En ce qui concerne la perte de poids, c'est la course qu'il emporte au la main. Les coureurs sont plus mains, moins de surcharge pondérale que les marcheurs. Et passer l'âge de 55 ans, c'est encore plus vrai, même si le nombre de kilomètres par coulure à la course par semaine et minime, y'a une différence entre les coureurs et les marcheurs et la course pour être les faits de la course sur la pétive. Selon le chroniqueur, que permet la course par rapport à la marche ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aujourd’hui, être à la mode est une préoccupation superficielle."
+        },
+        {
+          "option": "B",
+          "text": "Il faut porter des vêtements adaptés à toutes circonstances."
+        },
+        {
+          "option": "C",
+          "text": "La société actuelle donne trop de place a l’apparence."
+        },
+        {
+          "option": "D",
+          "text": "La tenue vestimentaire influence l’état psychologique."
+        }
+      ],
+      "audioFile": "test-3_q30.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour à tous, je n'ai rien à me mettre. Avez-vous déjà prononcer cette phrase devant votre armoire pleine de vêtements ? Quelles sont les basiques de votre garde-robe ? Avez-vous une tenue fétiche que vous enfilée lorsque vous voulez jouer la carte de la sécurité ? Que portez pour un premier rendez-vous, pour un entretien d'embauche, pour un week-end à la campagne ? Ces questions semblent futiles. La mode nous paraît parfois un luxe superflu et on opose souvent l'être et le paraître. Mais faites l'expérience, si vous êtes femme, quelle que soit votre gabarit en filet une robe qui vous met en valeur de je lis chaussure, une touche de rouge à lèvres, peut-être, vous vous sentirz sans aucun doute, plus sûr de vous, votre caractère en sera peut-être même transformé.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils habitent plus longtemps en location."
+        },
+        {
+          "option": "B",
+          "text": "Ils perçoivent un salaire plus élevé."
+        },
+        {
+          "option": "C",
+          "text": "Ils s’investissent dans des associations."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont tentés par les dépenses."
+        }
+      ],
+      "audioFile": "test-3_q31.mp3",
+      "correctAnswer": "D",
+      "transcript": "Les moins de 30 ans ne représentent que 10% des locataires, pourtant ils dépensent plus pour se logir en moyenne 6000 euros par an, soit 42% de plus que les autres. Ils ont également des revenus plus faibles que leurs parents ou même âge, alors qu'ils sont nettement plus diplômés. Et la différence en France est nettement plus importante que dans les pays européens comparables. Mais ça ne freine pas leur envie de consommer, hein. Il enfaudrait plus le crédot constat que leur apétite consommation est plus important que celui de leurs ennés, d'autant plus que peu intéressés par les structures sociales existantes, les jeunes s'identifient à des groupes dont le point commun est justement la consommation. C'est le règne de la consommation symbole et le triomphe du marketing. Qu'est-ce qui différencie les moins de 30 ans des générations précédentes ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des prédispositions pour les professions techniques."
+        },
+        {
+          "option": "B",
+          "text": "L’aspect magique de la métamorphose de la matière."
+        },
+        {
+          "option": "C",
+          "text": "Le désintérêt pour les métiers soi-disant intellectuels."
+        },
+        {
+          "option": "D",
+          "text": "Une rémunération à la hauteur du talent de chacun."
+        }
+      ],
+      "audioFile": "test-3_q32.mp3",
+      "correctAnswer": "B",
+      "transcript": "Je sais que vous vous allez fréquemment à la rencontre des jeunes au sein de l'association qui tendent de promouvoir les métiers des métaux. Est-ce que ce sont des métiers qui font rêver aujourd'hui les jeunes ? Il y a une dimension mystique autour de ces artistes un à du fait, la transformation de la barre de métal au feu, à toujours fasciner le profane. L'alchimie qui permet de voir la transformation dans l'ingône métal en eu une oeuvre finie, à toujours émerveriller et donc on attire assez facilement les jeunes versés savoir-faire, notamment en ce qui concerne la ferrandridarre, nous, j'organisons... On est une dimension artistique de créativité reprise. Voilà tout à fait.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Donner des conseils de préparation."
+        },
+        {
+          "option": "B",
+          "text": "Éviter de faire attendre les acheteurs."
+        },
+        {
+          "option": "C",
+          "text": "Faire connaître des aliments oubliés."
+        },
+        {
+          "option": "D",
+          "text": "Respecter le goût des consommateurs."
+        }
+      ],
+      "audioFile": "test-3_q33.mp3",
+      "correctAnswer": "A",
+      "transcript": "et certaines légumes qui sont moins bien connus d'autres. Oui, la courge en 30, c'est quelque chose qui, vraiment, les gens la regardent avec un point d'éregation, qu'est-ce que je vais faire avec ça ? Donc il faut être imaginatif comme producteur pour tenter les gens de le cuisiner, puis on comprend que le temps est tellement précieux, les gens ont pas le temps, donc, faut essayer de leur trouver des trucs. Que doit faire cette personne pour vendre ces légumes ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La publicité diffusée par les entreprises."
+        },
+        {
+          "option": "B",
+          "text": "L’attirance pour des produits innovants."
+        },
+        {
+          "option": "C",
+          "text": "Le besoin de ressembler aux autres."
+        },
+        {
+          "option": "D",
+          "text": "L’imitation des attitudes des adultes."
+        }
+      ],
+      "audioFile": "test-3_q34.mp3",
+      "correctAnswer": "C",
+      "transcript": "Déjà à l'âge de 4-5 ans on peut dire ils sont attirés par des marques, ils veulent t'avoir leur look, c'est quand même terrible de s'apercevoir que tout petit déjà on est sous influence en fait, c'est ça qu'on peut dire. Alors c'est vrai qu'on se rend compte que l'âge à partir duquel les enfants commencent à s'intéresser à cette notion de marque a diminué, c'est-à-dire que le fait que les enfants veuillent une marque particulière, ça a toujours existé, il ne faut pas se le rééquer. Faites nommé un effectivement n'est pas nouveau, mais l'âge décroit sensiblement, évidemment la socialisation joue un rôle puisque l'enfant est toujours sous l'influence de ses parents, il va vouloir faire comme les autres parce qu'il y a les faits de groupe, on ne veut pas être mis à part.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La qualité croissante des résultats."
+        },
+        {
+          "option": "B",
+          "text": "Les aménagements hydrauliques."
+        },
+        {
+          "option": "C",
+          "text": "L’expérience de ses collègues."
+        },
+        {
+          "option": "D",
+          "text": "L’importance de pieds de vigne."
+        }
+      ],
+      "audioFile": "test-3_q35.mp3",
+      "correctAnswer": "A",
+      "transcript": "Depuis quelques années, des vignorons ont investi des sommets importantes au Québec pour se lancer dans une nouvelle culture, comme Daniel Desmoulins qui a ouvert le vignoble l'ange gardien en face du fleuve Saint Laurent. Faire du vin au Québec, c'est un challenge. Je serais peut-être pas parti là-dessus il y a 20 ans, mais je trouvais que les produits étaient de mieux en mieux et c'est pour ça qu'il y a 10 ans, avec ma femme, on a dit, on va se lancer. Dans le vin, je pense que l'on a des produits extrêmement intéressants parce qu'il y a un petit peu d'acidité. Puis il y a toujours le 20 glace, on a la température pour ça. On cueille le raisin fin de s'en débûge en vie. Qu'est-ce qui a décidé, Daniel Desmoulins a démarré son activité ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un cours de musique sensorielle."
+        },
+        {
+          "option": "B",
+          "text": "Une école de danse pluridisciplinaire."
+        },
+        {
+          "option": "C",
+          "text": "Un emploi de professeur vacataire."
+        },
+        {
+          "option": "D",
+          "text": "Un stage de gymnastiques rythmiques."
+        }
+      ],
+      "audioFile": "test-3_q36.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors ce cours avec François ? J'ai adoré, il a vraiment le chic pour nous faire ressentir la musique. Ça m'a vraiment donné envie de continuer du coup. Comment m'écoute le trimestre ? C'est 15 euros l'heure, mais si vous prenez un abonnement, ça vous reviendra moins cher. Et quels sont les conditions ? Il faut prendre au moins 10 cours dans les trois mois à venir, ou 25 dans les 6 mois. Après, vous avez aussi la formule sur l'année qui revient à 8 euros le cours. Ah oui, c'est intéressant parce que je viens à la fois pour le classique et pour les claquettes. En même temps, il faut que je sois sûr de pouvoir m'engager. À vous de voir, cela dit vous pouvez changer de formule à tout moment. Que recherche la cliente ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la mise en vente libre de jouets sans contrôle sanitaire."
+        },
+        {
+          "option": "B",
+          "text": "De la tendance des adultes à s’approprier les jouets des enfants."
+        },
+        {
+          "option": "C",
+          "text": "De l’intérêt croissant suscité par les jouets tout au long de l’année."
+        },
+        {
+          "option": "D",
+          "text": "Du niveau de toxicité maximal toléré dans la fabrication des jouets."
+        }
+      ],
+      "audioFile": "test-3_q37.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour à tous, Noël est passé et bien maintenant on va s'intéresser aux jouets et à leur conception de je pensais qu'on ne pouvait pas mettre un jouet sur le commerce si il était pas simple pour les enfants et pour les grands cibles, il y a des grands qui jouent aussi un petit peu normal. Alors il est vrai que pour les jouets il existe des réglementations qui s'appliquent, notamment sur l'interdiction de certaines substances chimiques qui ne doivent pas être présentes dans les jouets ou alors avec une limite de concentration à ne pas dépasser. Après comme tous les produits de consommation mis sur le marché, il n'y a pas d'autorisation de mis sur le marché comme ça existe pour les médicaments. De quoi s'étonne le premier interlocuteur ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle est trop éloignée des orientations politiques actuelles."
+        },
+        {
+          "option": "B",
+          "text": "Elle fait référence à des événements historiques douloureux."
+        },
+        {
+          "option": "C",
+          "text": "Elle fait ressurgir des rivalités ou des antagonismes oubliés."
+        },
+        {
+          "option": "D",
+          "text": "Elle remet en cause la domination faite de certains pays."
+        }
+      ],
+      "audioFile": "test-3_q38.mp3",
+      "correctAnswer": "A",
+      "transcript": "Avant hier, dans une très bulle officielle, une élu française a brisé un tabou et sans doute heureusement. En parlant des États-Unis d'Europe, comme de l'objectif ultime du processus d'unification européenne, elle a d'un coup redonnait une clarté à cette entreprise si complexe qu'elle en est devenu obscure à temps d'Europe. De crainte de passer pour de doureveurs, romantiques, utopistes, ignorants des réalités politiques, même les plus déterminés des partisans de l'unité de l'Europe, nos et plus employés l'expression de Victor Hugo. « On ne peut pas, dit-on, ce sera brisé net un consensus, ce serait rompre avec certaines nations, soucis-t-et de nouvelles corales bien plus violentes encore que celle du traité constitutionnel. L'idée véhiculée par les États-Unis d'Europe, c'est-à-dire des États soumis à un pouvoir fédéral, n'est pas du tout à l'ordre du jour. » »",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Acheter des livres sur le bonheur rend heureux."
+        },
+        {
+          "option": "B",
+          "text": "Chacun de nous est prédisposé au bonheur."
+        },
+        {
+          "option": "C",
+          "text": "Des cours de bonheur s’imposent dès l’enfance."
+        },
+        {
+          "option": "D",
+          "text": "L’accès au bonheur nécessite du travail."
+        }
+      ],
+      "audioFile": "test-3_q39.mp3",
+      "correctAnswer": "D",
+      "transcript": "Peut-être au reste du mot aussi, faire l'acquisition de l'un de ces nombreux manuels du bonheur proposé par la Librérie Errol, cela m'aurait peut-être aidé à positiver, à voir les choses autrement comme le preu ne justement s'hésouvrage. Inségeu ne saurait pas rentrer avec la sensation un peu déprimante, je dois le dire, que pour être heureux, et bien il faut faire des efforts, le bonheur n'est pas iné, nous disent les spécialistes, il s'apprend. Et donc au rayon bonheur de la Librérie, donc je n'en demande pas, il y a bien une éthiquette bonheur sur un rayon, les manuels proposent le red, un grand coup d'exercice, de conseils, rédigé généralement à l'imperatif, ne vous souciez pas du regard des autres.",
+      "repeatedCount": 2
+    }
+  ]
+}

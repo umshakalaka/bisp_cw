@@ -1,0 +1,15 @@
+.container {
+  background: var(--border-color);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.audio {
+  width: 100%;
+}
+
+.button {
+  align-self: flex-start;
+}

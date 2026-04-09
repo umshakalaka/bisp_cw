@@ -1,0 +1,1395 @@
+{
+  "month": "fevrier",
+  "year": "2026",
+  "predictionDate": "2026-01-31T12:31:37.374Z",
+  "methodology": {
+    "description": "Predictions based on historical patterns of question repetition, temporal analysis, and topic distribution",
+    "factors": [
+      "Questions that appeared 12 months ago (février 2025)",
+      "Questions that appeared 24 months ago (février 2024)",
+      "Questions from months with high repetition correlation",
+      "Topic frequency analysis across historical February data",
+      "Temporal pattern matching (most common month differences)"
+    ]
+  },
+  "expectedQuestionCounts": {
+    "tache2": 46,
+    "tache3": 47
+  },
+  "topicPredictions": {
+    "information": {
+      "historicalFrequency": 117,
+      "probability": "5.85"
+    },
+    "culture": {
+      "historicalFrequency": 68,
+      "probability": "3.40"
+    },
+    "travail": {
+      "historicalFrequency": 64,
+      "probability": "3.20"
+    },
+    "ami": {
+      "historicalFrequency": 62,
+      "probability": "3.10"
+    },
+    "argent": {
+      "historicalFrequency": 49,
+      "probability": "2.45"
+    },
+    "voyage": {
+      "historicalFrequency": 47,
+      "probability": "2.35"
+    },
+    "famille": {
+      "historicalFrequency": 39,
+      "probability": "1.95"
+    },
+    "opinion": {
+      "historicalFrequency": 32,
+      "probability": "1.60"
+    },
+    "temps": {
+      "historicalFrequency": 31,
+      "probability": "1.55"
+    },
+    "etudes": {
+      "historicalFrequency": 30,
+      "probability": "1.50"
+    },
+    "transport": {
+      "historicalFrequency": 23,
+      "probability": "1.15"
+    },
+    "loisirs": {
+      "historicalFrequency": 21,
+      "probability": "1.05"
+    },
+    "logement": {
+      "historicalFrequency": 18,
+      "probability": "0.90"
+    },
+    "societe": {
+      "historicalFrequency": 18,
+      "probability": "0.90"
+    },
+    "conseil": {
+      "historicalFrequency": 16,
+      "probability": "0.80"
+    }
+  },
+  "likelySourceMonths": [
+    {
+      "month": "septembre",
+      "frequency": 78,
+      "pattern": "septembre-7"
+    },
+    {
+      "month": "aout",
+      "frequency": 75,
+      "pattern": "aout-6"
+    },
+    {
+      "month": "decembre",
+      "frequency": 72,
+      "pattern": "decembre-10"
+    },
+    {
+      "month": "janvier",
+      "frequency": 64,
+      "pattern": "janvier-1"
+    },
+    {
+      "month": "mars",
+      "frequency": 60,
+      "pattern": "mars-1"
+    },
+    {
+      "month": "novembre",
+      "frequency": 58,
+      "pattern": "novembre-3"
+    },
+    {
+      "month": "juillet",
+      "frequency": 48,
+      "pattern": "juillet-17"
+    },
+    {
+      "month": "octobre",
+      "frequency": 44,
+      "pattern": "octobre-4"
+    },
+    {
+      "month": "novembre",
+      "frequency": 42,
+      "pattern": "novembre-9"
+    },
+    {
+      "month": "decembre",
+      "frequency": 40,
+      "pattern": "decembre-2"
+    }
+  ],
+  "predictedQuestions": {
+    "tache2": [
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Agence immobilière : Vous cherchez à louer ou acheter un logement. Interrogez un agent immobilier sur les différentes options qui s’offrent à vous, comme les prix, l’emplacement, et les conditions de location.",
+        "highlightedText": "Interrogez un agent immobilier sur les différentes options qui s’offrent à vous, comme les prix, l’emplacement, et les conditions de location.",
+        "topics": [
+          "logement",
+          "argent"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Premier jour de travail : Renseignez-vous auprès de votre ami sur la manière dont s’est déroulé son premier jour dans son nouvel emploi (l’atmosphère, les missions réalisées, l’accueil des collègues, etc.).",
+        "highlightedText": "(l’atmosphère, les missions réalisées, l’accueil des collègues, etc.)",
+        "topics": [
+          "travail",
+          "societe",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Cours de musique : Votre voisine a un professeur de musique à domicile et cela vous intéresse. Demandez-lui des informations sur les cours proposés (tarifs, instruments enseignés, fréquence, niveau requis, etc.).",
+        "highlightedText": "Demandez-lui des informations sur les cours proposés (tarifs, instruments enseignés, fréquence, niveau requis, etc.)",
+        "topics": [
+          "etudes",
+          "argent",
+          "culture",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Voyage à la campagne : Vous planifiez un séjour à la campagne. Demandez à votre ami s’il aimerait vous accompagner et renseignez-vous sur les activités à faire, la durée du séjour et les options d’hébergement.",
+        "highlightedText": "Demandez à votre ami s’il aimerait vous accompagner et renseignez-vous sur les activités à faire, la durée du séjour et les options d’hébergement",
+        "topics": [
+          "voyage",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Je suis votre ami(e) et je réside au Canada. Vous venez d’arriver et vous avez des questions sur le travail. Je suis là pour y répondre, n’hésitez pas à me demander !",
+        "highlightedText": "Vous venez d’arriver et vous avez des questions sur le travail",
+        "topics": [
+          "travail",
+          "ami",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "En vacances au Canada, vous souhaitez aller au cinéma. Vous demandez à un ami qui y travaille des informations sur les types de films proposés, les horaires et les tarifs pour faire votre choix.",
+        "highlightedText": "Vous demandez à un ami qui y travaille des informations sur les types de films proposés, les horaires et les tarifs pour faire votre choix",
+        "topics": [
+          "travail",
+          "etudes",
+          "loisirs",
+          "argent",
+          "ami",
+          "temps",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Un ami revient de vacances au bord de la mer et partage son expérience. Vous l’interrogez sur la destination, les activités disponibles et les coûts afin d’organiser un séjour similaire.",
+        "highlightedText": "Vous l’interrogez sur la destination, les activités disponibles et les coûts afin d’organiser un séjour similaire",
+        "topics": [
+          "loisirs",
+          "culture",
+          "ami",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Vous devez rédiger un article pour une revue littéraire et cherchez un livre à présenter. Vous interrogez un ami francophone sur ses lectures récentes pour obtenir des suggestions et des idées.",
+        "highlightedText": "Vous interrogez un ami francophone sur ses lectures récentes pour obtenir des suggestions et des idées",
+        "topics": [
+          "culture",
+          "ami",
+          "conseil"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Un ami a participé à un jeu organisé par une chaîne de télévision. Vous l’interrogez sur son expérience, y compris les conditions d’inscription, le contenu du jeu et son intérêt, pour décider de participer vous-même.",
+        "highlightedText": "Vous l’interrogez sur son expérience, y compris les conditions d’inscription, le contenu du jeu et son intérêt, pour décider de participer vous-même",
+        "topics": [
+          "culture",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Lors de votre première visite dans une ville, vous souhaitez comprendre le fonctionnement des transports en commun. Vous posez des questions à un employé de l’agence de transport sur les types de transports, les tarifs et les horaires.",
+        "highlightedText": "Vous posez des questions à un employé de l’agence de transport sur les types de transports, les tarifs et les horaires",
+        "topics": [
+          "transport",
+          "sante",
+          "argent",
+          "temps",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Votre directeur vous annonce que vous allez partir en stage de formation au Canada pendant 15 jours. Avant votre départ, vous lui posez des questions sur l’organisation du séjour, notamment sur l’hébergement et les transports.",
+        "highlightedText": "Avant votre départ, vous lui posez des questions sur l’organisation du séjour, notamment sur l’hébergement et les transports",
+        "topics": [
+          "transport",
+          "etudes",
+          "sante",
+          "culture",
+          "information",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Vous venez d’emménager dans un nouveau quartier et souhaitez sortir le soir. Vous interrogez votre voisin sur les lieux à découvrir, les activités disponibles et les tarifs.",
+        "highlightedText": "Vous interrogez votre voisin sur les lieux à découvrir, les activités disponibles et les tarifs",
+        "topics": [
+          "argent",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Un ami part en vacances et vous demande de garder son animal de compagnie. Avant d’accepter, vous lui posez des questions sur son alimentation, ses soins et ses promenades.",
+        "highlightedText": "Avant d’accepter, vous lui posez des questions sur son alimentation, ses soins et ses promenades",
+        "topics": [
+          "loisirs",
+          "alimentation",
+          "culture",
+          "ami",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Vous êtes invité au mariage d’une amie canadienne et souhaitez en savoir plus sur l’événement. Vous demandez des précisions sur le déroulement de la cérémonie, les invités, les cadeaux et la tenue vestimentaire appropriée.",
+        "highlightedText": "Vous demandez des précisions sur le déroulement de la cérémonie, les invités, les cadeaux et la tenue vestimentaire appropriée",
+        "topics": [
+          "famille",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Un ami cherche un appartement à louer, et vous voulez l’aider dans ses recherches. Vous lui posez des questions sur ses critères, comme l’emplacement, le budget et la superficie souhaitée.",
+        "highlightedText": "Vous lui posez des questions sur ses critères, comme l’emplacement, le budget et la superficie souhaitée",
+        "topics": [
+          "logement",
+          "argent",
+          "culture",
+          "ami",
+          "conseil",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Vous devez rédiger un article sur un film pour la revue de votre association culturelle francophone. En quête d’inspiration, vous demandez à un(e) ami(e) francophone de vous recommander des films qu’il/elle a appréciés, en vous renseignant sur leur genre, le lieu où ils ont été projetés et le prix des séances.",
+        "highlightedText": "En quête d’inspiration, vous demandez à un(e) ami(e) francophone de vous recommander des films qu’il/elle a appréciés, en vous renseignant sur leur genre, le lieu où ils ont été projetés et le prix des séances.",
+        "topics": [
+          "argent",
+          "culture",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Vous souhaitez organiser un voyage touristique et vous rendez dans une agence de voyages. Vous échangez avec un(e) employé(e) pour obtenir des informations sur les différentes destinations, les circuits proposés, les tarifs et les activités disponibles.",
+        "highlightedText": "Vous échangez avec un(e) employé(e) pour obtenir des informations sur les différentes destinations, les circuits proposés, les tarifs et les activités disponibles.",
+        "topics": [
+          "etudes",
+          "argent",
+          "voyage",
+          "information",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Vous prévoyez d’organiser une fête de voisinage et souhaitez obtenir des conseils. Vous demandez à votre voisin(e) des recommandations sur les invités à convier, le type de repas à prévoir et l’animation musicale à choisir.",
+        "highlightedText": "Vous demandez à votre voisin(e) des recommandations sur les invités à convier, le type de repas à prévoir et l’animation musicale à choisir.",
+        "topics": [
+          "alimentation",
+          "conseil",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Venant d’emménager dans une nouvelle ville, vous souhaitez rencontrer des gens. Vous demandez conseil à votre voisin(e) sur les meilleurs moyens de faire de nouvelles connaissances et de s’intégrer dans la communauté locale.",
+        "highlightedText": "Vous demandez conseil à votre voisin(e) sur les meilleurs moyens de faire de nouvelles connaissances et de s’intégrer dans la communauté locale.",
+        "topics": [
+          "ami",
+          "conseil"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Vous vous intéressez aux conditions de travail au Canada et souhaitez en savoir plus sur les horaires et les jours de congé. Vous interrogez une personne vivant au Canada afin de comparer ces éléments avec ceux de votre pays.",
+        "highlightedText": "Vous interrogez une personne vivant au Canada afin de comparer ces éléments avec ceux de votre pays.",
+        "topics": [
+          "travail",
+          "voyage",
+          "temps"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Un(e) ami(e) doit s’absenter le temps d’un week-end et vous demande de garder sa fille de 3 ans. Bien que vous la connaissiez déjà, c’est la première fois que vous vous en occupez seul(e) pendant deux jours. Vous lui posez des questions pour mieux connaître ses habitudes alimentaires, ses loisirs préférés et son rythme de sommeil.",
+        "highlightedText": "Vous lui posez des questions pour mieux connaître ses habitudes alimentaires, ses loisirs préférés et son rythme de sommeil.",
+        "topics": [
+          "loisirs",
+          "societe",
+          "ami",
+          "temps",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Un(e) collègue vous propose de l’accompagner voir un spectacle. Avant de donner votre réponse, vous lui posez des questions sur le genre du spectacle, son lieu, son horaire, ainsi que sur l’organisation de la sortie (moyens de transport, personnes présentes, etc.).",
+        "highlightedText": "(moyens de transport, personnes présentes, etc.).",
+        "topics": [
+          "transport",
+          "sante",
+          "loisirs",
+          "temps",
+          "information",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Vous souhaitez découvrir les activités culturelles de votre ville et vous adressez au service culturel de la mairie. Vous posez des questions sur les différentes options disponibles, telles que les activités sportives, les ateliers manuels, les musées ou encore les spectacles, ainsi que sur leur fréquence, leur coût et leur durée.",
+        "highlightedText": "Vous posez des questions sur les différentes options disponibles, telles que les activités sportives, les ateliers manuels, les musées ou encore les spectacles, ainsi que sur leur fréquence, leur coût et leur durée.",
+        "topics": [
+          "sante",
+          "loisirs",
+          "culture",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Vous êtes à la recherche d’un séjour au Canada et vous vous rendez dans une agence de voyage pour obtenir des recommandations. Vous interrogez un(e) employé(e) sur les meilleures destinations, les prix, les logements disponibles et les activités à ne pas manquer.",
+        "highlightedText": "Vous interrogez un(e) employé(e) sur les meilleures destinations, les prix, les logements disponibles et les activités à ne pas manquer.",
+        "topics": [
+          "logement",
+          "argent",
+          "voyage",
+          "conseil"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Alors que vous conduisez au Canada, votre voiture tombe en panne. Vous appelez votre compagnie d’assurance pour savoir quelles solutions sont possibles. Vous posez des questions sur les options de remorquage, les réparations envisageables et la manière dont vous pouvez rentrer chez vous.",
+        "highlightedText": "Vous posez des questions sur les options de remorquage, les réparations envisageables et la manière dont vous pouvez rentrer chez vous.",
+        "topics": [
+          "transport",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Vous souhaitez vous engager dans une association de votre quartier et vous adressez à un bureau d’information. Vous posez des questions sur les types d’associations existantes, les activités proposées, les publics concernés ainsi que sur l’organisation des plannings.",
+        "highlightedText": "Vous posez des questions sur les types d’associations existantes, les activités proposées, les publics concernés ainsi que sur l’organisation des plannings",
+        "topics": [
+          "etudes",
+          "culture",
+          "information",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Vous venez d’arriver au Canada et souhaitez suivre des cours particuliers de français. Avant de vous inscrire, vous interrogez un professeur sur son expérience, sa méthode d’enseignement et les tarifs appliqués.",
+        "highlightedText": "Avant de vous inscrire, vous interrogez un professeur sur son expérience, sa méthode d’enseignement et les tarifs appliqués",
+        "topics": [
+          "etudes",
+          "argent",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Un(e) ami(e) revient d’un séjour en montagne qu’il(elle) a beaucoup apprécié. Vous aimeriez vivre une expérience similaire et lui posez des questions sur la destination, les activités proposées, les possibilités d’hébergement et les conditions de séjour.",
+        "highlightedText": "Vous aimeriez vivre une expérience similaire et lui posez des questions sur la destination, les activités proposées, les possibilités d’hébergement et les conditions de séjour",
+        "topics": [
+          "ami",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Un(e) ami(e) suit des cours de théâtre chaque semaine et cela vous intéresse également. Avant de vous inscrire, vous lui posez des questions sur l’organisation des cours, les horaires, les tarifs et le déroulement des séances.",
+        "highlightedText": "Avant de vous inscrire, vous lui posez des questions sur l’organisation des cours, les horaires, les tarifs et le déroulement des séances",
+        "topics": [
+          "etudes",
+          "argent",
+          "ami",
+          "temps",
+          "information",
+          "organisation"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Vous venez d’emménager au Québec et votre voisin(e) vous invite à un apéritif de bienvenue. Profitez de cette occasion pour lui poser des questions sur la vie du quartier, les commerces, les services disponibles et les activités locales.",
+        "highlightedText": "Profitez de cette occasion pour lui poser des questions sur la vie du quartier, les commerces, les services disponibles et les activités locales",
+        "topics": [
+          "culture",
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "decembre 2025 (2 months ago)",
+        "confidence": "high",
+        "partie": 9,
+        "fullText": "Je suis enseignant de guitare. Vous êtes intéressé(e) par mes leçons. Vous me interrogez sur le déroulement des cours (emplois du temps, prix, genres musicaux, etc.).",
+        "highlightedText": "Vous me interrogez sur le déroulement des cours (emplois du temps, prix, genres musicaux, etc.)",
+        "topics": [
+          "travail",
+          "etudes",
+          "argent",
+          "societe",
+          "temps"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "decembre 2025 (2 months ago)",
+        "confidence": "high",
+        "partie": 9,
+        "fullText": "Je suis votre collègue. Je loue ma maison pendant les vacances d’été. Vous souhaitez la louer et vous me renseignez sur le logement (nombre de chambres, environnement, tarif, etc.).",
+        "highlightedText": "Vous souhaitez la louer et vous me renseignez sur le logement (nombre de chambres, environnement, tarif, etc.)",
+        "topics": [
+          "logement",
+          "loisirs",
+          "environnement",
+          "argent"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "decembre 2025 (2 months ago)",
+        "confidence": "high",
+        "partie": 9,
+        "fullText": "Je suis un(e) ami(e). Je travaille au sein d’une association. Vous souhaitez en savoir plus et vous me interrogez sur ce que je fais (rôle, tâches, temps de travail, etc.).",
+        "highlightedText": "Vous souhaitez en savoir plus et vous me interrogez sur ce que je fais (rôle, tâches, temps de travail, etc.)",
+        "topics": [
+          "travail",
+          "ami",
+          "temps"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "decembre 2025 (2 months ago)",
+        "confidence": "high",
+        "partie": 9,
+        "fullText": "Je suis un(e) collègue. Vous commencez aujourd’hui dans une entreprise canadienne. Vous me interrogez sur l’organisation de l’entreprise (équipes, structure, repas, etc.).",
+        "highlightedText": "Vous me interrogez sur l’organisation de l’entreprise (équipes, structure, repas, etc.)",
+        "topics": [
+          "travail",
+          "alimentation",
+          "organisation"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "high",
+        "partie": 7,
+        "fullText": "Je suis un(e) collègue et je rentre d’un séjour au Canada. Vous êtes intéressé(e) et vous me demandez des informations sur mon voyage (activités, déplacements, loisirs, etc.).",
+        "highlightedText": "Vous êtes intéressé(e) et vous me demandez des informations sur mon voyage (activités, déplacements, loisirs, etc.)",
+        "topics": [
+          "etudes",
+          "loisirs",
+          "voyage",
+          "societe",
+          "information"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "high",
+        "partie": 7,
+        "fullText": "Je suis un(e) voisin(e) et je mets en location une maison qui se trouve près de la plage. Vous êtes curieux(se) et vous me demandez des informations (tarif, équipements, emplacement, etc.).",
+        "highlightedText": "Vous êtes curieux(se) et vous me demandez des informations (tarif, équipements, emplacement, etc.)",
+        "topics": [
+          "logement",
+          "etudes",
+          "argent",
+          "information"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "high",
+        "partie": 7,
+        "fullText": "Je suis un(e) ami(e). Je prévois de partir en voyage et je vous demande de veiller sur mon logement. Vous me demandez des précisions (périodes, responsabilités, instructions, etc.).",
+        "highlightedText": "Vous me demandez des précisions (périodes, responsabilités, instructions, etc.)",
+        "topics": [
+          "logement",
+          "voyage",
+          "culture",
+          "ami"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "high",
+        "partie": 7,
+        "fullText": "Je suis employé(e) dans un service de transport de colis. Vous souhaitez commander un meuble et vous me demandez des renseignements sur les modalités de livraison (coût, durée, transport, etc.).",
+        "highlightedText": "Vous souhaitez commander un meuble et vous me demandez des renseignements sur les modalités de livraison (coût, durée, transport, etc.)",
+        "topics": [
+          "transport",
+          "sante",
+          "information"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "high",
+        "partie": 7,
+        "fullText": "Je suis employé(e) dans un service de transport de colis. Vous souhaitez commander un meuble et vous me demandez des renseignements sur les modalités de livraison (coût, durée, transport, etc.).",
+        "highlightedText": "Vous souhaitez commander un meuble et vous me demandez des renseignements sur les modalités de livraison (coût, durée, transport, etc.)",
+        "topics": [
+          "transport",
+          "sante",
+          "information"
+        ],
+        "repetitionCount": 3,
+        "reasoning": "Has appeared 3 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "medium",
+        "partie": 6,
+        "fullText": "Je propose mes services de cuisine à domicile. Vous organisez un dîner familial et vous me demandez des renseignements concernant mes services (menus proposés, prix, équipements, etc.).",
+        "highlightedText": "Vous organisez un dîner familial et vous me demandez des renseignements concernant mes services (menus proposés, prix, équipements, etc.)",
+        "topics": [
+          "alimentation",
+          "argent",
+          "ami",
+          "information"
+        ],
+        "repetitionCount": 1,
+        "reasoning": "Has appeared 1 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "medium",
+        "partie": 6,
+        "fullText": "Je suis un(e) voisin(e) et je prends souvent la voiture pour mes déplacements. Je vous suggère de faire du covoiturage ensemble. Vous êtes intéressé(e) et vous me demandez des précisions (horaires, coût, organisation, etc.).",
+        "highlightedText": "Vous êtes intéressé(e) et vous me demandez des précisions (horaires, coût, organisation, etc.)",
+        "topics": [
+          "transport",
+          "temps",
+          "organisation"
+        ],
+        "repetitionCount": 1,
+        "reasoning": "Has appeared 1 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "medium",
+        "partie": 6,
+        "fullText": "Je suis employé(e) à l’accueil d’une école de musique. Vous désirez suivre des cours et vous me demandez des renseignements (tarifs, horaires, instruments, etc.).",
+        "highlightedText": "Vous désirez suivre des cours et vous me demandez des renseignements (tarifs, horaires, instruments, etc.)",
+        "topics": [
+          "etudes",
+          "argent",
+          "culture",
+          "temps",
+          "information"
+        ],
+        "repetitionCount": 1,
+        "reasoning": "Has appeared 1 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "medium",
+        "partie": 6,
+        "fullText": "Je suis employé(e) à l’accueil d’un centre sportif. Vous désirez vous inscrire et vous me demandez des informations sur les différents sports disponibles (prix, disciplines, horaires, etc.).",
+        "highlightedText": "Vous désirez vous inscrire et vous me demandez des informations sur les différents sports disponibles (prix, disciplines, horaires, etc.)",
+        "topics": [
+          "etudes",
+          "sante",
+          "argent",
+          "temps",
+          "information"
+        ],
+        "repetitionCount": 1,
+        "reasoning": "Has appeared 1 times before"
+      },
+      {
+        "source": "novembre 2025 (3 months ago)",
+        "confidence": "medium",
+        "partie": 6,
+        "fullText": "Je suis employé(e) à la réception d’un hôtel. Vous souhaitez faire une réservation et vous me demandez des renseignements (type de chambre, services, tarifs, etc.).",
+        "highlightedText": "Vous souhaitez faire une réservation et vous me demandez des renseignements (type de chambre, services, tarifs, etc.)",
+        "topics": [
+          "argent",
+          "information"
+        ],
+        "repetitionCount": 1,
+        "reasoning": "Has appeared 1 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Je suis votre collègue et j’ai récemment effectué un voyage au Canada. Vous êtes intéressé(e) et vous me posez des questions sur ce voyage (activités, transports, loisirs, etc…)",
+        "highlightedText": "Vous êtes intéressé(e) et vous me posez des questions sur ce voyage (activités, transports, loisirs, etc…)",
+        "topics": [
+          "transport",
+          "sante",
+          "loisirs",
+          "voyage",
+          "societe",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Je suis votre voisin(e), j’ai une maison à louer au bord de la mer et vous êtes intéressé(e). Posez-moi des questions.",
+        "highlightedText": "Posez-moi des questions.",
+        "topics": [
+          "logement",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Je suis votre ami(e). Je pars en vacances pendant quelques temps. J’aimerais que vous vous occupiez de mon appartement pendant mon absence. Vous me posez des questions (dates, tâches à faire, etc.).",
+        "highlightedText": "Vous me posez des questions (dates, tâches à faire, etc.).",
+        "topics": [
+          "logement",
+          "loisirs",
+          "culture",
+          "ami",
+          "temps",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Vous avez fait connaissance avec moi dans une gare. Engagez une conversation pour découvrir mon amour pour les montagnes. Posez-moi des questions pour en apprendre plus sur cette passion.",
+        "highlightedText": "Posez-moi des questions pour en apprendre plus sur cette passion.",
+        "topics": [
+          "ami",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Je travaille dans une société de livraison. Vous souhaitez commander un meuble. Posez-moi des questions pour obtenir des informations (tarif, date, modalités, etc…)",
+        "highlightedText": "Posez-moi des questions pour obtenir des informations (tarif, date, modalités, etc…)",
+        "topics": [
+          "travail",
+          "etudes",
+          "argent",
+          "temps",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Je suis votre ami, vous recevrez un groupe d’amis chez vous et vous avez besoin des conseils. Posez-moi des questions",
+        "highlightedText": "Posez-moi des questions",
+        "topics": [
+          "ami",
+          "conseil",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Je suis votre collègue, j’ai assisté à un mariage d’un ami le week-end dernier. Posez-moi des questions",
+        "highlightedText": "Posez-moi des questions",
+        "topics": [
+          "famille",
+          "ami",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Je suis votre ami, je déménage bientôt et je veux vendre mes meubles. Vous êtes intéressé. Posez-moi des questions",
+        "highlightedText": "Posez-moi des questions",
+        "topics": [
+          "ami",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Je suis votre voisin, je pars en vacances et vous allez garder mon chien. Posez-moi des questions",
+        "highlightedText": "Posez-moi des questions",
+        "topics": [
+          "loisirs",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Je suis votre ami, nous allons rendre visite à notre ami dans une autre ville. Posez-moi des questions",
+        "highlightedText": "Posez-moi des questions",
+        "topics": [
+          "ami",
+          "information"
+        ],
+        "repetitionCount": 20,
+        "reasoning": "Has appeared 20 times before"
+      }
+    ],
+    "tache3": [
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Dans le contexte actuel, les enfants et les adolescents devraient-ils posséder leur propre téléphone portable ? Quels sont les avantages et les inconvénients de cette pratique ?",
+        "highlightedText": "Quels sont les avantages et les inconvénients de cette pratique ?",
+        "topics": [
+          "famille",
+          "technologie"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Avec le développement d’Internet, les frontières semblent s’effacer, transformant le monde en un « village global ». Dans quelle mesure partagez-vous cette vision ?",
+        "highlightedText": "Dans quelle mesure partagez-vous cette vision ?",
+        "topics": [
+          "transport",
+          "technologie",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Certaines personnes font le choix de ne pas avoir d’enfant. Quels sont les facteurs qui motivent cette décision et quelles en sont les implications sociétales et personnelles ?",
+        "highlightedText": "Quels sont les facteurs qui motivent cette décision et quelles en sont les implications sociétales et personnelles ?",
+        "topics": [
+          "famille"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Changer de métier est-il réellement envisageable à tout moment de la vie ? Quels sont les défis et les opportunités liés à une reconversion professionnelle ?",
+        "highlightedText": "Quels sont les défis et les opportunités liés à une reconversion professionnelle ?",
+        "topics": [
+          "travail"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 6,
+        "fullText": "Les médias doivent-ils limiter la diffusion d’images violentes dans les journaux télévisés ? Quels sont les enjeux éthiques et informatifs liés à cette question ?",
+        "highlightedText": "Quels sont les enjeux éthiques et informatifs liés à cette question ?",
+        "topics": [
+          "information"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Pensez-vous que l’autorité joue un rôle essentiel dans l’éducation des enfants ?",
+        "highlightedText": "Pensez-vous que l’autorité joue un rôle essentiel dans l’éducation des enfants ?",
+        "topics": [
+          "famille"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "L’utilisation quotidienne des appareils électroniques comporte certains risques. Quels sont, selon vous, les principaux dangers associés à leur usage ?",
+        "highlightedText": "Quels sont, selon vous, les principaux dangers associés à leur usage",
+        "topics": [],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Certains gouvernements adoptent une répartition égale entre hommes et femmes pour garantir l’égalité. Quel est votre avis sur cette approche ?",
+        "highlightedText": "Certains gouvernements adoptent une répartition égale entre hommes et femmes pour garantir l’égalité. Quel est votre avis sur cette approche ?",
+        "topics": [
+          "culture",
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Est-il indispensable de vivre dans un pays pour en comprendre la culture ?",
+        "highlightedText": "Est-il indispensable de vivre dans un pays pour en comprendre la culture ?",
+        "topics": [
+          "voyage",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 5,
+        "fullText": "Trouver un emploi à l’étranger est souvent considéré comme une démarche facile ?",
+        "highlightedText": "Trouver un emploi à l’étranger est souvent considéré comme une démarche facile ?",
+        "topics": [
+          "travail",
+          "societe"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Certaines personnes préfèrent voyager seules plutôt qu’en groupe ou en famille. Quels sont, selon vous, les avantages et les inconvénients de cette façon de voyager ?",
+        "highlightedText": "Quels sont, selon vous, les avantages et les inconvénients de cette façon de voyager ?",
+        "topics": [
+          "famille",
+          "voyage",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Avez-vous une préférence entre travailler sous la direction d’un homme ou d’une femme ? Expliquez votre point de vue en justifiant votre choix.",
+        "highlightedText": "Expliquez votre point de vue en justifiant votre choix.",
+        "topics": [
+          "travail"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Pensez-vous que les jeux vidéo peuvent jouer un rôle positif dans le développement des enfants ? Argumentez votre réponse en tenant compte des aspects éducatifs et sociaux.",
+        "highlightedText": "Argumentez votre réponse en tenant compte des aspects éducatifs et sociaux.",
+        "topics": [
+          "transport",
+          "famille"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Quels sont, selon vous, les principaux objectifs du développement du tourisme dans un pays ? Quels bénéfices peut-il apporter à l’économie et à la culture locale ?",
+        "highlightedText": "Quels bénéfices peut-il apporter à l’économie et à la culture locale ?",
+        "topics": [
+          "transport",
+          "voyage",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 4,
+        "fullText": "Vivre à l’étranger représente un véritable défi pour beaucoup de personnes. Partagez-vous cette idée ? Expliquez pourquoi.",
+        "highlightedText": "Expliquez pourquoi.",
+        "topics": [
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Le voyage est-il une activité principalement accessible aux personnes riches ? Partagez votre opinion.",
+        "highlightedText": "Partagez votre opinion",
+        "topics": [
+          "voyage",
+          "culture",
+          "conseil",
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Est-il préférable de vivre en ville ou à la campagne ?",
+        "highlightedText": "?",
+        "topics": [],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Les transports en commun devraient-ils être gratuits pour tous ?",
+        "highlightedText": "?",
+        "topics": [
+          "transport",
+          "sante"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Est-il judicieux d’offrir un téléphone portable aux enfants ?",
+        "highlightedText": "?",
+        "topics": [
+          "famille",
+          "technologie"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 3,
+        "fullText": "Pour profiter pleinement de la vie, est-il nécessaire de travailler moins ?",
+        "highlightedText": "est-il nécessaire de travailler moins",
+        "topics": [
+          "travail"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Chaque été, de nombreux magazines publient des conseils et des régimes pour perdre du poids rapidement. Pensez-vous que ces recommandations sont fiables et utiles ? Justifiez votre réponse.",
+        "highlightedText": "Justifiez votre réponse.",
+        "topics": [
+          "conseil"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Certaines personnes estiment que deux individus très différents ne pourront jamais être amis pour la vie. Êtes-vous d’accord avec cette affirmation ? Argumentez votre point de vue.",
+        "highlightedText": "Argumentez votre point de vue.",
+        "topics": [
+          "ami",
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Lorsqu’on voyage à l’étranger, on est souvent confronté à de nouvelles cultures et modes de vie. Pensez-vous que cela peut transformer notre personnalité ? Expliquez votre avis.",
+        "highlightedText": "Expliquez votre avis.",
+        "topics": [
+          "voyage",
+          "culture",
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "Avec l’évolution des outils numériques, de nombreuses tâches du quotidien sont devenues plus rapides à réaliser. Partagez-vous cette opinion ? Donnez des exemples pour illustrer votre réponse.",
+        "highlightedText": "Donnez des exemples pour illustrer votre réponse.",
+        "topics": [
+          "culture",
+          "conseil",
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 2,
+        "fullText": "D’après vous, est-il facile de se faire de nouveaux amis en arrivant dans un pays étranger ? Expliquez les raisons qui facilitent ou compliquent l’intégration sociale.",
+        "highlightedText": "Expliquez les raisons qui facilitent ou compliquent l’intégration sociale.",
+        "topics": [
+          "voyage",
+          "ami"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Si vous vous installez dans un autre pays, croyez-vous que cela vous offrira plus d’opportunités professionnelles et personnelles ? Pourquoi ?",
+        "highlightedText": "Pourquoi",
+        "topics": [
+          "travail",
+          "voyage"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Comment le tourisme participe-t-il à l’économie et au développement d’un pays ?",
+        "highlightedText": "?",
+        "topics": [
+          "transport",
+          "voyage",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Qu’est-ce qui explique l’attrait des gens pour la vie des stars ? Est-ce uniquement de la curiosité ou une influence plus significative sur la société ?",
+        "highlightedText": "Est-ce uniquement de la curiosité ou une influence plus significative sur la société",
+        "topics": [],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Quels sont les avantages d’apprendre une langue étrangère dès le plus jeune âge ? Est-ce que cela favorise l’intégration et la progression professionnelle à l’âge adulte ?",
+        "highlightedText": "Est-ce que cela favorise l’intégration et la progression professionnelle à l’âge adulte",
+        "topics": [
+          "travail",
+          "culture"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "De nos jours, les jeunes rejettent l’idée de vieillir. Quel est votre avis sur cette idée ?",
+        "highlightedText": "Quel est votre avis sur cette idée",
+        "topics": [
+          "opinion"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Plateforme spécialisée dans la préparation au TCF Canada avec des tests adaptés et des sujets mis à jour.",
+        "highlightedText": "Plateforme spécialisée dans la préparation au TCF Canada avec des tests adaptés et des sujets mis à jour.",
+        "topics": [],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "février 2025 (12 months ago)",
+        "confidence": "high",
+        "partie": 1,
+        "fullText": "Réussir TCF Canada LTD. © 2026  | Tous les droits sont réservés",
+        "highlightedText": "Réussir TCF Canada LTD. © 2026  | Tous les droits sont réservés",
+        "topics": [
+          "societe"
+        ],
+        "reasoning": "Questions often repeat annually"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Quelles matières des élèves devraient être enseignées à l’école pour les intéresser plus ? Pourquoi ?",
+        "highlightedText": "Pourquoi ?",
+        "topics": [],
+        "repetitionCount": 7,
+        "reasoning": "Has appeared 7 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Avoir une grande famille ou de bons amis ? Qu’en pensez-vous ?",
+        "highlightedText": "Qu’en pensez-vous ?",
+        "topics": [
+          "famille",
+          "ami"
+        ],
+        "repetitionCount": 7,
+        "reasoning": "Has appeared 7 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Les entreprises devraient aider les nouveaux employés à bien s’intégrer. Êtes-vous d’accord avec cette affirmation ?",
+        "highlightedText": "Êtes-vous d’accord avec cette affirmation ?",
+        "topics": [
+          "travail",
+          "conseil",
+          "opinion"
+        ],
+        "repetitionCount": 7,
+        "reasoning": "Has appeared 7 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Quel était votre cours préféré à l’école ? Pourquoi ?",
+        "highlightedText": "Pourquoi ?",
+        "topics": [
+          "etudes"
+        ],
+        "repetitionCount": 7,
+        "reasoning": "Has appeared 7 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 12,
+        "fullText": "Vivre à l’étranger assure-t-il une réussite dans la vie professionnelle ?",
+        "highlightedText": "Vivre à l’étranger assure-t-il une réussite dans la vie professionnelle ?",
+        "topics": [
+          "travail"
+        ],
+        "repetitionCount": 7,
+        "reasoning": "Has appeared 7 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Est-il possible de développer l’économie en préservant l’environnement ?",
+        "highlightedText": "Est-il possible de développer l’économie en préservant l’environnement ?",
+        "topics": [
+          "transport",
+          "environnement"
+        ],
+        "repetitionCount": 24,
+        "reasoning": "Has appeared 24 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "La lecture des livres est un moyen pour connaître un pays, êtes-vous d’accord avec cette affirmation ?",
+        "highlightedText": "êtes-vous d’accord avec cette affirmation ?",
+        "topics": [
+          "voyage",
+          "culture",
+          "opinion"
+        ],
+        "repetitionCount": 24,
+        "reasoning": "Has appeared 24 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Doit-on préserver ses traditions et cultures dans un pays d’accueil ?",
+        "highlightedText": "Doit-on préserver ses traditions et cultures dans un pays d’accueil ?",
+        "topics": [
+          "voyage",
+          "culture"
+        ],
+        "repetitionCount": 24,
+        "reasoning": "Has appeared 24 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Les parents donnent de l’argent à leurs enfants pour avoir des bonnes notes. Que pensez-vous ?",
+        "highlightedText": "Que pensez-vous ?",
+        "topics": [
+          "famille",
+          "argent"
+        ],
+        "repetitionCount": 24,
+        "reasoning": "Has appeared 24 times before"
+      },
+      {
+        "source": "fevrier 2024 (24 months ago)",
+        "confidence": "high",
+        "partie": 11,
+        "fullText": "Est-il important de favoriser le bien-être au travail ?",
+        "highlightedText": "Est-il important de favoriser le bien-être au travail ?",
+        "topics": [
+          "travail"
+        ],
+        "repetitionCount": 24,
+        "reasoning": "Has appeared 24 times before"
+      }
+    ]
+  }
+}

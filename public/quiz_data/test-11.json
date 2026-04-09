@@ -1,0 +1,1020 @@
+{
+  "testNumber": "11",
+  "testUrl": " /comprehension-oral-test-11/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q1.mp3",
+      "correctAnswer": "C",
+      "transcript": "Écoutez les quatre propositions. Choisez-c'est le qui correspond l'image. Regardez l'image 1. Ah ! J'aimerais ouvrir ce colis. C'est un cadeau. B, je n'arrive pas à écrire le courrier pour le directeur. C, je voudrais envoyer cette lettre si vous plait. D, le facteur est passé. Tu vas chercher le courrier ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q2.mp3",
+      "correctAnswer": "A",
+      "transcript": "Regardez image 2. A. Dis bonjour à ta sœur. B. Donne-moi mon sac. C'est, prends des gâteaux. D'y viens voir tenter.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q3.mp3",
+      "correctAnswer": "D",
+      "transcript": "Égoutez l'extrême sonore et les quatre propositions. Choisez la bonne réponse. Question 3 Quelle est le prix de ce kilo de pommes s'il vous plaît ? A, le deuxième est gratuit. B, elles sont très sucrées. C, c'est au rayon des fruits. Des, ils coudent deux euros dix.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q4.mp3",
+      "correctAnswer": "C",
+      "transcript": "Question 4 Mon ordinateur ne fonctionne plus. Je ne sais pas comment faire pour m'aider. Tu peux m'aider s'il te plaît? Ah! Oui c'est un bon conseil! B. Oui il coûte trop cher. C. Oui j'arrive tout de suite. D. Oui tu as bien travaillé.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q5.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce qu'il y a au sac? Pour les vacances d'été, je voudrais partir au Japon avec Celienne. Qu'est-ce que t'en penses? Ah! C'est vraiment dommage. B. Elle aime beaucoup cette ville. C'est. J'ai un peu de temps libre. D. Quelle bonne idée!",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-11_q6.mp3",
+      "correctAnswer": "A",
+      "transcript": "Qu'est-ce qu'il y a au site ? Bonjour Madame, est-ce que je peux vous aider ? Bonjour, oui, j'ai rendez-vous avec Madame Caddair à 10h pour un poste de vendeuse. A ? Bien, assez livaux. B ? Entendu. A l'ongé vous. Fais. Pardon, désez-vous. D'é ? Silence, levez-vous.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La représentation est annulée."
+        },
+        {
+          "option": "B",
+          "text": "Le spectacle est complet."
+        },
+        {
+          "option": "C",
+          "text": "Les places sont trop chères."
+        },
+        {
+          "option": "D",
+          "text": "Les réservations sont terminées."
+        }
+      ],
+      "audioFile": "test-11_q7.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour Madame, je voudrais réserver des places pour le spectacle de danse du 18 décembre. A cette date, il reste des places à 30 euros. Ah, je ne voudrais pas payer plus de 20 euros et pour la représentation du 17 ? Désolé, c'est pareil. Question 7 Pourquoi est-ce que le jeune homme repart sans billet ? Je ne sais pas. Je ne sais pas. Je ne sais pas. Je ne sais pas.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour annuler sa réservation."
+        },
+        {
+          "option": "B",
+          "text": "Pour changer sa date d’arrivée."
+        },
+        {
+          "option": "C",
+          "text": "Pour connaître l’heure d’ouverture."
+        },
+        {
+          "option": "D",
+          "text": "Pour savoir le prix d’une chambre."
+        }
+      ],
+      "audioFile": "test-11_q8.mp3",
+      "correctAnswer": "B",
+      "transcript": "Aut'elle du centre, bonjour ! Bonjour, j'ai réservé une chambre pour de nuit le week-end prochain. Je voudrais arriver plus tôt. Est-ce que la chambre est libre dès le jeu d'histoire à 20 heures ? Attendez, je vérifie. Non, moi, les prises. Nous avons une autre chambre disponible, mais elle coûte 50 euros de plus. Ah, d'accord. Je vais réfléchir. Merci, Madame. Question 8. Pourquoi est-ce que c'est un téléphone à l'hôtel ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De consulter un médecin."
+        },
+        {
+          "option": "B",
+          "text": "De regarder la météo."
+        },
+        {
+          "option": "C",
+          "text": "De s’acheter des vêtements."
+        },
+        {
+          "option": "D",
+          "text": "De s’habiller chaudement."
+        }
+      ],
+      "audioFile": "test-11_q9.mp3",
+      "correctAnswer": "D",
+      "transcript": "La météo a annoncé de la neige sur Montréal. Je me mets filles et prévisions, tu sais. Ne me reproche rien si tu as trop froid. Bon, d'accord. Pour une fois, je vais t'écouter. Je prends mon manteau. Question 9. Que décide de faire l'homme ? Question 9. Question 9.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La communication avec ses clients."
+        },
+        {
+          "option": "B",
+          "text": "La recherche d’un nouveau travail."
+        },
+        {
+          "option": "C",
+          "text": "L’achat d’un nouveau téléphone fixe."
+        },
+        {
+          "option": "D",
+          "text": "L’utilisation de son ordinateur portable."
+        }
+      ],
+      "audioFile": "test-11_q10.mp3",
+      "correctAnswer": "A",
+      "transcript": "Léo, comment ça va depuis que tu es dans ta nouvelle maison? Sava, sava, mais je n'ai pas encore internet. Mais ça l'aura. Et est-ce que ton téléphone fixe marche au moins? Oui, mais je n'en ai pas vraiment besoin. Je viens de m'acheter un ordinateur tout neuve mais sans internet. Je ne peux pas travailler et contacter mes clients. Je comprends. Tu as vu quelqu'un pour arranger ça? Question 10. Qu'est-ce qui est difficile pour Léo?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a oublié un objet important."
+        },
+        {
+          "option": "B",
+          "text": "Elle a raté son bus ce matin."
+        },
+        {
+          "option": "C",
+          "text": "Elle doit s’absenter du bureau."
+        },
+        {
+          "option": "D",
+          "text": "Elle est en retard à une réunion."
+        }
+      ],
+      "audioFile": "test-11_q11.mp3",
+      "correctAnswer": "A",
+      "transcript": "Allô, Paul, tu peux m'aider ? Qu'est-ce qui t'arrive, Lidi ? J'ai laissé mes clés de voiture dans la salle de conférence et elle est occupée jusqu'à 20 heures. Je peux te ramener si tu veux ? Oh, merci, ça m'arrange ! Je dois être chez moi à 18h30. Demain, je viens de réentre en sport. Question 11. Quelle est le problème de Lidi ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Dîner avec un ami."
+        },
+        {
+          "option": "B",
+          "text": "Regarder un film."
+        },
+        {
+          "option": "C",
+          "text": "Rentrer chez elle."
+        },
+        {
+          "option": "D",
+          "text": "Travailler tard."
+        }
+      ],
+      "audioFile": "test-11_q12.mp3",
+      "correctAnswer": "A",
+      "transcript": "Périne, tu viens au cinéma avec nous ? Quand ? Aujourd'hui ? Ce soir, l'asséance est à 20 heures. Il passe une comédie romantique. Non, j'ai une réunion au bureau jusqu'à 18 heures et après, j'ai rendez-vous au restaurant avec Paul. Qu'est-ce qu'on douze ? Qu'est-ce que Périne va faire ce soir ? Qu'est-ce qu'il y a ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’aller dans un bar."
+        },
+        {
+          "option": "B",
+          "text": "De faire les courses."
+        },
+        {
+          "option": "C",
+          "text": "De préparer un voyage."
+        },
+        {
+          "option": "D",
+          "text": "De travailler ensemble."
+        }
+      ],
+      "audioFile": "test-11_q13.mp3",
+      "correctAnswer": "A",
+      "transcript": "Salut Marion ! Salut Thomas, ça va ? J'ai une journée difficile au bureau. On prend un verre quelque part et tu me racontes ton week-end. D'accord. Mais avant, je dois passer à la pharmacie. Ce n'est pas loin. Je suis fatigué, moi. Qu'est-ce qui entresse ? Qu'est-ce que Thomas propose à Marion ? Je suis fatigué.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La répartition des horaires."
+        },
+        {
+          "option": "B",
+          "text": "Le contact avec les élèves."
+        },
+        {
+          "option": "C",
+          "text": "Les activités pédagogiques."
+        },
+        {
+          "option": "D",
+          "text": "L’organisation des leçons."
+        }
+      ],
+      "audioFile": "test-11_q14.mp3",
+      "correctAnswer": "B",
+      "transcript": "Je m'appelle Pascal. Ça fait 4 ans que je travaille dans une école maternelle. Je suis chargé d'aider les enseignants dans la classe. Alors le plus dans le métier pour moi, c'est les relations avec les enseignants et les enfants. Ça, on a vraiment beaucoup de chances à ce niveau-là. Surtout avec les enfants, les côtés négatives du métier, je dirais, peut-être les journées un peu longues dans le bruit parce que les enfants sont quand même en général bruyant. Qu'est-ce qui ont 14 ? Qu'après-ci Pascal dans son métier ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour l’inviter au restaurant."
+        },
+        {
+          "option": "B",
+          "text": "Pour le remercier de son accueil."
+        },
+        {
+          "option": "C",
+          "text": "Pour lui conseiller un logement."
+        },
+        {
+          "option": "D",
+          "text": "Pour lui donner des informations."
+        }
+      ],
+      "audioFile": "test-11_q15.mp3",
+      "correctAnswer": "D",
+      "transcript": "Salut ! Salut, c'est Rachida. Salut, petite sœur. Je t'appelle pour qu'on s'organise. Tu te souviens qu'on sera déjà parti quand vous arrivez. Ah c'est vrai, j'avais complètement oublié. Comment on fait pour les clés ? Je les laisse réchaîner la voisine d'en face. On vous apprépare des drares, des serviettes et le frigo est plein. Nous vous avons aussi laissé une liste d'activités affaires ici et des adresses pour sortir d'inés. Merci beaucoup. Je te dois combien ? Ah bah rien, tu plaisantes. C'est normal tu es mon frère. Question 15. Pourquoi Rachida appelle-t-elle son frère ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle aimerait que ses amis lui rendent visite."
+        },
+        {
+          "option": "B",
+          "text": "Elle apprécie beaucoup sa nouvelle ville."
+        },
+        {
+          "option": "C",
+          "text": "Elle souhaite repartir dans sa région."
+        },
+        {
+          "option": "D",
+          "text": "Elle voudrait que sa famille déménage."
+        }
+      ],
+      "audioFile": "test-11_q16.mp3",
+      "correctAnswer": "B",
+      "transcript": "Samira, tu viens de Matagami. Depuis ton installation à Québec, qu'est-ce qui te manque le plus ? Il y a les parents, ma sœur, l'écopin. Mais entre les meils et le téléphone, ça ne me pose pas plus de problème que ça. Bien sûr, il me manque, mais c'est si agréable de vivre ici à Québec que je pense y rester quelques années. Qu'est-ce qu'il y a ? Qu'explique cette personne, nouvellement installée à Québec ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle aurait aimé faire du tourisme."
+        },
+        {
+          "option": "B",
+          "text": "Elle aurait préféré se coucher tôt."
+        },
+        {
+          "option": "C",
+          "text": "Elle espérait avoir plus d’interlocuteurs."
+        },
+        {
+          "option": "D",
+          "text": "Elle s’attendait à un accueil plus favorable."
+        }
+      ],
+      "audioFile": "test-11_q17.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors, ton voyage en Almane ? Super ! J'ai pu rencontrer les responsables de programme et leur proposer nos produits. Dans l'ensemble, ils étaient assez intéressés. C'est plutôt encourageant pour la suite. Génial ! Tu as pu visiter un peu la ville ? En dehors du quartier de l'hôtel, pas vraiment, je suis assez déçu. Mais je n'ai pas eu le temps. Je ne suis récée que trois jours et j'avais beaucoup de personnes à rencontrer. On mangeait tout le temps restaurant de l'entreprise et j'en ai terminé tard. Question 17 Que regrette la femme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a mal compris son message."
+        },
+        {
+          "option": "B",
+          "text": "Elle accepte son invitation."
+        },
+        {
+          "option": "C",
+          "text": "Elle achètera les billets à l’avance."
+        },
+        {
+          "option": "D",
+          "text": "Elle est déjà occupée ce soir."
+        }
+      ],
+      "audioFile": "test-11_q18.mp3",
+      "correctAnswer": "B",
+      "transcript": "Tom, c'est Sarah. Je viens d'avoir ton SMS mais je peux pas très ponder. Je suis en réunion en ce moment. Pour ce soir, pas de problème. Je te rejoins au cinéma à 20h et j'achète l'époque corn. Question 18. Canon Sarah à Tom. Personcraft Person ultra screwed",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’assister à une rencontre sportive."
+        },
+        {
+          "option": "B",
+          "text": "De fêter leur victoire entre copains."
+        },
+        {
+          "option": "C",
+          "text": "De jouer au basket-ball sans payer."
+        },
+        {
+          "option": "D",
+          "text": "De s’inscrire dans un nouveau club."
+        }
+      ],
+      "audioFile": "test-11_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Salut Laurent, c'est Martin. D'y bien Jim Nas qui vient d'ouvrir à côté de chez moi. Il y a plusieurs salles. En ce moment on peut y essayer tous les sports et c'est gratuit. Ça te dirait de venir faire une partie de basketball avec les copains de ma soeur. Réponds moi vite pour que j'appelle le club pour réserver le terrain. À plus tard. Question 19 Que propose Martin à Laurent ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les conditions de recrutement sont plus difficiles aujourd’hui."
+        },
+        {
+          "option": "B",
+          "text": "Les étudiants ignorent le fonctionnement de l’entreprise."
+        },
+        {
+          "option": "C",
+          "text": "Les jeunes étaient préparés plus sérieusement dans le passé."
+        },
+        {
+          "option": "D",
+          "text": "Les patrons actuels ont un degré d’exigence trop élevé."
+        }
+      ],
+      "audioFile": "test-11_q20.mp3",
+      "correctAnswer": "A",
+      "transcript": "Oh, je vais commencer dans l'entreprise. Cela fait quand même 30 ans. À l'époque où on ne s'en barre à ses pas avec le recrutement. Je me souviens dès le soir où j'ai fini ma formation, mon patron de stage m'a proposé de rester et pour mes copains de formation, pareil. Ah, c'est sûr, on en bouche plus facilement. Maintenant, je suis annoncière. Je dois recruter les jeunes qui arrivent et je trouve ça incroyable. Ils accumulent les diplômes. On fait plein de stages sans cinquante à postuler. Cela ne doit pas être drôle. T'es ce tu en vingt ? Que constate s'est employé ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle est en congé."
+        },
+        {
+          "option": "B",
+          "text": "Elle est tombée malade."
+        },
+        {
+          "option": "C",
+          "text": "Elle travaille la nuit."
+        },
+        {
+          "option": "D",
+          "text": "Elle voyage souvent."
+        }
+      ],
+      "audioFile": "test-11_q21.mp3",
+      "correctAnswer": "D",
+      "transcript": "Stéphane, est-ce que Corine est rentrée de sa mission en Japon ? Oui, elle était au bureau hier et aujourd'hui, mais elle est très fatiguée. La pauvre sa mission a été plus difficile que d'habitude. Oui, elle a eu des réunions dans plusieurs villes. Elle n'a pas arrêté de circuler. C'est sympa, elle a pu découvrir plein de lieux différents. Pas du tout, elle terminait très tard le soir. Elle devrait prendre des vacances. Impossible, elle repart pour une conférence au Canada, la semaine prochaine. Qu'est-ce qu'on va t'aient ? Qu'apprentons sur Corine ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’attribuer à la lecture le statut de loisir."
+        },
+        {
+          "option": "B",
+          "text": "De favoriser la lecture en autonomie."
+        },
+        {
+          "option": "C",
+          "text": "De limiter la lecture d’histoires illustrées."
+        },
+        {
+          "option": "D",
+          "text": "De sélectionner des lectures classiques."
+        }
+      ],
+      "audioFile": "test-11_q22.mp3",
+      "correctAnswer": "A",
+      "transcript": "Je crois que les difficultés aux matières de l'écure ont des causes à la fois individuelle et sociales. Les parents par exemple, parce qu'ils sont envoissés par l'avenir de leurs enfants, leur présente souvent la lecture comme une obligation, une démarche indispensable pour réussir, et c'est une erreur, parce que la lecture est avantage un plaisir à livrer un voyage, une découverte une aventure, et il faudrait faire découvrir la lecture aux enfants comme on leur fait découvrir la cuisine chinoise ou les jeux dans la neige. Et puis les parents refusent aussi souvent à leurs enfants, des lectures qu'ils considèrent comme mineurs. Les bandes dessinées par exemple, ça aussi, c'est une erreur. Dire une bande dessinée, célire, et ça permet souvent d'ailleurs de découvrir ensuite d'autres formes de littéra d'huile. Question 22. Que conseils, c'est intervenants au parent ? Réarrivée hopeless",
+      "repeatedCount": 5
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’atmosphère détendue."
+        },
+        {
+          "option": "B",
+          "text": "La souplesse des horaires."
+        },
+        {
+          "option": "C",
+          "text": "L’efficacité de son équipe."
+        },
+        {
+          "option": "D",
+          "text": "Les opportunités de carrière."
+        }
+      ],
+      "audioFile": "test-11_q23.mp3",
+      "correctAnswer": "D",
+      "transcript": "Malheureusement, je n'ai pas de vacances. Je viens de changer de travail. A bon, tu ne te plaisais pas la haute hué de tête. Si, l'ambiance était vraiment bonne et j'avais un bon emploi du temps. Oui, je me souviens et tu as trouvé encore mieux. En fait, c'était sympa mais je n'avais pas de possibilité d'évolution. Alors que là, les perspectives sont bonnes. Enfin, si je survie aux horaires imposées, et l'ambiance est aussi bonne qu'avant, oui, je pense que ça va aller. Mais je ne connais pas encore beaucoup de monde. Il faut du temps. Question 23. Que précis la femme dans son nouveau travail?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour changer de profession."
+        },
+        {
+          "option": "B",
+          "text": "Pour découvrir de nouveaux lieux."
+        },
+        {
+          "option": "C",
+          "text": "Pour se rapprocher de sa famille."
+        },
+        {
+          "option": "D",
+          "text": "Pour suivre son compagnon."
+        }
+      ],
+      "audioFile": "test-11_q24.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour monsieur, j'ai vu votre annonce. Vous cherchez toujours une vendeuse. Oui, cela vous intéresse. Vous avez de l'expérience. J'ai été vendeuse 15 ans à Québec, mais mon petit ami a été muté à Montréal. Alors j'ai dû démissionner. Vous appuyez encore là-bas ? Non, nous sommes chez mes parents à un attendant de trouver un logement. Vous parlez anglais ? Bien sûr. Vous pouvez revenir demain pour aller-sais ? Avec plaisir. Question 24. Pourquoi la personne cherchait du travail à Montréal ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Écouter de la musique classique."
+        },
+        {
+          "option": "B",
+          "text": "Parler des plats que l’on savoure."
+        },
+        {
+          "option": "C",
+          "text": "Partager un repas en famille."
+        },
+        {
+          "option": "D",
+          "text": "Avoir une table bien décorée."
+        }
+      ],
+      "audioFile": "test-11_q25.mp3",
+      "correctAnswer": "B",
+      "transcript": "De manière de ne pas goûter les aliments, c'est de manger en silence, on les trouve moins bon, ou de manger avec un bruit sonore, de la musique constamment ou un bruit de fond continue qui alter le goût des aliments. La dimension sonore adaptée au goût des aliments, c'est la parole. Il faut commenter tout ce que l'on déguste, commenter les aliments, et à ce moment-là on est prouvus mieux leur goût. On est prouvus mieux leur saveur quand on discute avec quelqu'un, alors que lorsque l'on est seul dans le silence, le plaisir de manger et de boire est bien moins grand. Question 25 Selon cet homme, qu'est-ce qui permet d'apprécier pleinement ce que l'on mange ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir la liberté d’être son propre patron."
+        },
+        {
+          "option": "B",
+          "text": "Innover dans le domaine informatique."
+        },
+        {
+          "option": "C",
+          "text": "Mener un projet aux États-Unis."
+        },
+        {
+          "option": "D",
+          "text": "Mieux réussir que ses parents."
+        }
+      ],
+      "audioFile": "test-11_q26.mp3",
+      "correctAnswer": "A",
+      "transcript": "Oui, le récemment par le magazine Business Week parmi les 25 personnes les plus influents du web, Louis Clemer qui vit des armées à Saint-Francise-Caux en Californie, au coeur de la Silicon Valley, c'est la qui l'a créée, ce nouvel société s'y se nick, qui n'est pas un coup des séins, se diplommer de l'école des bottes, se étudient commerciale de Paris et devenu au fil du temps un serial entreprenote Louis Clemer. Mon père était entreprenant et mon grand père aussi, c'était commerçant. J'ai jamais eu vraiment envie de traer pour qu'il se soit d'autre que moi, il compris peu importe la taille en fait de ce que je faisais, je pense que je serais volontaire indépendant, j'ai toujours voulu créer un propre entreprise dans l'internet, donc c'est les deux passions que j'ai toujours. Qu'est-ce qui en 26 ? Que veux Louis Clemer ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la préparation des vacances."
+        },
+        {
+          "option": "B",
+          "text": "Des révisions d’un examen."
+        },
+        {
+          "option": "C",
+          "text": "D’un anniversaire surprise."
+        },
+        {
+          "option": "D",
+          "text": "D’un projet de visites culturelles."
+        }
+      ],
+      "audioFile": "test-11_q27.mp3",
+      "correctAnswer": "B",
+      "transcript": "Qui vient à l'anniversaire de Bertrand, samedi ? Je ne sais pas encore. J'ai un examen lundi prochain. Tu es prête ? Plus ou moins. Mes cousins de Toulouse sont venus passer une partie des vacances à la maison. Et j'ai dû leur faire visiter les monuments et les musées de Paris. Tu as pu travailler un peu ? Oui, mais je dois encore étudier les matres. Qu'est-ce qui ont 27 ? De quoi par le Lédeux-Jane-Fill ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Conseiller gratuitement des régimes minceur."
+        },
+        {
+          "option": "B",
+          "text": "Faciliter la consommation de produits sains."
+        },
+        {
+          "option": "C",
+          "text": "Livrer des spécialités régionales à domicile."
+        },
+        {
+          "option": "D",
+          "text": "Proposer une émission de cuisine sur internet."
+        }
+      ],
+      "audioFile": "test-11_q28.mp3",
+      "correctAnswer": "B",
+      "transcript": "Manger sans fluide et une par jour, c'est bon pour la santé, on le sait, mais on ne le fait pas. Avouez, vous avez essayé, mais vous n'y arrivez pas. Niamniam.fr va vous y aider. Ceci propose d'épanier avec des produits frais et de saison. Le tout livre gratuitement partout dans le pays. Chez vous ou sur votre lieu de travail. Question 28 Quel est le but de miammiam.fr ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Jouer aux cartes."
+        },
+        {
+          "option": "B",
+          "text": "Aller se promener."
+        },
+        {
+          "option": "C",
+          "text": "Regarder la télévision."
+        },
+        {
+          "option": "D",
+          "text": "Visiter la région."
+        }
+      ],
+      "audioFile": "test-11_q29.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors Patrick, ce stage d'informatique à la Thylip ? Oh, ne m'en parle pas. Oh, rible ! Je suis ravie d'être au boulot. D'abord, il le plus toute la semaine, avec une tempête, t'aurais vu ça ? On pensait pouvoir faire des ballades en fin de journée. Il n'y a que moi qui voulait encore marcher malgré la pluie. Les autres se retrouvaient au bas pour jouer au quart ou refaire le monde. D'autres ont passé leur temps devant la télé. Eh bien, un bravo. Pour prendre le bonheur, c'est réussi. Et je ne te décris pas le trou que c'était. Rien d'avoir à des kilomètres à la ronde. Qu'est-ce qu'il y a au 29 ? Qu'est-ce que Patrick était le seul à vouloir faire ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a besoin d’être perfectionné."
+        },
+        {
+          "option": "B",
+          "text": "Il fonctionne pour les romans."
+        },
+        {
+          "option": "C",
+          "text": "Il peut adapter la ponctuation."
+        },
+        {
+          "option": "D",
+          "text": "Il sert aux spécialistes du métier."
+        }
+      ],
+      "audioFile": "test-11_q30.mp3",
+      "correctAnswer": "A",
+      "transcript": "En mathématiques, les mots sont redondants, c'est l'ordre des mots qui fait tout le sens, mais dans le monde littéraire, on peut avoir une petite virgule, un point virgule qui peut être l'objet de nombreux commentaires et ça aujourd'hui, il vaut mieux faire confiance à la humaine et à sa traduction manuelle, que à l'algorithme et à l'intelligence artificielle. Donc, le logiciel ne peut pas aujourd'hui, et n'est pas prêt si on vous comprend bien de remplacer des traducteurs humains. Ah, il n'est absolument pas prêt ni pour l'Etat à Ture ni pour les mathématiques, puisque le travail qu'on a réalisé a dû aussi être amélioré, confirmé, valorisé et vérifié par une équipe de traducteurs qui sont des professionnels de la traduction scientifique de l'anglais vers le français. Qu'est-ce qui ont 30 ? Que 17 hommes sur ce logiciel de traduction ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle annonce de futures découvertes."
+        },
+        {
+          "option": "B",
+          "text": "Elle confirme une théorie ancienne."
+        },
+        {
+          "option": "C",
+          "text": "Elle illustre les progrès du matériel scientifique."
+        },
+        {
+          "option": "D",
+          "text": "Elle permet la poursuite des travaux d’Einstein."
+        }
+      ],
+      "audioFile": "test-11_q31.mp3",
+      "correctAnswer": "B",
+      "transcript": "Là on vient très récemment d'observer pour la première fois un trou noir, Uberisk, elle a été votre réaction. Oui c'est le moment où on découvre une chose pour la première fois et surtout le fait que cette idée des trou noir qui a été inventée par Einstein dans les années 1915, mais ce n'était pas une théorie, il te trouvait que le comportement de cette trou noir existe, c'est une confirmation de la valeur de la science en général qui sont par exemple des idées des trou noir. Ça vous donne confiance dans la science. Qu'est-ce qui ont 31 ? Selon Uberisk, pourquoi cette première observation d'entre nous a arrêté l'importante ?",
+      "repeatedCount": 5
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle est dans l’innovation constante."
+        },
+        {
+          "option": "B",
+          "text": "Elle est tournée vers l’exotisme."
+        },
+        {
+          "option": "C",
+          "text": "Elle fait la part belle à la tradition."
+        },
+        {
+          "option": "D",
+          "text": "Elle nécessite un service très rapide."
+        }
+      ],
+      "audioFile": "test-11_q32.mp3",
+      "correctAnswer": "A",
+      "transcript": "Des commentaires sur la gastronomie de Toronto ? On y mange très bien, mais c'est impossible d'y manger la même chose quatre ans plus tard. Comme à Québec, la gastronomie est très tendance. Qu'est-ce qui se passe aujourd'hui ? Qu'est-ce qui se passera demain ? Mais qu'est-ce qui s'est passé hier ? On ne veut plus rien savoir. Qu'est-ce qu'un restaurateur doit faire si sa cuisine n'est pas tendance mais tout aussi bonne ? Toronto, il doit la changer. C'est différent à Québec. J'ai l'impression qu'à Toronto, la capitale des affaires en gère tout au dépend des valeurs sur. Question 32. Que constate ce journaliste sur la gastronomie à Toronto ? Hum.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle se heurte aux systèmes existants."
+        },
+        {
+          "option": "B",
+          "text": "Elle est complexe à développer en Europe."
+        },
+        {
+          "option": "C",
+          "text": "Elle est soutenue par les grandes surfaces."
+        },
+        {
+          "option": "D",
+          "text": "Elle représente une solution d’avenir."
+        }
+      ],
+      "audioFile": "test-11_q33.mp3",
+      "correctAnswer": "D",
+      "transcript": "Au moment au long sable de découvrir qu'il faut pour fabriquer un plaque usiné un traiteur au pays bas et un autre rachîbre, un atelier de découpe de viandor au mani, un gros système de pire née, une usine aux luxembourg, ne sera-t-il patent d'examiner d'un peu plus près ces fameux circuit cours, les quoi, les circuit cours, des modes de distribution alimentaire qui limitent les intermédiaires et les distances parcourues entre le producteur et le consommateur réseau d'achat groupe et vendent direct commerce locue à avoir ici le circuit cours, circuitin notre modèle agricole et si de la consommation de proximité devenait une alternative crédible à la agriculture mondialisée, question 33, qu'apprentons sur la mise en place des circuits cours?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour accélérer la rénovation d’anciennes constructions."
+        },
+        {
+          "option": "B",
+          "text": "Pour comparer les styles des maisons nord-américaines."
+        },
+        {
+          "option": "C",
+          "text": "Pour conserver la trace du patrimoine architectural."
+        },
+        {
+          "option": "D",
+          "text": "Pour dénoncer la dégradation des logements urbains."
+        }
+      ],
+      "audioFile": "test-11_q34.mp3",
+      "correctAnswer": "C",
+      "transcript": "Quand vous revenez de Chicago, vous font des débats élitages Montréal. Pourquoi ? Vous savez, quand je suis revenu de Chicago, j'étais là, pendant des quelques années, à prendre des photographies, des bâtiments puis à Crise. Ah Montréal ? Oui, parce que je trouvais ça formidable et ça a délimité, c'était une façon de marquer chaque quartier de Montréal. Alors, je faisais ça avec un photographe très bien. Et puis, quand nous étions dans ce exemple des couvrons, on vous a dit, mais pourquoi se vous êtes en ce patrimoine ? C'est vétus. On va démoner un CD comme ça partout. Alors finalement, la camperie qui vant les vrais membres, ça va faire ça surtout que du van et du Chicago, et puis tout, la ville autour de 3, ça n'a peut-être partout. Et il y avait peut-être un bâtiment qui est resté de bouge, un bâtiment de Victoria. Et puis, tout était à partir, c'était le périodes, ferance. Qu'est-ce qui est 34 ? Dans quel but a été fait sur Repartage Photo ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils desservent l’image des vedettes."
+        },
+        {
+          "option": "B",
+          "text": "Ils génèrent des profits insuffisants."
+        },
+        {
+          "option": "C",
+          "text": "Ils programment les mêmes musiciens."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont tous organisés pendant l’été."
+        }
+      ],
+      "audioFile": "test-11_q35.mp3",
+      "correctAnswer": "C",
+      "transcript": "Le problème des festivals, c'est très bien que les festivals se développent, mais moi j'ai l'impression qu'il y a beaucoup de festivals, mais en même temps, il n'y a pas plus de groupes qui jouent sur scène. C'est-à-dire qu'on assiste en fait un fait de même, où les états fichent son parti pendant toujours les mêmes, et puis ensuite on fait du groupe local, des groupes du coin, et les artistes qui ne sont pas de rentrer gimmeu des stars, qu'on dirait moyen, on est plutôt du mal à trouver des festivals, parce qu'il y a un peu la course aujourd'hui, je crois que j'ai l'impression que le festival, c'est un peu aussi la course aux chiffres et on fait passer attention à l'artistique. Qu'est-ce qui ont 35 ? Quel problème est associé au développement des festivals ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les acheteurs."
+        },
+        {
+          "option": "B",
+          "text": "Les commerçants."
+        },
+        {
+          "option": "C",
+          "text": "Les entreprises."
+        },
+        {
+          "option": "D",
+          "text": "Les pouvoirs publics."
+        }
+      ],
+      "audioFile": "test-11_q36.mp3",
+      "correctAnswer": "A",
+      "transcript": "Il y a eu un manque de clarté au niveau de la politique des dates de perroxion au Canada. Parce que les soins des consenteurs vont peut-être jeter des produits quand la date meilleure avant est passé, mais ça va pas le semerger que le produit est insalueux. Le produit peut être encore bon. Il y a des forces démographiques qui jouent contre industrie. Il y a une soif de profit au sein d'industrie. Pourquoi ? Parce que les gens mangent moins, les gens vieillent sur Canada. Donc comment on fait donc pour atteindre nos objectifs davantage quand les gens mangent moins ? Alors il faut trouver des différents moyens pour augmenter ces recettes ? Question 36. Qui est lesis d'après l'intervenant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour mettre en pratique ses connaissances."
+        },
+        {
+          "option": "B",
+          "text": "Pour opérer une reconversion professionnelle."
+        },
+        {
+          "option": "C",
+          "text": "Pour pouvoir rembourser son emprunt."
+        },
+        {
+          "option": "D",
+          "text": "Pour vivre quelques années à l’étranger."
+        }
+      ],
+      "audioFile": "test-11_q37.mp3",
+      "correctAnswer": "C",
+      "transcript": "Je suis recrutée chez Chipy Morgan à Londres pour bosser sur le pétrole en fusion à acquisition et c'était payé vraiment une fortune, 30 000 francs par mois. Je ne savais pas du tout ce que c'était autant, dire que vraiment la finance machin, mais bon, j'y vais, là pas du tout, malgré tout. Et là pas du gain, pourquoi ? Parce que je me suis endettée pour financer cette école de commerce. Voilà, je découvrais des trucs dans le prolongement de l'école de cette école de commerce et je me rendais compte, expérience expérience que c'était pas du tout ma voix et que je n'avais sous aucun prétexte, même un prétext financier très important. Je n'avais envie de poursuivre dans cette fois. Question 37. Pourquoi l'intervenant est-il accepté de travailler chez Chipy Morgan ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils font l’objet de manipulations douteuses par les pollueurs."
+        },
+        {
+          "option": "B",
+          "text": "Ils répondent à des critères insuffisamment exigeants."
+        },
+        {
+          "option": "C",
+          "text": "Ils sont destinés à justifier les politiques économiques."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont publiés par des organismes liés aux entreprises."
+        }
+      ],
+      "audioFile": "test-11_q38.mp3",
+      "correctAnswer": "B",
+      "transcript": "Les pays européens sont presque tous d'excellent élèves de l'écologie. Mais c'est une bonne nouvelle s'interroge de Figaro. Pas si sûr, l'Europe dit gérard du Puy dans libération, ne paraît vertuuse que parce que son double décey met été truqué. Les quotas de roge et de CO2 fixés à l'avance ont été calculés de manière à ne pas trop effarroucher les industriels. Du coup, ils ne servaient pas à rien. Mais reconnaît gérard du Puy, il serait tout aussi éronné à l'inverse d'avoir des exigences drastiques mais irréalistes. Les industriels savent d'ailleurs agiter un épouvantaï efficace. La méthode la plus simple pour arriver à une absence complète de pollution, c'est de fermer une usine et de la délocaliser sous d'autres cieux. Ce n'est pas toujours une menace en l'air. Question 38 D'après le journaliste, en quoi les bons résultats européens en matière d'écologie sont-ils quant estable?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le processus d’attractivité des cellules femelles."
+        },
+        {
+          "option": "B",
+          "text": "Les différences avec la reproduction des plantes terrestres."
+        },
+        {
+          "option": "C",
+          "text": "La constitution de certains organismes aquatiques."
+        },
+        {
+          "option": "D",
+          "text": "L’influence de la météorologie sur leur fécondation."
+        }
+      ],
+      "audioFile": "test-11_q39.mp3",
+      "correctAnswer": "A",
+      "transcript": "T'es recherché sur les algues, sa avance ? Oui, pas mal, mais tu es tu dis quoi au juste ? Leur système de reproduction. Dans un milieu aquatique, le vent ou les insectes ne jouent évidemment aucun rôle. En fait, ce sont des petites boules au bout des tiges qui se fendent et attirent les cellules mal pour les féconder. Et aqua te serviront ces découvertes. Par la suite, on pourra multiplier ces algues et les utiliser dans la composition des produits pharmaceutiques. Question 39. Que cherchait-tu dit cette personne à propos des algues ?",
+      "repeatedCount": 3
+    }
+  ]
+}

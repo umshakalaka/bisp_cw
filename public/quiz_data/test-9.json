@@ -1,0 +1,1020 @@
+{
+  "testNumber": "9",
+  "testUrl": " /comprehension-oral-test-9/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q1.mp3",
+      "correctAnswer": "B",
+      "transcript": "Oh la la cette valise est lourde et le train va partir. Est-ce que tu peux m'aider ? A ? Oui à 16h. B ? Oui bien sûr. C ? Oui il arrive. D ? Oui j'ai mal.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q2.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour, je voudrais un rendez-vous avec le docteur Savin, s'il vous plaît. Ah ? Oui ? Ah, 10 heures aujourd'hui ? B. Oui, c'est à quel adresse ? C. Oui, pour combien de personnes ? D. Oui, qu'est-ce que vous cherchez ? C. Oui, c'est à quel point ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q3.mp3",
+      "correctAnswer": "A",
+      "transcript": "Nous organisons une petite fête pour l'anniversaire de clémence samedi soir. Tu peux venir ? Ah ! Oui, avec plaisir, je serai là. B. Oui, ce matin, je serai disponible. C. Oui, je serai absent aujourd'hui. D. Oui, je serai libre, Marty Midi. Oui, je serai absent aujourd'hui. Oui, je serai absent aujourd'hui.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q4.mp3",
+      "correctAnswer": "A",
+      "transcript": "Enchanté, Manoiselle-Finglie et bienvenue à la conférence Asie Europe. D'où venez-vous ? A, je viens de Chine. B, je m'appelle Finglie. C'est, j'aime beaucoup la France. D, je vous remercie beaucoup.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q5.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce que tu fais dans la vie ? A J'aime le sport B Je suis célibataire C Je vio Maroc D J'ai tu dit l'anglais",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q6.mp3",
+      "correctAnswer": "C",
+      "transcript": "Et un j'ai d'arrange ! Ah ! Et pour vous, monsieur, qu'est-ce que ce sera ? Ah ! Oui, attendez, j'ai la monnaie à je crois. B. Laisse, c'est moi qui t'invite aujourd'hui. C'est. Un grand vert de laisse-il vous plaît. D. Non, il fait trop chaud pour boire ça.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q7.mp3",
+      "correctAnswer": "A",
+      "transcript": "Pardon Madame, vous pouvez m'aider ? Je cherche les vêtements de sport. Ah, c'est au deuxième étage. B, ils existent dans ces deux couleurs. C, les seuls de commence demain. D, vous pouvez payer par chèque. Des petites casежes.gedoues même une surdog. Des ces bentons illettront. contexte. les honnêtes carefully tientent.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q8.mp3",
+      "correctAnswer": "C",
+      "transcript": "Comment on va au spectacle du cirque du soleil de ma soeur ? A. Ça va commencer tard. B. C'est un bel endroit. C. Je t'en mets dans le voiture. D. Genie vient avec nous.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q9.mp3",
+      "correctAnswer": "B",
+      "transcript": "Qu'est-ce que tu prends pour aller à la plage ? Ah, avec quelques amis. B, juste mon maillot de bas. C'est, nous y allons à pied. D, oui, c'est un bel endroit.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-9_q10.mp3",
+      "correctAnswer": "C",
+      "transcript": "Peut-tu me donner le numéro de téléphone de Giselle, s'il te plaît ? Ah, c'est beaucoup trop cher. B, je lui envoie un courriel. C'est, regarde dans mon carnet. D, tu peux en changer aussi ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle doit laisser un message."
+        },
+        {
+          "option": "B",
+          "text": "Elle doit rappeler plus tard."
+        },
+        {
+          "option": "C",
+          "text": "Elle doit renvoyer son CV."
+        },
+        {
+          "option": "D",
+          "text": "Elle doit revenir à 14h."
+        }
+      ],
+      "audioFile": "test-9_q11.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour, monsieur. Je vous appelle concernant l'offre d'emplois de standardiste que vous avez publié cette semaine dans le journal Le Monde. Oui. Vous avez de l'expérience ? Oui. J'ai travaillé deux ans dans un cabinet médical et plus récemment dans une grande entreprise. Je vous ai envoyé mon CV à l'adresse indiquée. Donc très bien. Je vous donne le poste direct de ma collègue qui s'occupe du recrutement 67-23. Vous pouvez l'appeler à partir de 14 heures. Que doit faire la femme ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "S’entretenir avec un enseignant."
+        },
+        {
+          "option": "B",
+          "text": "Assister à un colloque."
+        },
+        {
+          "option": "C",
+          "text": "S’inscrire à l’université."
+        },
+        {
+          "option": "D",
+          "text": "Suivre un stage."
+        }
+      ],
+      "audioFile": "test-9_q12.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour, vous cherchez qui ? Bonjour, je souhaite ré rencontrer, Mr Bernard. Ah, je crois qu'il n'est pas à l'université aujourd'hui. Attendez, je regarde ton planning de la semaine. C'est cela, il est absent cet après-midi, il assiste un à colloque. Je peux vous donner rendez-vous pour demain si vous voulez. Demain ce n'est pas possible, je suis en stage toute la journée. Alors lundi ? Lundi, oui, ce serait bien. Dans la matinée, ce serait possible ? Que souhaite cet étudiant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle passe ses congés dans la région."
+        },
+        {
+          "option": "B",
+          "text": "Elle réside là depuis son enfance."
+        },
+        {
+          "option": "C",
+          "text": "Elle travaille dans le tourisme local."
+        },
+        {
+          "option": "D",
+          "text": "Elle vient participer à un concours."
+        }
+      ],
+      "audioFile": "test-9_q13.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour Anne-Marie. Bonjour Nicolas. Vous êtes de l'image, je vous habitez il, mais vous êtes en vacances ici en neuf vernes. Absolument. Ça vous arrive souvent de venir dans la région voisine. Oh oui, oui, oui, oui. Nous aimons beaucoup la région, nous venons très souvent. Que faites-vous, vous louez un jite, vous allez chez l'habitant ? Oui, oui, oui, oui, à l'autre. À l'autre. Oui, jite rurales. Oui, très intéressant parce qu'on peut connaître des gens comme ça, qui nous êtes à découvrir des choses qu'on ne connaît très pas autrement. Pourquoi Anne-Marie se trouve-t-elle en overgne ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Une chambre d’hôtel."
+        },
+        {
+          "option": "B",
+          "text": "Une maison individuelle."
+        },
+        {
+          "option": "C",
+          "text": "Un grand appartement."
+        },
+        {
+          "option": "D",
+          "text": "Un studio en ville."
+        }
+      ],
+      "audioFile": "test-9_q14.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors, tu as trouvé un logement ? Oui, c'est tout petit. Il y a une seule pièce. C'est au deuxième étage d'un immeuble situé en plein centre-ville. En plus, la propriété réjantille. C'est ce qu'il me faut. Dans quel type de logement habite cette personne ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle aime être en altitude."
+        },
+        {
+          "option": "B",
+          "text": "Elle désire accompagner un ami."
+        },
+        {
+          "option": "C",
+          "text": "Elle fait confiance à son guide."
+        },
+        {
+          "option": "D",
+          "text": "Elle veut prendre des risques."
+        }
+      ],
+      "audioFile": "test-9_q15.mp3",
+      "correctAnswer": "C",
+      "transcript": "Audrey, nous allons grimper sa mes dix prochaines sur le site du verre, vous venez. Oh non, je n'ai jamais fait d'escalade et j'ai peur du vide. Rassurez-vous, tout est sécurisé. Il n'y a vraiment aucun risque. En plus, je serai là pour vous guider. D'accord, mais si j'ai peur, vous me feriez descendre. Entendu. Pourquoi Audrey accepte-t-elle de faire de l'escalade ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un employé d’agence de voyages."
+        },
+        {
+          "option": "B",
+          "text": "Un patron de restaurant."
+        },
+        {
+          "option": "C",
+          "text": "Un propriétaire d’appartement."
+        },
+        {
+          "option": "D",
+          "text": "Un réceptionniste d’hôtel."
+        }
+      ],
+      "audioFile": "test-9_q16.mp3",
+      "correctAnswer": "C",
+      "transcript": "– Allô ? – Bonsoir, monsieur Le Quirèque, c'est madame George. J'appelle pour que l'on s'organise pour notre séjour chez vous. – Bonsoir, madame. Oui, alors, nous serons déjà partis quand vous arriverait. Donc, on ne se verra pas. Mais les clés seront chez la voisine du deuxième étage. Je vous ai préparé des drares et serviettes, et un petit repas-froid vous attendra au frigo. Nous vous avons aussi laissé une liste d'activités à faire ici, et des adresses pour sortir dîner. – Merci beaucoup. C'est très clair. – De rien. Bon, c'est jour. – Qui aime, monsieur Le Quirèque ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Devoir annuler son voyage."
+        },
+        {
+          "option": "B",
+          "text": "Devoir visiter les musées."
+        },
+        {
+          "option": "C",
+          "text": "Devoir écourter leur séjour."
+        },
+        {
+          "option": "D",
+          "text": "Devoir partir en voiture."
+        }
+      ],
+      "audioFile": "test-9_q17.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors, c'est toujours ok, on part à Londres, ce week-end, en de restards ! Oui, mais on voit dur ! Comme ça, on pourra s'arrêter dans le sud de l'Angleterre. Je ne connais pas ! Attends, tu rigoles ! On a qu'un week-end ! En train, ça va, mais ! Londres et ses alentours ! En voiture, c'est plus facile, non ? Mais non, pas pour visiter les musées de Londres, non ! Eh bien, on y va pas ce week-end ! Mais quand on aura un pont, parce que moi, les musées, quand t'étu ! Ah, tu gagne toujours ! Qu'est-ce qui dérange le jeune homme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elle trouve ça trop bruyant."
+        },
+        {
+          "option": "B",
+          "text": "Parce que c’est inadapté à ses besoins."
+        },
+        {
+          "option": "C",
+          "text": "Parce que ça consomme trop d’eau."
+        },
+        {
+          "option": "D",
+          "text": "Parce que ses enfants font la vaisselle."
+        }
+      ],
+      "audioFile": "test-9_q18.mp3",
+      "correctAnswer": "B",
+      "transcript": "Maman, tu sais, avec Julie, on a décidé d'acheter un lave-vêcelle. Avec les deux enfants, il y a beaucoup de vêcelles. Mais j'ai peur que ça consomme beaucoup d'eau et que ça soit bruyant. Détrompe-toi. Il paraît qu'on utilise moins d'eau avec un lave-vêcelle quand l'avant à la main. Et les nouveaux appareils sont vraiment silencieux. Et toi ? Tu n'en veux pas un ? Bon, je suis seule. Même avec un petit appareil, et il faudrait que j'attende plusieurs jours avant qu'il soit rempli. Pourquoi la mère refuse-t-elle d'avoir un lave-vêcelle ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles ont assisté à un concert."
+        },
+        {
+          "option": "B",
+          "text": "Elles ont lu le même livre."
+        },
+        {
+          "option": "C",
+          "text": "Elles ont rencontré une célébrité."
+        },
+        {
+          "option": "D",
+          "text": "Elles ont vu un film au cinéma."
+        }
+      ],
+      "audioFile": "test-9_q19.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors, ça t'a plu ? Oui, j'ai trouvé le scénario original et la fin surprenante, mais je ne suis pas très faine de l'acteur principal. Je trouve qu'ils auraient pu choisir quelqu'un d'autre pour ce rôle. Et la musique était insupportable. Confèse et personne",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il est possible qu’il soit renvoyé."
+        },
+        {
+          "option": "B",
+          "text": "Il est renvoyé définitivement."
+        },
+        {
+          "option": "C",
+          "text": "Il va commencer sa période d’essai."
+        },
+        {
+          "option": "D",
+          "text": "Il va être embauché définitivement."
+        }
+      ],
+      "audioFile": "test-9_q20.mp3",
+      "correctAnswer": "A",
+      "transcript": "Vous avez vu l'heure ? Oui, je sais, il est un peu tard. C'est la troisième fois que vous arrivez en retard cette semaine. Je m'excuse. Écoutez-moi bien. Votre période d'essais se termine dans 15 jours. Dans les navins, arrivez alors si vous voulez être embauché. Canonce le directeur à l'employé.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle organise des fêtes au village."
+        },
+        {
+          "option": "B",
+          "text": "Elle travaille chez un fleuriste."
+        },
+        {
+          "option": "C",
+          "text": "Elle se marie le lendemain."
+        },
+        {
+          "option": "D",
+          "text": "Elle travaille dans un restaurant."
+        }
+      ],
+      "audioFile": "test-9_q21.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour ! Ah ! C'est joli toutes ces fleurs ! Oui, je suis en train de préparer des bouquets pour demain. Ah bon ? Il y a une faite en ville demain ? Non, nous avons un repas de mariage. Il faut que tout soit prêt pour midi. Ah ! Alors vous serez complet, je suppose. On voulait vous réserver une table. Je ne sais pas. Il faut voir avec la patronne. Qu'effesse-t-il ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle déteste les bains de mer."
+        },
+        {
+          "option": "B",
+          "text": "Elle développe des allergies cutanées."
+        },
+        {
+          "option": "C",
+          "text": "Elle est angoissée par le risque de se noyer."
+        },
+        {
+          "option": "D",
+          "text": "Elle est terrorisée par les animaux aquatiques."
+        }
+      ],
+      "audioFile": "test-9_q22.mp3",
+      "correctAnswer": "D",
+      "transcript": "Et vous, jeune, avez-vous des fobis ? Peut-être la même que vous, les requins. En réalité, la vie sous-marine dans son ensemble. Parfois, je n'ose même pas aller me baigner par peur de ce qu'il y a dans l'eau. Et si on vous disait qu'il y a des prédateurs dans toutes les mères, et même ici, au Canada ? J'éviterai les mères et j'irai dans les lacs. Mais la menace est la même dans les lacs. D'autres espèces aquatiques qui grouillent, ça ne vous jienne pas ? C'est vrai. Je crois que je vais me contenter des piscines. Pourquoi, jeune, évite-elle de se baigner ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour comprendre la société."
+        },
+        {
+          "option": "B",
+          "text": "Pour enrichir sa culture."
+        },
+        {
+          "option": "C",
+          "text": "Pour passer le temps."
+        },
+        {
+          "option": "D",
+          "text": "Pour plonger dans l’imaginaire."
+        }
+      ],
+      "audioFile": "test-9_q23.mp3",
+      "correctAnswer": "D",
+      "transcript": "Je me souviens très bien du premier livre, pas du premier livre-lui, mais du premier avoir provoqué en moi la joie de l'électure. Celui qui fait que je ne lis plus que des romans, parce que l'électure est pour moi le plaisir du récit qui construit de nouveaux mondes. C'était un volume du club des 5 des Nidblitons. Je ressens encore dans mon corps la qualité et intensité de cette lecture. S'absorber totalement dans le texte de venir sourder avec le monde, vivre l'action, voir la vie pétillée et se tinté de nouvelles couleurs, nommer des sensations inconnues, entrevoir des patients nouvelles, refermer le livre avec bonheur et regret et attendre le prochain avec une fière heureuse en patience. Pourquoi cette personne aime-t-elle lire ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a été habituée très tôt par ses parents écoutés des œuvres pour violoncelle."
+        },
+        {
+          "option": "B",
+          "text": "Elle a été impressionnée par le son des cordes qu’on peut faire vibrer longtemps."
+        },
+        {
+          "option": "C",
+          "text": "Elle a privilégié un instrument qu’elle pouvait transporter plus facilement qu’un piano."
+        },
+        {
+          "option": "D",
+          "text": "Elle a rencontré des amis musiciens de ses parents qui l’ont convaincue."
+        }
+      ],
+      "audioFile": "test-9_q24.mp3",
+      "correctAnswer": "B",
+      "transcript": "Eve Panofsky, vous êtes musicienne. Est-ce que vous avez toujours voulu jouer du violoncelle ? Quand j'étais petite, il y avait un piano chez des amis sur lequel je pianotais. Ensuite, j'ai essayé le bonjour, la guitare, je m'approche à la décorde. Je recherchais en fait en instrument avec lequel je puisse faire durer le son. Un jour, je jouais avec mes copains d'école chez moi et j'ai mis un disque oisard. C'était du violoncelle. Et là, ça m'a totalement aimanté. J'ai arrêté de jouer, j'étais aspiré par ce son. Pourquoi cette musicienne a-t-elle choisi le violoncelle ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce que la consommation dépend avant tout du pouvoir d’achat."
+        },
+        {
+          "option": "B",
+          "text": "Parce que la création d’emploi restera rare dans ce secteur d’activité."
+        },
+        {
+          "option": "C",
+          "text": "Parce que les commerces font des bénéfices sur les ventes en semaine."
+        },
+        {
+          "option": "D",
+          "text": "Parce que les Français ne sont pas habitués à consommer le dimanche."
+        }
+      ],
+      "audioFile": "test-9_q25.mp3",
+      "correctAnswer": "A",
+      "transcript": "Autoriser les magasins ouvrir le dimanche en France, se reste la solution pour développer la croissance et l'emploi. Le directeur de la revue 60 millions de consommateurs s'explique au micro démanuelle qu'est laire. Le secrétaire d'État à la consommation relevaient en visite un dimanche un centre commercial de la région parisienne, que les boutiques y réalisent sur ce seul jour plus du tiers du chiffre d'affaires de toute la semaine. Oui, mais voilà, ce qu'on achète le dimanche, on ne l'achète pas les autres jours et les vis vers ça. Attention aux illusions d'optiques. Les consommateurs dépensent d'abord en fonction de leur revenu et non en fonction des jours d'ouverture des magasins. C'est simplement une autre répartition du temps d'achat. Donc, qu'elle impacte pour la croissance et l'emploi en général, je crains que ça ne change pratiquement rien. D'après le directeur de la revue, pourquoi l'ouverture des magasins le dimanche aurait tel peu d'influence sur l'économie française ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir la liberté d’être son propre patron."
+        },
+        {
+          "option": "B",
+          "text": "Innover dans le domaine informatique."
+        },
+        {
+          "option": "C",
+          "text": "Mener un projet aux États-Unis."
+        },
+        {
+          "option": "D",
+          "text": "Mieux réussir que ses parents."
+        }
+      ],
+      "audioFile": "test-9_q26.mp3",
+      "correctAnswer": "A",
+      "transcript": "Oui, l'urécemment par le magazine Business Week parmi les 25 personnes les plus influentes du web, Louis Clemer qui vit des armées à San Francisco en Californie, au coeur de la Silicon Valley, c'est là qu'il a créé sa nouvelle société seismique, qui n'est pas un coup d'essai, ce diplômé de l'école des hautes études commerciales de Paris et devenus au fil du temps un serial entreprenote Louis Clemer. Mon père était entrepreneur, mon grand père aussi, il était commerçant. J'ai jamais eu vraiment envie de travailler pour qu'il soit d'autre que moi, il compris peu importe la taille en fait de ce que je faisais, je pense que je serai volontiers indépendant. Je toujours voulu créer ma propre entreprise dans l'internet, donc c'est les deux passions que j'ai toujours.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il diminue les efforts de ceux qui le suivent."
+        },
+        {
+          "option": "B",
+          "text": "Il est le seul à connaître la direction à prendre."
+        },
+        {
+          "option": "C",
+          "text": "Il guide ses congénères en cas de tempête."
+        },
+        {
+          "option": "D",
+          "text": "Il protège les plus faibles durant la migration."
+        }
+      ],
+      "audioFile": "test-9_q27.mp3",
+      "correctAnswer": "A",
+      "transcript": "On s'est rendu compte que quand les oiseaux sont en vés, celui qui est à la pointe du vés dépense beaucoup d'énergie parce qu'il est le premier et qu'il doit percelaire. Mais par contre, les autres qui sont tous derrière lui bien alignés, un peu décalés, profitent des turbulences qui l'acréaient et donc font des économies. Et l'idée, c'est que plus on est nombreux, plus on peut partager chacun son tour. Et donc le premier, au bout d'un certain temps, quand il en a un peu assez, ce décal est se mettre en bout de chaîne pour prendre la place de celui qui est à terre. Et c'est un nouveau qui va prendre sa place et qui fera les forinitiales.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles ont la notion du temps chronologique."
+        },
+        {
+          "option": "B",
+          "text": "Elles redoutent de s’approcher des humains."
+        },
+        {
+          "option": "C",
+          "text": "Elles sont attirées par la lumière du soleil."
+        },
+        {
+          "option": "D",
+          "text": "Elles sont un cas à part chez les animaux."
+        }
+      ],
+      "audioFile": "test-9_q28.mp3",
+      "correctAnswer": "A",
+      "transcript": "Elle première indication que les organismes et en particulier les animaux avaient une orloge interne, on a doit un biologie, un médecin en fait, Suisse, qui observait les abeilles sur l'enprenant son petit déjeuner à la thérase de son chalet, venait à être attiré par la confiture. Et puis un jour, ils faisaient mauvais, ils lui prisaient son petit déjeu de l'intérieur, donc les abeilles ne pouvaient pas sentir la confiture, mais elles sont quand même venus la chercher. Leur, oui, prenait son petit déjeu à l'heure normale. Donc c'est une indication, c'est une indication qu'il n'y avait pas juste un rythme, mais un mécanisme de mesure du temps. Quel conclusion le savant a-t-il tiré en observant les abeilles ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Annoncer la diffusion exceptionnelle, en direct, d’un festival de musique."
+        },
+        {
+          "option": "B",
+          "text": "Dire pourquoi des journalistes et des techniciens ont cessé le travail."
+        },
+        {
+          "option": "C",
+          "text": "Expliquer pourquoi on attend de la musique au lieu des programmes habituels."
+        },
+        {
+          "option": "D",
+          "text": "Rappeler les changements de programme dus à la nouvelle grille horaire."
+        }
+      ],
+      "audioFile": "test-9_q29.mp3",
+      "correctAnswer": "C",
+      "transcript": "Nous informons nos auditeurs qu'un raison d'un arrêt de travail observé par certaines catégories de personnel, l'ensemble de nos journaux et de nos émissions de la journée sera remplacée par un programme musical continu. Deux bulletins d'information assurés par des personnels n'engrivistes seront diffusés à 13 heures et à 20 heures. Nous prions nos auditeurs de nous excuser de cette situation. C'était un communiqué de la direction de la station. Quel est le but de se communiquer ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un groupe de centres d’appels téléphoniques."
+        },
+        {
+          "option": "B",
+          "text": "Un service de livraison express du courrier."
+        },
+        {
+          "option": "C",
+          "text": "Un spécialiste de la création de sites internet."
+        },
+        {
+          "option": "D",
+          "text": "Un fournisseur pour la restauration à domicile."
+        }
+      ],
+      "audioFile": "test-9_q30.mp3",
+      "correctAnswer": "B",
+      "transcript": "Collie.com, toujours à votre service. Nous acheminons chaque jour plus de 75 millions de plis. Si, malgré tous nos efforts, un envoie n'est pas parvenu à son destinataire, des professionnels sont à votre disposition pour réaliser les recherches nécessaires et s'engage à vous tenir informés dans les plus bref de l'air. Pour ce faire, connectez-vous à notre site www.collie.com ou appeler le 08-77-35-35. Nous serons toujours à votre écoute. À quel type d'entreprise appartient ce service ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles ont été revendues."
+        },
+        {
+          "option": "B",
+          "text": "Elles seront abandonnées."
+        },
+        {
+          "option": "C",
+          "text": "Elles sont stockées à l’étranger."
+        },
+        {
+          "option": "D",
+          "text": "Elles vont être falsifiées."
+        }
+      ],
+      "audioFile": "test-9_q31.mp3",
+      "correctAnswer": "A",
+      "transcript": "C'est l'un des plus importants vols jamais réalisés dans une galerie de peintures en Europe. Il concerne quatre tableaux de certains des plus grands mètres de la peinture européenne, manées, renouards, cise les échagales. Le montant du préjudice élève à plusieurs centaines de millions d'euros. Ces tableaux sont tellement connus que les enquêteurs pensent que la revente était déjà conclue avant que les trafiquants ne passent à l'acte. Il faut faire vite car ces œuvres sont fragiles. Toutes les polices européennes, copères, afin de retrouver les malfaiteurs et les tableaux dans les plus bref d'élé. Quelle est l'hypothèse de la police sur les œuvres volées ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les jeunes chefs d’entreprises."
+        },
+        {
+          "option": "B",
+          "text": "Les responsables de petites entreprises."
+        },
+        {
+          "option": "C",
+          "text": "Les directeurs d’entreprises publiques."
+        },
+        {
+          "option": "D",
+          "text": "Les sociétés des secteurs tertiaires."
+        }
+      ],
+      "audioFile": "test-9_q32.mp3",
+      "correctAnswer": "B",
+      "transcript": "C'est vrai que de temps en temps, on entend parler de nouvelles mesures pour l'emploi des jeunes. Bah c'est bien, mais dans mon entreprise, moi, je suis tout seul à m'occuper de tout et franchement, moi, j'ai pas le temps de remplir toute cette paprasse. Oui mais il y a du nouveau ! Le contrajone en entreprise. Si on emploie un jeune peu ou pas diplômé de 16 à 22 ans, c'est 0 charge pour l'entreprise pendant 2 ans et 50 % la troisième année avec une simple déclaration à remplir auprès de l'Etat. Plus de soucis pour les petits patrons. C'est pas mal non ? Quel est le public particulièrement visé par cette publicité ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Comme la possibilité de s’évader dans d’autres vies."
+        },
+        {
+          "option": "B",
+          "text": "Comme la réalisation d’un rêve d’enfance."
+        },
+        {
+          "option": "C",
+          "text": "Comme le moyen d’être le centre de l’attention."
+        },
+        {
+          "option": "D",
+          "text": "Comme le reflet d’un caractère authentique."
+        }
+      ],
+      "audioFile": "test-9_q33.mp3",
+      "correctAnswer": "D",
+      "transcript": "Lorsque je joue un personnage, j'essaie toujours de trouver un écho à ma propre histoire ou personnalité. J'ai envie d'être le plus sincère possible. Selon moi, jouer la comédie, c'est être dans la vérité de chaque instant. Je ne veux pas créer un personnage médiatique. Beaucoup d'artistes le font. Je ne veux pas vivre dans le mensonge ou l'acéduction. J'aime les rapports simples. J'aime rigoler, faire l'inbécile. Je ne le sens soucis de mon image. Lorsque j'étais enfant, je rêvais d'avoir une vie ordinaire, être mariée à un homme normal, avoir des enfants et un peu d'argent aussi. Bref, tout ce que je n'avais pas à la maison. Je ne pensais pas du tout devenir actrice.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils concernent des investissements à long terme."
+        },
+        {
+          "option": "B",
+          "text": "Ils impliquent des associations à but non lucratif."
+        },
+        {
+          "option": "C",
+          "text": "Ils offrent des opportunités de bénéfices élevés."
+        },
+        {
+          "option": "D",
+          "text": "Ils prennent en considération le facteur social."
+        }
+      ],
+      "audioFile": "test-9_q34.mp3",
+      "correctAnswer": "D",
+      "transcript": "La finance solidaire c'est un compromis entre une recherche de rentabilité, du placement que l'on fait et une recherche de sens. Si on peut dire donc si vous voulez, on va avoir un peu moins de rentabilité mais un peu plus de sens. J'appelle le sens c'est faire un geste vis-à-vis d'autres, vis-à-vis d'entrepreneurs qui vont par exemple embaucher des handicapés, embaucher les chômeurs de longue durée sans déter pour acheter du matériel économiseur d'énergie. C'est tout un ensemble des marches et doutils des parne et il y a un peu moins de rentabilité, peut-être un petit peu plus de sens. En quoi les projets financés par ce type des parne sont-ils particuliers ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’action politique doit s’appuyer sur les conclusions scientifiques."
+        },
+        {
+          "option": "B",
+          "text": "La criminalité est en baisse dans les agglomérations modernes."
+        },
+        {
+          "option": "C",
+          "text": "La croissance urbaine est un danger pour l’écologie."
+        },
+        {
+          "option": "D",
+          "text": "La violence est indépendante de la densité humaine."
+        }
+      ],
+      "audioFile": "test-9_q35.mp3",
+      "correctAnswer": "D",
+      "transcript": "Nous vivons dans les nations urbaines, mais nous avons peur des villes. La concentration des hommes et des activités répètons à l'envie, étant soit criminogène et de cité, invariablement les mêmes expériences sur les rats de laboratoire dont l'agressivité augmente avec le nombre, la densité. Mais on ignore volontiers l'histoire humaine. Le Japon hautement industrialisé et urbanisé a néanmoins un taux de criminalité très faible, le plus faible du monde industriel. Il faut se garder de tirer trop vite des enseignements pour la politique criminelle, en prenant comme une panacée le retour à un habitable moindance. Quel est l'opinion de cet intervenant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles réapprennent certains gestes."
+        },
+        {
+          "option": "B",
+          "text": "Elles rencontrent d’autres joueurs."
+        },
+        {
+          "option": "C",
+          "text": "Elles se réintègrent à la communauté."
+        },
+        {
+          "option": "D",
+          "text": "Elles stimulent leurs facultés cérébrales."
+        }
+      ],
+      "audioFile": "test-9_q36.mp3",
+      "correctAnswer": "D",
+      "transcript": "Il y a une qualité de vie qui est pas toujours excellente si nos personnages arront se disait comme la population du Québec joue à des jeux, pourquoi on ne utiliseraient pas ces jeux-là pour améliorer leur qualité de vie? Ça présente quand même des difficultés, le jeu pour les personnes qui sont plus âgées, quelquefois ils ont des difficultés de diverses ordres, quand même ce que vous essayez de prévenir le fait que ils ne puissent pas jouer pour une raison ou une autre. On pourra la limiter à être une personne complètement inactive et pouvoir encore jouer. Jouer peut-être pour maintenir ces aspects cognitifs, donc maintenir la université d'esprit et tout. Quelle est l'intérêt pour les personnes âgées de jouer?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Une diminution de la longueur des entretiens."
+        },
+        {
+          "option": "B",
+          "text": "Une meilleure diffusion des offres d’emploi."
+        },
+        {
+          "option": "C",
+          "text": "Une plus grande équité entre les candidats."
+        },
+        {
+          "option": "D",
+          "text": "Une protection accrue des données personnelles."
+        }
+      ],
+      "audioFile": "test-9_q37.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dans mon cabinet de recrutement, Internet est devenu un outil indispensable, non seulement pour repérer des candidats potentiels sur la Toile, mais également pour la phase d'entretien. Grâce aux logiciels de visio-conferences, les cadres ne doivent plus se déplacer et parfois faire des centaines de kilomètres pour s'entendre dire après 10 minutes d'entretien qu'ils n'ont pas le profil. De plus, l'utilisation de telles logiciels offrent un autre avantage considérable. Il réduit les discriminations. Comme l'entretien peut être enregistré aussi bien par le candidat que par le recruteur, cela évite les questions déplacées. Enfin, les enregistrements peuvent être visionnés autant de fois qu'on souhaite ou encore être transmis à nos clients pour plus de transparence et de professionnalisme. Selon cette personne, qu'est-ce que l'utilisation d'internet apporte au processus de recrutement?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Comme un prétexte pour éviter de traiter les questions significatives."
+        },
+        {
+          "option": "B",
+          "text": "Comme une occasion de commenter ce qui ne va pas dans notre société."
+        },
+        {
+          "option": "C",
+          "text": "Comme un moyen de sensibiliser le public aux problèmes des individus."
+        },
+        {
+          "option": "D",
+          "text": "Comme une façon de distraire les individus de leurs petits soucis quotidiens."
+        }
+      ],
+      "audioFile": "test-9_q38.mp3",
+      "correctAnswer": "A",
+      "transcript": "Les faits divers sont bien des faits, des événements, des choses qui arrivent, mais pourquoi diables sont-ils divers ? C'est fait. On peut les trouver monotones, toujours des meurtres, des accidents, des catastrophes, des séquestrations, et j'en passe. Des images chottent en tout cas de ce qui ne va pas dans notre société. En effet, alors qu'il arrive 100 000 choses heureuses et agréables, l'information s'attache à l'horrible et à l'imprévu. Les faits divers racontent leur heure qu'il atteint quelques individus mais qui masque les maladies d'une société tout entière. Alors donnez ton importance, sans les commenter, les médias contournent gâir dement les problèmes majeurs collectifs qui eux ne sont pas divers. A se demander si ces catastrophes si divers ne sont pas mises en avant sans qu'on entier aucune leçon, pour faire diversion, non pas pour divertir au sens de récréer, mais pour détourner de ce qui est plus général et plus important, les problèmes qui concernent des millions d'humains mais qui paraissent en effet plus loin tain. Selon le chroniqueur, comment les médias utilisent-ils les faits divers ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un désir d’enfance satisfait spontanément."
+        },
+        {
+          "option": "B",
+          "text": "Un moyen de devenir rapidement célèbre."
+        },
+        {
+          "option": "C",
+          "text": "Un souhait de ses parents qu’il a assumé."
+        },
+        {
+          "option": "D",
+          "text": "Une passion née du hasard de rencontres."
+        }
+      ],
+      "audioFile": "test-9_q39.mp3",
+      "correctAnswer": "C",
+      "transcript": "question un petit peu à côté sans doute un pour quelqu'un qui est né comme vous dans une famille de musiciens je dis vous hein dans la chambre pourquoi vous avez choisi la musique je pense que ce n'était pas vraiment un choix j'ai commencé la musique très tôt bien sûr à la maison c'était que de la musique tout le temps le piano à 6 ans j'ai jamais dit que je voulais faire du piano mais ça faisait partie de l'éducation et voilà c'était la voix naturelle j'avais peut-être des envies voilà des envies à la adolescence de faire d'autres choses mais c'était pas très sérieux que représente la musique dans la vie de cet artiste",
+      "repeatedCount": 0
+    }
+  ]
+}

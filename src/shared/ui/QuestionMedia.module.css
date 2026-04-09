@@ -1,0 +1,40 @@
+.audioSection {
+  margin: 20px 0;
+  padding: 16px;
+  background: var(--border-color);
+  border-radius: 8px;
+}
+
+.imageSection {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.imageContainer {
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageLoader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.image {
+  position: relative;
+  z-index: 2;
+}
+
+.imageSection :global(.ant-image) {
+  cursor: default;
+}
+
+.imageSection :global(.ant-image-mask) {
+  display: none !important;
+}

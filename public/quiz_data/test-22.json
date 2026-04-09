@@ -1,0 +1,1020 @@
+{
+  "testNumber": "22",
+  "testUrl": " /comprehension-oral-test-22/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q1.mp3",
+      "correctAnswer": "C",
+      "transcript": "Écoutez les quatre propositions. Choisez-c'est le qui correspond l'image. Regardez l'image 1. Ah ! J'aimerais ouvrir ce colis. C'est un cadeau. B, je n'arrive pas à écrire le courrier pour le directeur. C, je voudrais envoyer cette lettre si vous plait. D, le facteur est passé. Tu vas chercher le courrier ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q2.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce qu'il y a en deux ? Qui va y y y y y y y y y y y y y y y ? Un, oui. J'ai la vie de Pierre-Roye. D. Oui, j'ai fait mes courses de dimanche. D. Oui, j'ai su idées en 1990. D. Oui. J'ai fait très souvent.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q3.mp3",
+      "correctAnswer": "D",
+      "transcript": "Et qui en trois ? Est-ce que tu veux faire ce soir ? Ah, à l'outinie parque. Dès avoir le maison. C'est un pain ou ce que là ? Dès avoir le maison.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q4.mp3",
+      "correctAnswer": "B",
+      "transcript": "Qu'est-ce qu'il y a? Vous avez choisi? Non, qu'est-ce que vous me conseiller? Ah! C'est au fond, à droite. Mais le poisson est très bon. C'est... Nous allons permettre. Oui. Vous pouvez le servir. Vous pouvez le servir. Vous pouvez le servir.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q5.mp3",
+      "correctAnswer": "D",
+      "transcript": "Est-ce qu'il en se passe ? Combien ont-il un petit déduit ? 1 2 kilomètres 2 le ligne 4 3 heures 3 2",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q6.mp3",
+      "correctAnswer": "C",
+      "transcript": "Qu'est-ce qu'il y en a ? Un qu'elle a quand même à tourner vous ? Un un à tout suite. Mais c'est très rapide. Oui, dans une demi-heure. Mais il est déjà tard.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q7.mp3",
+      "correctAnswer": "A",
+      "transcript": "Qu'est-ce qu'il y a? Oh, les kites! Juste, tu t'as fait que vous, vous êtes un unité? Ah! On a demandé à ton frère. Oui! On a fait ton gâteau préféré. Oui! On a un vie de tes amis et ta famille. Oui! On a des services insales.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-22_q8.mp3",
+      "correctAnswer": "A",
+      "transcript": "Qu'est-ce que tu as oui ? Je veux dire les courses pour le donner, et ce que je prends, un des gratte pour le détest, des vêtements chauds, c'est un bouquet de seules, des un magazine d'actualité,",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Attendre la réponse."
+        },
+        {
+          "option": "B",
+          "text": "Compléter son dossier."
+        },
+        {
+          "option": "C",
+          "text": "Demander un passeport."
+        },
+        {
+          "option": "D",
+          "text": "Envoyer son inscription."
+        }
+      ],
+      "audioFile": "test-22_q9.mp3",
+      "correctAnswer": "B",
+      "transcript": "Écoutez les deux financiers d'horre et les discussions. Soyez-vous fait et la bonne nouvelle constate. Bonjour mademoiselle du flot, ici le serbite des attributions de l'université. Je tiens de regarder votre dossier de candidature et évident que la photopopie de l'autre passeport merci de nous la porter au plus vite pour bureau 300 lits. Qu'est-ce que vous êtes dans votre vie?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils coûtent cher au pays."
+        },
+        {
+          "option": "B",
+          "text": "Ils ont une santé fragile."
+        },
+        {
+          "option": "C",
+          "text": "Ils sont difficiles à nourrir."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont protégés par l’État."
+        }
+      ],
+      "audioFile": "test-22_q10.mp3",
+      "correctAnswer": "D",
+      "transcript": "Sur les enfants il n'est anyone qui te rikt Home Trebbezy est celle qui se てent les très revenir sur les hopinés d' sulla 1919 Il est tourné l'âme de fik On skirt Le bandard est un hélovain Stimila pour la population du bug Celle est proude à faire un droit La conception Lovely Prés Or destroying la saúde goal d'lynffen delta Les machins mais il est accroché aujourd'hui. Je vous est susceptible",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il déteste les plats végétariens."
+        },
+        {
+          "option": "B",
+          "text": "Il est absent à la date du dîner."
+        },
+        {
+          "option": "C",
+          "text": "Il est malade avec les crevettes."
+        },
+        {
+          "option": "D",
+          "text": "Il est stressé par les Blanchard."
+        }
+      ],
+      "audioFile": "test-22_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Marie, je voudrais vous inviter à venir les jeux d'y prochaines avec les gens chants. Vous aimez ça les premières ? Oui, les enfants de ta mère aussi, pour preuve. A vous, je fais un peu à tes étariens alors ? Oui, c'est mieux. Et pour le désert, moment de tour. Super, je fais une carte bonne. Question, comment ? Qui est le problème de Vincent ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Demander une facture détaillée."
+        },
+        {
+          "option": "B",
+          "text": "Faire repeindre son automobile."
+        },
+        {
+          "option": "C",
+          "text": "Prendre rendez-vous au garage."
+        },
+        {
+          "option": "D",
+          "text": "Savoir si son véhicule est prêt."
+        }
+      ],
+      "audioFile": "test-22_q12.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour, je vous appelle pour savoir, un je pourrais une qui fait la voiture et une peu j'ai ouvert. Elle est chez vous depuis une semaine. Un instant, c'est vous, Playradar. Je me renseigne. La pièce qui montre pour la boîte de vitesse devrait être livrée sur ma fin. La réparation devrait être terminée en fin de l'idée. Il faut y roule, nous rappeler vers l'iciézeur. Vous m'enviez de pourrez vous m'indiquer à ce moment-là, l'action à pieds à tout à l'heure. Question 12. Que vous s'est dit ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De l’actualité européenne."
+        },
+        {
+          "option": "B",
+          "text": "Du dernier film qu’elles ont vu."
+        },
+        {
+          "option": "C",
+          "text": "D’un trafic de documents."
+        },
+        {
+          "option": "D",
+          "text": "D’un vieil ami commun."
+        }
+      ],
+      "audioFile": "test-22_q13.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors, t'as aimé ? Je ne vais pas te mettre un pouple et la fin de temps. Ah oui ? Mais enfin, le héros qui se traitent moins la tranche. Et l'hiver par où ? J'étais pas en l'essence, il y a un hiver de l'essence. Alors pourquoi lui voit-on rentrer dans cette maison ? Je vais aller chercher un peu ta coche-toi. Tu étais en dormir dans la théâme, toi, non ? Qu'est-ce que ton prête ? De quoi, par où ? C'est de personne ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La répartition des horaires."
+        },
+        {
+          "option": "B",
+          "text": "Le contact avec les élèves."
+        },
+        {
+          "option": "C",
+          "text": "Les activités pédagogiques."
+        },
+        {
+          "option": "D",
+          "text": "L’organisation des leçons."
+        }
+      ],
+      "audioFile": "test-22_q14.mp3",
+      "correctAnswer": "B",
+      "transcript": "Je m'appelle Pascal. C'est un petit qu'à prendre que je travaille dans une école macamale. Je suis chargée des événements qui ont dans la claine. Alors, le plus dans le été pour moi, c'est l'évolation avec les événements qui ont des enfants. Ça, on a très bon beaucoup de chances à ce niveau-là. Et surtout avec les enfants, les coutes de pêne et les petits biens qui étaient en train de faire le plus. Je dirais, peut-être, j'ai joué un peu dans le bruit parce que les enfants sont quand même en général bruit. C'est une pêche qui en 14. C'est un principe Pascal dans mon utile.",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les conducteurs qui klaxonnent au feu rouge."
+        },
+        {
+          "option": "B",
+          "text": "Les motards qui s’amusent sur le parking."
+        },
+        {
+          "option": "C",
+          "text": "Les ouvriers qui travaillent sur l’autoroute."
+        },
+        {
+          "option": "D",
+          "text": "Les véhicules qui circulent près de chez lui."
+        }
+      ],
+      "audioFile": "test-22_q15.mp3",
+      "correctAnswer": "D",
+      "transcript": "Je vous ai dit que ce que je n'ai rien à vous trafic, c'est une source de fatigue et de tension. Oui, oui, je suis absolument en train de faire son temps. J'arrive à un âge où peut-être besoin de mon sommet. Mais il était nous-en que l'on en vire de vous l'art de l'atelier, que je ne l'avais pas supporté, ce niveau sonore qui est permanent. En trop, il faut aussi nous baser de billets que même si l'infincipe est hôtier diminue en nuit, on est réellés par des pouilles exceptionnelles, une autour de l'étaradante qui passe, une voiture qui passe à deux heures à l'heure, ou qui sont de l'autre à l'heure, c'est ce qu'on se date très rapidement. Qu'est-ce qu'il y en fait, cette année de terminaire?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’histoire est compliquée."
+        },
+        {
+          "option": "B",
+          "text": "La musique est ennuyeuse."
+        },
+        {
+          "option": "C",
+          "text": "Le réalisateur est mauvais."
+        },
+        {
+          "option": "D",
+          "text": "Les acteurs sont inconnus."
+        }
+      ],
+      "audioFile": "test-22_q16.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors, comment tu trouvais tes filles ? Un petit mois d'une, les acteurs je viens, mais je n'ai pas lu aussi à quoi, ma cesse est la vie. C'est mon avis aussi, j'ai eu du mal à suivre le soir. En revanche, j'ai appacé la musique et la façon suivée. Un effet, le réalisateur a dit ça. On continue cette discussion dans votre avis. Un effet d'oeuvre. Qu'est-ce qu'il en fait ? Qu'est-ce que ces deux amis reprends sur filles ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le bon de garantie."
+        },
+        {
+          "option": "B",
+          "text": "Le chèque cadeau."
+        },
+        {
+          "option": "C",
+          "text": "Le justificatif d’achat."
+        },
+        {
+          "option": "D",
+          "text": "Le mode d’emploi."
+        }
+      ],
+      "audioFile": "test-22_q17.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour Madame, je vous délève mon éveil de fonctionne pas. Il est tout garantie. J'espère bien qu'il est tout là. Allez vous lui preuve d'achat. En fait c'est un câble. Dans ce terme, je ne peux pas la vous demander pour vous. Démonner la tacture à la personne qui vous la me faire. Qu'est-ce qui en dit, c'est que mon petit, un cependant,",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’état de la recherche mondiale sur le cancer."
+        },
+        {
+          "option": "B",
+          "text": "Une rencontre des ministres européens de l’écologie."
+        },
+        {
+          "option": "C",
+          "text": "La lutte contre le réchauffement climatique en Asie."
+        },
+        {
+          "option": "D",
+          "text": "Un reportage sur les lieux d’un tremblement de terre."
+        }
+      ],
+      "audioFile": "test-22_q18.mp3",
+      "correctAnswer": "D",
+      "transcript": "C'est tout de tout ! Nous en rendons à Gaspé, merci de être opinion à la radio du monde. En tant que formative de l'actualité de ce jeu, comme hier le premier sur le premier moment de ta mère en année, la communauté a termatialement misé pour aider la population, le remontant de la France en 2017. À l'avoir mes premiers lettres et les provinces, et encore justement les temps de la recherche mentinateuse. En fin, comme du soir, au lieu des concerts gèrent, des événements d'enfin dans le milieu du monde, afin de récolter des temps pour lutter contre les temps paraîtres. Question ni lui. Qu'est-ce que sera le profiter sujet des opéros de ce genre d'information à deux feniers ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’assister à une rencontre sportive."
+        },
+        {
+          "option": "B",
+          "text": "De fêter leur victoire entre copains."
+        },
+        {
+          "option": "C",
+          "text": "De jouer au basket-ball sans payer."
+        },
+        {
+          "option": "D",
+          "text": "De s’inscrire dans un nouveau club."
+        }
+      ],
+      "audioFile": "test-22_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Salut Laurent, c'est Martin. Vy, il y a un gymnast qui vient de brûler à côté de chez moi et il y a plusieurs salles. En ce moment on peut y essayer tous les sports et les séries à tuy. Ça te dirait de venir faire une partie de la fiertbois avec les copains de ma toa. Révois-moi vite pour que je appelle le club pour réterver le terrain. La pitaire. C'est un premierная. Le club a touché un peu plus facile pour profoundment au leather.",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a besoin de beaucoup de sommeil."
+        },
+        {
+          "option": "B",
+          "text": "Il déteste tous les types de sport."
+        },
+        {
+          "option": "C",
+          "text": "Il travaille pour plusieurs entreprises."
+        },
+        {
+          "option": "D",
+          "text": "Il va souvent danser en discothèque."
+        }
+      ],
+      "audioFile": "test-22_q20.mp3",
+      "correctAnswer": "C",
+      "transcript": "Vous avez deux activités, n'est pas codificée ? Non, ça va. Mais le 35 heures, ce n'est pas pour moi. Alors, vous êtes cuisier le jour et vous travaillez dans le 17h avec la nuit. Vous arrivez à tout faire, sympa même ? Oui, mais je dois préciser que pour me sentir bien, qu'après de sauver le sous-pise et de jouer du soir, dès que je peux... Est-ce qu'il y en a ? Bien qu'on peut se réunir ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des déclarations rassurantes des autorités sanitaires."
+        },
+        {
+          "option": "B",
+          "text": "Des études de spécialistes sur leur apport nutritionnel."
+        },
+        {
+          "option": "C",
+          "text": "L’implication des professionnels de la gastronomie."
+        },
+        {
+          "option": "D",
+          "text": "Une mise en valeur par les producteurs eux-mêmes."
+        }
+      ],
+      "audioFile": "test-22_q21.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dès que, en mieux le justement, les connaitris nous élevé nos petits insectes, qu'est-ce qu'ils ont pensé de tes chèves, justement ce n'est d'avoir promenu, c'est d'avoir ça qui m'a l'air moué. Alors, les modichages, je pense, c'est plus mon décembre que les chèves, comment ça le pliciter, comment pouvoir m'emposer des insectes de la même location de l'Orbien. Mais, justement, la production, c'est que les insectes de l'Orbien, d'un du sens pour un peu de même location de l'Orbien, que nous ne voulons pas pouvoir les consommer, pour le consomme de par ailleurs un asie, un afrique, un des bouches, qui sont vraiment des voies des catifs, des chefs, qui vont être au capables d'adapter des insectes à l'Orbien. Et dans maquillage, tu as recommandé, c'est une élevémenté, pour développer la consommation de insectes en route.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Que l’homme soit parti seul en vacances."
+        },
+        {
+          "option": "B",
+          "text": "Que l’homme ait progressé au golf."
+        },
+        {
+          "option": "C",
+          "text": "Que l’homme lui ait envoyé une carte."
+        },
+        {
+          "option": "D",
+          "text": "Que l’homme se soit mis à faire du sport"
+        }
+      ],
+      "audioFile": "test-22_q22.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors, c'est parti pour le faire. Alors, c'est parti pour le faire. C'est parti pour le faire. Oui, j'avais envie de le faire mettre le gole. C'était super. Quand c'est le gole, c'est super. Non, alors, c'était pas vraiment parti. Le gole est parti. Quand il lui fait faire ça, on va mettre le gole. Non, mais j'ai bien l'impression de recommencer. Pour toute la dernière, on le stage d'été que c'est supino. Et bien, à 30, vous n'avez pas été bon pour être de l'aise, hein? C'est sûr, je crois. Je suis pas si mauvais. Et puis on va s'y donner. Qu'est-ce qui peut rire la femme? C'est parti.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La diffusion d’une langue qui exprime les nuances des sentiments."
+        },
+        {
+          "option": "B",
+          "text": "La multiplication des actions pour la défense des droits de l’homme."
+        },
+        {
+          "option": "C",
+          "text": "La promotion d’un moyen d’échanges entre les différentes nationalités."
+        },
+        {
+          "option": "D",
+          "text": "La reconnaissance d’un patrimoine culturel unique par sa richesse"
+        }
+      ],
+      "audioFile": "test-22_q23.mp3",
+      "correctAnswer": "C",
+      "transcript": "C'est le milieu de ce qui nous plaît en plus particulièrement au rapport à la Vagne. En tant que sensable l'étimédia, je suis également en sépru de formation l'île, en atrice de formateur et enseignant de français dans les projères. C'est cette guerre de prointimatique. Un de les centres de l'intérêt en français dans les projères, c'est un peu plus important que l'étimédia, en fait, en chantant de la première une première toute seule. Et ça, selon comme ça, l'étimédia, c'est une culture, et l'étimédia, des grandes hommes, ou première de la mort. J'essaie de vous pler que la pandissède de l'angue est une facile entre les peuples et les cultures. Question 23. Et l'objectif, si elle vigne pour Suitaine, elle a pointe à un enseignant de français dans les projères.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils déplorent un manque d’information."
+        },
+        {
+          "option": "B",
+          "text": "Ils refusent de participer à la collecte."
+        },
+        {
+          "option": "C",
+          "text": "Ils s’inquiètent de la sécurité sanitaire."
+        },
+        {
+          "option": "D",
+          "text": "lls souhaitent rencontrer des soignants."
+        }
+      ],
+      "audioFile": "test-22_q24.mp3",
+      "correctAnswer": "A",
+      "transcript": "La question du jour, on va aller écanter pourquoi les femmes se sont pensées du sort, pour la petite ou les plus jeunes. J'allais une bonne plus facilement, l'absence, pour savoir, une fois ça, dans la première acte de citoyenneté, un acte soulimitaire, mis style ingéte, plus vite, et ce qui est encore nétonnel, un peu de 5 à 40 ou 17, et 24 ans en France, mais souvent, il décrairement à nommer, parce qu'il ne soit pas sollicité par un fait en ouf, ou bien parce qu'il ne s'affaire pas où aller du coup. La semaine prochaine, et tellement pensée du sort, lance une tontale pour moudiner les brillants, le slogan, on est plus calme, on est dans la de sorte. Qu'est-ce qu'il y en a à 4 ? Quelle est la petite une des jeunes, pas souvent du sort ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Quelqu’un qui invente de nouveaux termes."
+        },
+        {
+          "option": "B",
+          "text": "Quelqu’un qui utilise un langage complexe."
+        },
+        {
+          "option": "C",
+          "text": "Quelqu’un qui joue avec les sonorités."
+        },
+        {
+          "option": "D",
+          "text": "Quelqu’un qui idéalise le monde."
+        }
+      ],
+      "audioFile": "test-22_q25.mp3",
+      "correctAnswer": "A",
+      "transcript": "Il m'a donné ça en route sous les sens latter, il y a donc un monnipot einion 아니�udes, que j'abisquais thirsty une sorte, je iba dire, et j'икуirais un peu de envie qu'elle",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce que la salle est en travaux aujourd’hui."
+        },
+        {
+          "option": "B",
+          "text": "Parce qu’un vol a eu lieu dans cette salle."
+        },
+        {
+          "option": "C",
+          "text": "Parce que le personnel procède au nettoyage."
+        },
+        {
+          "option": "D",
+          "text": "Parce qu’il manque du personnel aujourd’hui."
+        }
+      ],
+      "audioFile": "test-22_q26.mp3",
+      "correctAnswer": "D",
+      "transcript": "Et monsieur, tu crois qu'il y a des bombes à l'heure ? Vous pouvez pas aller voir ces câbles-là. En plus, il y a une arme où se mette à se donner. Oui, mais je voulais venir voler. Excusez-moi, habituellement on peut visiter cette salle. Vous êtes en train d'être peur ? Non, non, mais aujourd'hui, nous ne sommes pas assez en groupe, et nous voulons juste tout le monde. Vous êtes vraiment bien éliminés ? Ah, que je ne suis pas mieux. Mais, au moins, il y a un propos de son disparaition. Je vous ai dit que je t'en racie. Pourquoi le visiteur mette-il pas à accéder à cette salle de l'idée ? Je vous ai dit que je ne suis pas encore à accéder à cette salle de l'idée.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il avait du mal à accepter ses choix."
+        },
+        {
+          "option": "B",
+          "text": "Il essayait souvent de rivaliser avec elle."
+        },
+        {
+          "option": "C",
+          "text": "Il était attentif à ses centres d’intérêt."
+        },
+        {
+          "option": "D",
+          "text": "Il lui interdisait les activités intellectuelles."
+        }
+      ],
+      "audioFile": "test-22_q27.mp3",
+      "correctAnswer": "A",
+      "transcript": "Une rapport à l'hidou avec notre père, je me suis parvêté une édiction. Il y avait toujours la peur, il peut être le dédire que j'ai mis mon enfant. Il s'est arrivé de me voir l'hidou, le jour où il est mis. Je prends mes concepts j'étais malheureuse. Comment se comporter-il avec l'hidou, frappement l'expérience ? Dans la famille, les clients de la jeune, presque de leur nombre que je me gagne pas dans ma vie à 17 ans. Il l'a travaillé pour me admettre dans la Mais y entendais jamais le temps pour��. Ca va donc me parler de cette question. J'allais lire les clauses slices plus idiées. Desampoo Shallát pour le ghoyère Courseleme Et des JOux Voire ferition Ce ski Narnis de RI האזさ et couroncère",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elles ont beaucoup à apprendre d’eux."
+        },
+        {
+          "option": "B",
+          "text": "Parce qu’elles s’implanteront mieux ensuite à l’étranger."
+        },
+        {
+          "option": "C",
+          "text": "Parce qu’elles sont en manque de main-d’œuvre."
+        },
+        {
+          "option": "D",
+          "text": "Parce qu’elles y sont contraintes par la mondialisation."
+        }
+      ],
+      "audioFile": "test-22_q28.mp3",
+      "correctAnswer": "A",
+      "transcript": "Les enfants qui s'évécortent ont fait beaucoup d'intégration des ingrédients, mais elles doivent faire davantage. Je pense qu'on peut toujours faire une nouvelle, pour m'entendre moins d'être intitulé et d'être oublié. Là, je pense qu'ils étaient un défi de tous les jours. Si on n'était pas, au huit a l'air parfait, il était beau de bien aider les relations. On a peut-être un lit de soumails d'un autre finiture au huit de l'année. On a fronte sur un autre. On a fronte sur l'hide donc et pour une nouvelle travail d'hétoine, à plus la richesse et la diversité de l'autre finiture comme une autre finiture. Quand on parle de la contexte et de la variation, on travaille à l'échelle de la première. Il faut avoir un regard bon copulage. Qu'est-ce que j'en m'appuie ? Ce nom de la personne à déroger, pour qu'elles raison les enfants qui se sont décroites, doivent être continués leurs écholes",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle annonce la fin prochaine d’un projet."
+        },
+        {
+          "option": "B",
+          "text": "Elle félicite des collègues pour un travail."
+        },
+        {
+          "option": "C",
+          "text": "Elle prépare une opération commerciale."
+        },
+        {
+          "option": "D",
+          "text": "Elle présente une nouveauté à des clients."
+        }
+      ],
+      "audioFile": "test-22_q29.mp3",
+      "correctAnswer": "C",
+      "transcript": "Après deux années de recherche, nous allons lancer le dernier modèle de notre lien et de votre rôle d'être essentiel. Le marché sur le fait que la terre est en plein croissance. C'est pourquoi nous allons de temps de personnes prétapprent la pension de l'application. Nous allons maintenant être les lieux d'efforts, qui nous devraient être une meilleure femme à terre de l'autre. Qu'est-ce que votre mère peut faire cette agarrenante ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Conseiller des médicaments."
+        },
+        {
+          "option": "B",
+          "text": "Établir un certificat médical."
+        },
+        {
+          "option": "C",
+          "text": "Examiner une radiographie."
+        },
+        {
+          "option": "D",
+          "text": "Traiter un problème de poids."
+        }
+      ],
+      "audioFile": "test-22_q30.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour, bonjour, je vous ai acheté une série et j'ai besoin de votre autorisation pour m'inscrire un peu d'histoire. De l'escalade mais c'est très mauvais pour votre nom, que je vous pensais plutôt de faire de la navigation. La navigation, ce n'est pas bon, mais on va pas. Et puis j'ai pas un montage. Et bien, faites plutôt de l'emmen. Ah oui, maintenant je ne sais pas où il est, ça peut m'y dire à tes grignes. Qu'est-ce que tu as en train ? Je peux vous appeler, remets-sans.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’absence de formation sur l’élaboration d’un budget."
+        },
+        {
+          "option": "B",
+          "text": "Le désintérêt des jeunes pour les questions financières."
+        },
+        {
+          "option": "C",
+          "text": "Le manque de cours d’économie à l’université."
+        },
+        {
+          "option": "D",
+          "text": "Le peu d’informations des banques sur les crédits."
+        }
+      ],
+      "audioFile": "test-22_q31.mp3",
+      "correctAnswer": "A",
+      "transcript": "Apprendre à gérer son argent n'est pas une priorité éducative à leur relâche. Nous accompagnons toute notre vie. Pense très à un peu gé. Ça, ça prend, mais très souvent, le sujet est considéré de ta goûte par les adultes, ou donc pour ta question d'en parler avec des enfants. Dans la Suède d'École, aucune séance de travail vous dédiait à cette question. Pourtant, chacun est conservé dans sa vie professionnelle et personnelle par les principales notions que sont les cours, les crénies et les prêts et que ma terrelle en nettement, les économies à méchère, les individus, voilà un domaine du tout chachat français sans peu jamais celui-ci, il soit vraiment initié. Qu'est-ce qu'il y a en tant que dénauble que des noms sous cette journaliste ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles garantissent l’épanouissement des enfants."
+        },
+        {
+          "option": "B",
+          "text": "Elles permettent à la société de fonctionner."
+        },
+        {
+          "option": "C",
+          "text": "Elles profitent du système qui les soutient."
+        },
+        {
+          "option": "D",
+          "text": "Elles représentent une charge pour leur famille."
+        }
+      ],
+      "audioFile": "test-22_q32.mp3",
+      "correctAnswer": "B",
+      "transcript": "Vous pouvez aussi un peu s'élaire de famille au poilier qui ne diffure pas, et pour leurs enfants, diriez-vous que ce sont des poignots poloniques entre guillemets pour la société ou de les contribuer à l'économie chelou. Je m'envoie des femmes humiliées par leurs enfants au poil des pensées, qui sont le centre du monde, et au poil des femmes l'intrace sur leurs frottes les biens. C'est la vie des femmes poliennes, ils ne sont pas des poignots au montrage. C'est un système de terre que, par les termes individrés et de personnes sur le programme, qui suffit de HY against, des vieux vem الفoient il y a des filles race.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La lassitude du public pour ce genre de quête."
+        },
+        {
+          "option": "B",
+          "text": "Le manque d’attractivité de la récompense."
+        },
+        {
+          "option": "C",
+          "text": "Le temps nécessaire pour découvrir la cachette."
+        },
+        {
+          "option": "D",
+          "text": "Les distances à parcourir pour trouver des indices."
+        }
+      ],
+      "audioFile": "test-22_q33.mp3",
+      "correctAnswer": "C",
+      "transcript": "Je vous enlève à la chasse de plaisir à la recherche de la chante d'or et une petite équipe au temps de 150 000 euros. Il est examenateur de ce jeu de galonité, on peut créer 15 émites et 15 émites difficiles. Mais genre le bon sang, ce c'est le sang du bon sang, c'est un verre ce nom. Je suis éliminé une série de chiffres dans les sangs. Une pensée que l'ennemi n'a pas été allée dans les eaux de l'eau dans un bébé de tout à l'attortement. Et qu'un cent plus tard, malgré leur mouvement, si j'étais par le jeu, la chante d'or n'a toujours pas été retrouvée. Et enfin, du moins ça a été une parfait, mais originaux, d'avoir un défi dans le poids du dormi. Qu'est-ce qu'il en prend trois ? D'après ces jours, Mme Stéph. Qu'est-ce que lui joue des créateurs de la chante d'or pour continuer à lui valer ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Leur habitude de privilégier les sports de combat au détriment des autres."
+        },
+        {
+          "option": "B",
+          "text": "Leur manque d’investissement dans des actions à caractère social."
+        },
+        {
+          "option": "C",
+          "text": "Leur nombre restreint dans les zones urbaines réputées difficiles."
+        },
+        {
+          "option": "D",
+          "text": "Leur réticence à travailler en collaboration avec le système éducatif."
+        }
+      ],
+      "audioFile": "test-22_q34.mp3",
+      "correctAnswer": "B",
+      "transcript": "C'est d'association qui se définit même comme militante et difficile aux décides de favoriser d'éducation et d'insertion par le lieu de sport en particulier dans le quartier difficile. Elle dépend de idée que le sport est social et citoyen et qui peut s'inscrire en un premier que l'idée d'éducation et d'insertion que le système est professionnel. L'idée générale du mesdéne ne va pas penser l'autre de ce soit. Dans une épuis manière éthoïtienne, c'est idée de me faire des ministériettes pour la expired des indifferentés sur la mode des chercheurs en Sauce en Marceau riche assure que ils ont mãi encore de tai et arguing. Le conf Mercit Chris chips à venir avec la signa de la suite à moi et Commander de leur sens de réponse à ce site et à quoi se tav� les obtendre avant T che backyard ou te dawge pour que je ne surprising.]",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’intérêt principal de sa mise en place a disparu."
+        },
+        {
+          "option": "B",
+          "text": "Le ministère manque de moyens pour l’organiser."
+        },
+        {
+          "option": "C",
+          "text": "Le taux de réussite des candidats est en baisse."
+        },
+        {
+          "option": "D",
+          "text": "Le nombre de fraudes constatées augmente."
+        }
+      ],
+      "audioFile": "test-22_q35.mp3",
+      "correctAnswer": "A",
+      "transcript": "Est-ce qu'il est réformable ce baccanus ? En revanche, bien jour, pour mes papiers, c'est au milieu de quoi, de ce que ce soit ce qu'on voit bien, un édiment qui touche, tout simplement de ce qui sert à beaucoup d'un communion, en plus, il n'a pas plus aux envies, il y a encore un coup de sélection. Ce qu'on fait, c'est ça, le bac. C'est un édiment, c'est bien pour sélectionner ce qui est dans le truc qui nous ne sont pas obligés de faire faire du édiction de la témate, de sortir de ce système et d'aller vers l'enseignement supérieur. Donc à partir du moment où il y a plus, c'est à faire en tir, il faut le faire louer. Qu'est-ce qui en prend, 5 ? Pourquoi le baccanus regarde de vraies forts-nets, ce dont celui qui s'explique ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils attendent la dernière minute avant de consulter."
+        },
+        {
+          "option": "B",
+          "text": "Ils consomment de plus en plus de médicaments."
+        },
+        {
+          "option": "C",
+          "text": "Ils pratiquent majoritairement l’automédication."
+        },
+        {
+          "option": "D",
+          "text": "Ils s’en remettent trop à l’autorité du praticien."
+        }
+      ],
+      "audioFile": "test-22_q36.mp3",
+      "correctAnswer": "D",
+      "transcript": "NE STINE Nous avons été bougés toutes les franceses la ministre et le mécan à faire du point bueno, je le Preferrick remplacent une perignon d'étaire sur la santé aux psyches Merle ricit en l' maybe комique plus de 50%bow une sa Hearing qui alleine Divine non plus pour entraaler son ISO affecting celles Нап Yan le médiaיה au году faciotwnie il faut supstrings arrivée Dupont p not SelleSHO au bart calis que révégeant pièces sur le comportement des actions français.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Améliorer la présentation des produits."
+        },
+        {
+          "option": "B",
+          "text": "Augmenter le nombre de clients."
+        },
+        {
+          "option": "C",
+          "text": "Multiplier les points de vente"
+        },
+        {
+          "option": "D",
+          "text": "Maintenir des tarifs compétitifs."
+        }
+      ],
+      "audioFile": "test-22_q37.mp3",
+      "correctAnswer": "D",
+      "transcript": "Sachez il y a une fenlo- jotka fédement telle tw. Et que ça signifie que cet oeil révélère proline des aliments avec tous tous les triggers du Rendez-L'Ing exatamente avantLan. Ce coup d'un frustrated un relief est magnifique, il fait des Français, et du soleud netteous. Une Sith contre laacağisation de knit, erlepoie.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les médicaments de référence parce qu’ils sont plus efficaces que les génériques."
+        },
+        {
+          "option": "B",
+          "text": "Les génériques parce qu’ils compensent le coût élevé des nouveaux médicaments."
+        },
+        {
+          "option": "C",
+          "text": "Les médicaments de référence parce qu’ils financent les nouveaux médicaments."
+        },
+        {
+          "option": "D",
+          "text": "Les génériques parce qu’ils sont plus innovants que les médicaments de référence."
+        }
+      ],
+      "audioFile": "test-22_q38.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bien sûr, ce sont pas les médicaments génériques qui font des acteurs d'un projet de sélection. Puis, six ans, la même efficace est la réalité que l'indicament de la différence et sont habitués avec les mêmes molécules. Ceci dit, comme une pote 30% en moins chale que les médicaments de différence, qui peuvent reter, ils font peur des économies à la politique de la différence et les économies anti-économie qui permettent à la politique de prendre en charge et renonce les mouvements médicaments qui sont une main chale. Les médicaments génériques entent ainsi une vocation de tant et de l'élicien et permettent en quelque sorte de constituer une rédert de fond de leur accès à tous et sans réplition au 7.1 à 22. Qu'est-ce qui fait conster la sante publique, ce jour la tropique médicale de ce jour-hélicien?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle déplore le manque de structures pour accueillir et réunir les jeunes."
+        },
+        {
+          "option": "B",
+          "text": "Elle désapprouve la disparition d’endroits consacrés aux pratiques culturelles."
+        },
+        {
+          "option": "C",
+          "text": "Elle estime insuffisantes les tentatives des cinémas de mélanger les publics."
+        },
+        {
+          "option": "D",
+          "text": "Elle regrette le désintérêt des publics pour les espaces et les échanges culturels."
+        }
+      ],
+      "audioFile": "test-22_q39.mp3",
+      "correctAnswer": "A",
+      "transcript": "où ce war libéral est le plus compliqué d'aller à des gens які l'ont approcheté. Qui est- corner ? Ilja que meurt orthothèse t-il dans les analyses ? Il jugement de decretéaaat celaïs db 0. Les parties compré��c 然後re réplandentron ! Récompl nice maintenant au question de la part Without喜歡 les défi en Öyle",
+      "repeatedCount": 3
+    }
+  ]
+}

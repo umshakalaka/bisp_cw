@@ -1,0 +1,1020 @@
+{
+  "testNumber": "8",
+  "testUrl": " /comprehension-oral-test-8/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q1.mp3",
+      "correctAnswer": "D",
+      "transcript": "A ? Maman, achète-moi un jouet. B ? Maman, regarde le joli chien. C ? Maman, tu me lis une histoire. D ? Maman, je veux jouer avec eux.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q2.mp3",
+      "correctAnswer": "C",
+      "transcript": "A. Alors, tu viens ta soir pour dîner ? B. Ça y est ? Tu es prêt à mettre la table ? C. Pourquoi tu ne veux pas manger ? D. Tu peux m'aider à préparer l'Europe pas ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q3.mp3",
+      "correctAnswer": "C",
+      "transcript": "A. Oste un bon marchand de légumes. B. Demandez un plan de la ville. C. L'entrée de la préfecture est là-bas. D. Ma voiture est au parking.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q4.mp3",
+      "correctAnswer": "A",
+      "transcript": "A. Cette chaleur me fatigue. B. Il va bientôt faire nuit. C. Je commence à avoir froid. D. Le temps est très nuageux.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q5.mp3",
+      "correctAnswer": "C",
+      "transcript": "Ah, il neige encore. B, j'attends le soleil. C'est quel bel journée? D, qu'est-ce qu'il pleut?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q6.mp3",
+      "correctAnswer": "C",
+      "transcript": "Je joue souvent au football avec mes enfants et vous, vous faites du sport ? A. Oui, j'admire les surfeurs. B. Oui, j'ai un ballon. C. Oui, je fais du vélo. D. Oui, je regarde le match.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q7.mp3",
+      "correctAnswer": "C",
+      "transcript": "Salut ! On ne se connaît pas. Je m'appelle Bertrain. Je suis à Québec depuis trois mois seulement. Je suis informatissien. Et toi ? Tu fais quoi ? Ah, je joue au tennis, le dimanche. B, je suis toujours célibataire. C, je travaille dans une école. D, je vis à Montréal maintenant.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q8.mp3",
+      "correctAnswer": "B",
+      "transcript": "D'y moi, quand est-ce que tu dois aller à la préfecture ? Ah, j'ai consulté mon calendrier hier soir. B, j'ai eu un rendez-vous pour demain matin. C'est, j'ai répondu à son courrier aujourd'hui. D, j'ai voyagé avec lui la semaine dernière.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q9.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors bonjour, est-ce que je peux parler à Seline s'il vous plaît ? A. C'est de la part de qui ? B. Elle a un numéro de téléphone ? C. Je suis bien au 01 42 35 80 96. D. Vous voulez laisser un message ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-8_q10.mp3",
+      "correctAnswer": "A",
+      "transcript": "Je serai votre guide pendant cette visite. Suivez-moi s'il vous plaît. A. Je vais vous faire découvrir ce musée. B. Je vais vous indiquer la salle d'attente. C. Je vais vous installer à une table. D. Je vais vous montrer votre chambre.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aura la visite de sa famille."
+        },
+        {
+          "option": "B",
+          "text": "Il fera une compétition."
+        },
+        {
+          "option": "C",
+          "text": "Il pourra travailler au calme."
+        },
+        {
+          "option": "D",
+          "text": "Il sera en vacances."
+        }
+      ],
+      "audioFile": "test-8_q11.mp3",
+      "correctAnswer": "D",
+      "transcript": "Pierre, tu travailles la semaine prochaine ? Non, on descend avec les enfants dans notre maison de campagne, dans le sud. Tu as de la chance de te reposer un peu. Oui, et je vais enfin pouvoir jouer au tennis. Que fera Pierre la semaine prochaine ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il baisse le volume."
+        },
+        {
+          "option": "B",
+          "text": "Il change de wagon."
+        },
+        {
+          "option": "C",
+          "text": "Il éteint son appareil."
+        },
+        {
+          "option": "D",
+          "text": "Il met un casque."
+        }
+      ],
+      "audioFile": "test-8_q12.mp3",
+      "correctAnswer": "A",
+      "transcript": "Monsieur, s'il vous plaît. Oui. Moi aussi, j'aime beaucoup ce groupe. Mais vous gênez tous les voyageurs en l'écoutant si fort. Le train est un lieu public et tout le monde n'a pas envie d'écouter votre musique. Et certains aimeraient bien dormir. Ah, ça vous dérange, expusez-moi. Je ne pensais pas que c'était si fort. Avec les écouteurs, on ne se rend pas compte. Attendez un instant. C'est mieux comme ça. Oui, merci. Que fais-le, jeune homme ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aller au 2e étage."
+        },
+        {
+          "option": "B",
+          "text": "Monter à pied."
+        },
+        {
+          "option": "C",
+          "text": "Prendre l’ascenseur."
+        },
+        {
+          "option": "D",
+          "text": "Passer par la cafétéria."
+        }
+      ],
+      "audioFile": "test-8_q13.mp3",
+      "correctAnswer": "B",
+      "transcript": "Pour y es-vous me dire où se trouve le bureau 309 s'il vous plaît? Au troisième étage, deuxième porte à gauche, avant la cafétéria. À paramens, l'ascenseur est en panne. Oui, malheureusement, vous devez prendre l'escalier au bout du couloir. C'est lui ici? Que doit faire la personne pour se rendre au bureau 309?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La mission est sans intérêt."
+        },
+        {
+          "option": "B",
+          "text": "La société est loin de chez lui."
+        },
+        {
+          "option": "C",
+          "text": "Le contrat est temporaire."
+        },
+        {
+          "option": "D",
+          "text": "Le salaire est insuffisant."
+        }
+      ],
+      "audioFile": "test-8_q14.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors Pierre, qu'est-ce que tu as décidé ? Tu vas accepter cette offre d'emploi ? Ah non, j'ai déjà refusé. Honnêtement, je préfère continuer à chercher. Je pense que tu fais une bêtise. C'est très bien payé et puis les horaires te conviennent, non ? Oui, mais ce n'est pas une raison pour accepter le poste. Ce qui est important pour moi, c'est le travail lui-même. Et de ce point de vue, le poste ne m'attire pas. J'espère que tu ne vas pas regretter ta décision. Pourquoi Pierre refusse-t-il ce poste ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a cessé son téléphone."
+        },
+        {
+          "option": "B",
+          "text": "Elle a raté un appel important."
+        },
+        {
+          "option": "C",
+          "text": "Elle n’a pas été invitée à un anniversaire."
+        },
+        {
+          "option": "D",
+          "text": "Elle n’a pas eu l’appel espéré."
+        }
+      ],
+      "audioFile": "test-8_q15.mp3",
+      "correctAnswer": "D",
+      "transcript": "Qu'est-ce qui t'arrives ? Tu as l'air triste ? David ne m'a pas téléphoné pour mon anniversaire. J'ai attendu son appel toute la journée. Oh il va peut-être le faire ce soir ! Ne t'inquiète pas ! Carifte-il à la femme ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aura lieu plus tard dans le semestre."
+        },
+        {
+          "option": "B",
+          "text": "Il évaluera le chapitre des maladies."
+        },
+        {
+          "option": "C",
+          "text": "Il se fera dans le grand amphithéâtre."
+        },
+        {
+          "option": "D",
+          "text": "Il sera corrigé par un enseignant extérieur."
+        }
+      ],
+      "audioFile": "test-8_q16.mp3",
+      "correctAnswer": "A",
+      "transcript": "Tiens Julie, qu'est-ce que tu fais là ? Je viens pour le test de biologie. Tu ne sais pas qu'il a été annulé ? Non, j'étais absente au dernier cours. Pourquoi ce changement ? A cause de la grippe, il y a eu beaucoup d'absence cette semaine. Le prof préfère le faire dans deux semaines. Mais puisque tu es là, accompagne-moi en salbé 14, il y a une conférence intéressante. Qu'apprent-on à propos du test de Julie ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Devoir annuler son voyage."
+        },
+        {
+          "option": "B",
+          "text": "Devoir visiter les musées."
+        },
+        {
+          "option": "C",
+          "text": "Devoir écourter leur séjour."
+        },
+        {
+          "option": "D",
+          "text": "Devoir partir en voiture."
+        }
+      ],
+      "audioFile": "test-8_q17.mp3",
+      "correctAnswer": "D",
+      "transcript": "Alors, c'est toujours ok ? On part à Londres, ce week-end, en de restards ? Oui, mais on voit dur ! Comme ça, on pourra s'arrêter dans le sud de l'Angleterre. Je ne connais pas ! Attends, tu rigoles ! On a qu'un week-end ! En train, ça va, mais... Londres et ses alentours. En voiture, c'est plus facile, non ? Non, pas pour visiter les musées de Londres, non ! Eh bien, on y va pas ce week-end, mais quand on aura un pont, parce que moi, les musées, quand tu... Ah, tu gânes toujours. Qu'est-ce qui dérange le jeune homme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le prix élevé des produits."
+        },
+        {
+          "option": "B",
+          "text": "Les délais pour être livrée."
+        },
+        {
+          "option": "C",
+          "text": "Les difficultés en cas d’échange."
+        },
+        {
+          "option": "D",
+          "text": "Les tailles de vêtements différentes."
+        }
+      ],
+      "audioFile": "test-8_q18.mp3",
+      "correctAnswer": "C",
+      "transcript": "Est-ce que tu achètes des vêtements sur Internet ? Oui, souvent. Les prix sont vraiment intéressants. Moi j'ai eu une mauvaise expérience l'autre jour. J'ai commandé un pantalon, mais ils ont fait une erreur. Et ils m'envoyaient un modèle complètement différent. J'ai réussi à le rendre, mais c'était compliqué. Finalement, je préfère les boutiques, au moins on sait ce qu'on achète. Tu n'as pas eu de chance ? Qu'est-ce qui déplait à la jeune femme dans les achats en ligne ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le recrutement se fonde sur l’expérience."
+        },
+        {
+          "option": "B",
+          "text": "Les salaires à l’embauche sont très élevés."
+        },
+        {
+          "option": "C",
+          "text": "L’évolution professionnelle est très lente."
+        },
+        {
+          "option": "D",
+          "text": "L’obtention d’un premier emploi est aisée."
+        }
+      ],
+      "audioFile": "test-8_q19.mp3",
+      "correctAnswer": "A",
+      "transcript": "On dit souvent qu'à Londres, on peut changer de job quasiment comme deux chemises. Est-ce que c'est toujours vrai ? Il est toujours facile de passer d'un job à l'autre. Le diplôme a beaucoup moins d'importance. On va surtout regarder l'époste que vous avez déjà occupé. On va aussi tenir compte de vos motivations. C'est vrai qu'on vous donne aussi la possibilité d'augmenter assez... Enfin, comment dire ? De franchir les étapes beaucoup plus rapidement. On retrouve assez régulièrement des personnes vers 22, 23 ans et déjà manager. T'en dis qu'en France, c'est quand même un petit peu plus compliqué. Que dit cet intervenante au sujet du travail à Londres ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il fait plus beau qu’hier."
+        },
+        {
+          "option": "B",
+          "text": "Il fait plus mauvais qu’hier."
+        },
+        {
+          "option": "C",
+          "text": "Il pleut plus qu’hier."
+        },
+        {
+          "option": "D",
+          "text": "Il y a moins de soleil qu’hier."
+        }
+      ],
+      "audioFile": "test-8_q20.mp3",
+      "correctAnswer": "A",
+      "transcript": "Quel frois ce matin ? Oui, mais au moins il y a du soleil. C'est sûr, à côté d'yère la pluie toute la journée, c'était l'horreur. Oh oui, j'aime mieux ce frois sec ! Quel temps fait-il aujourd'hui ? C'est sûr, c'est sûr, mais c'est sûr.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des habitants ont voté pour un maire écologiste."
+        },
+        {
+          "option": "B",
+          "text": "Les écologistes refusent la construction d’une autoroute."
+        },
+        {
+          "option": "C",
+          "text": "L’Union européenne veut faire construire une autoroute."
+        },
+        {
+          "option": "D",
+          "text": "Un maire propose d’ouvrir une réserve naturelle."
+        }
+      ],
+      "audioFile": "test-8_q21.mp3",
+      "correctAnswer": "B",
+      "transcript": "Tu as entendu les informations ? Il paraît que le maire veut faire construire une autoroute qui passe par la réserve naturelle de la région. Ah bon ? Il va vraiment le faire ? Pour l'instant, il est obligé d'affronter les écologistes et même l'Union européenne. Que se passe-t-il dans la région ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour apprendre les termes spécifiques de la plomberie."
+        },
+        {
+          "option": "B",
+          "text": "Pour économiser les frais d’un dépannage par un artisan."
+        },
+        {
+          "option": "C",
+          "text": "Pour être autonome face aux petits travaux de la maison."
+        },
+        {
+          "option": "D",
+          "text": "Pour rencontrer d’autres femmes ayant la même passion."
+        }
+      ],
+      "audioFile": "test-8_q22.mp3",
+      "correctAnswer": "C",
+      "transcript": "Voici l'initiative originale de une société spécialisée dans les cours de bricolage, et qui accueille les femmes jeunes ou moins jeunes, mariés, divorcés, célibataires et studiantes ou même retraités. Celle qui s'inscrive, non qu'un désir, ne plus se sentir démunis face à une chasse d'eau qui fut. Marie-Ellen a assisté au cours du samedi matin, le BABA de la plomberie. « Le plus dur au départ, c'est le vocabulaire. T'es flond, joie, siffons, une longue étrangère pour Marie-Ellen qui nous explique sa motivation. » Pour être plus indépendante et savoir changer un joie éventuellement en dérobiner. « Est-ce que c'est rassurant qu'il n'y a que des femmes ? » « Peut-être. Parce qu'on se dit que les hommes risquerait de se moquer de nous. C'est plus… oui, rassurant. » Pour quelle raison Marie-Ellen fréquentent-t-elle les cours de bricolage ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un point de vue sur la situation mondiale aujourd’hui."
+        },
+        {
+          "option": "B",
+          "text": "Une analyse de l’actualité économique dans le monde."
+        },
+        {
+          "option": "C",
+          "text": "Une critique des conséquences de la mondialisation."
+        },
+        {
+          "option": "D",
+          "text": "Une réflexion sur les relations politiques mondiales."
+        }
+      ],
+      "audioFile": "test-8_q23.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour, à vite, de vous retrouver dans grand bien vous face. La pauvreté dans le monde recule, la démocratie avance, la couche de zone se reconstitue, ou encore le monde n'a jamais connu aussi peu de violence. Ce matin, nous recevons un rameur à contre-courant de certaines idées reçues, le spécialiste en psychologie positive Jacques Leconte. Nous de n'avoir ce matin une humanité en progrès, en s'appuyant sur une série de chiffres, de statistiques et de rapports intermétionnaux fiables, Jacques Leconte nous invite à regarder notre monde avec un optimisme réaliste. Il appelle ça l'optirialisme, loin des discours catastrophistes des profettes de malheur. Que propose cette émission ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De disposer d’une petite surface."
+        },
+        {
+          "option": "B",
+          "text": "De partager sa salle de bain."
+        },
+        {
+          "option": "C",
+          "text": "De payer un loyer excessif."
+        },
+        {
+          "option": "D",
+          "text": "De prendre ses repas seule."
+        }
+      ],
+      "audioFile": "test-8_q24.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors Sarah, comment se passe la vie en colocation ? Ah écoute, tu sais, une seule douche pour quatre, ça n'est vraiment pas comode, surtout le matin. Mais bon, faut s'organiser un peu, c'est tout. Ah, c'est toujours mieux que la chambre de bonne que tu avais avant, non ? T'as raison, 9 m² pour 750 euros, c'était exagéré, même avec une vue sur la toure de l'infel. Au moins maintenant, le loyer est divisé par quatre. Et pour les courses, vous faites aussi qu'est-ce commune ? Ah non, là, c'est chacun pour soi. Et c'est aussi bien d'ailleurs, sinon le frigo serait toujours vide. Qu'est-ce que Sarah regrette ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a changé de cursus universitaire."
+        },
+        {
+          "option": "B",
+          "text": "Elle a rencontré des gens étonnants."
+        },
+        {
+          "option": "C",
+          "text": "Elle a suivi des enseignements variés."
+        },
+        {
+          "option": "D",
+          "text": "Elle a trouvé le niveau des cours facile."
+        }
+      ],
+      "audioFile": "test-8_q25.mp3",
+      "correctAnswer": "C",
+      "transcript": "En Almanquate, la profité d'études peu coûteuses, mais aussi découvert un rapport aux études supérieures complètement décomplexées par rapport à ce qu'on connaît en France. Contrairement à la France où on est vraiment dans un programme prédé fini avec une option fortement recommandée, donc on n'a pas vraiment le choix. Là, j'ai pu choisir mes matières. J'ai pris des cours sur la presse, sur Napoléon, sur... Napoléon s'original ça ? Oui, Napoléon. C'est marrant de voir la vision. Par exemple, eux, ils disent pas la défaite de Waterloo mais la victoire de Waterloo. Pourquoi qu'attellent-elles à t'aient la pression ces études en Allemagne ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir la liberté d’être son propre patron."
+        },
+        {
+          "option": "B",
+          "text": "Innover dans le domaine informatique."
+        },
+        {
+          "option": "C",
+          "text": "Mener un projet aux États-Unis."
+        },
+        {
+          "option": "D",
+          "text": "Mieux réussir que ses parents."
+        }
+      ],
+      "audioFile": "test-8_q26.mp3",
+      "correctAnswer": "A",
+      "transcript": "Oui, l'urécemment par le magazine Business Week parmi les 25 personnes les plus influentes du web, Loïc Le Mœur qui vit les armées à Saint-François au Californie, au coeur de la Silicon Valley, c'est là qu'il a créé sa nouvelle société seismique, qui n'est pas un coup d'essai, ce diplôme et de l'école des hautes études commerciales de Paris est devenu au fil du temps un serial entreprenote Loïc Le Mœur. Mon père était entreprenant et mon grand père aussi, j'étais commerçant, j'ai jamais eu vraiment vide de travail pour qu'il se soit d'autre, que moi, il compris peu importe la taille en fait de ce que je faisais, je pense que je serais volontier, indépendant, je toujours voulu créer ma propre entreprise dans l'internet, donc c'est les deux passions que j'ai toujours.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des besoins énergétiques des jeunes."
+        },
+        {
+          "option": "B",
+          "text": "Des bons réflexes pour les repas."
+        },
+        {
+          "option": "C",
+          "text": "Des comportements alimentaires."
+        },
+        {
+          "option": "D",
+          "text": "Des conseils de préparation culinaire."
+        }
+      ],
+      "audioFile": "test-8_q27.mp3",
+      "correctAnswer": "C",
+      "transcript": "Si les enfants ne mangent pas assez de frer des gumes, c'est peut-être parce qu'ils ne même pas ça. En fait, les enfants mangent principalement par plaisir, et c'est une fonction que ne remplissent pas les frer les gumes, certes tout le monde est d'accord pour dire que c'est bon à la santé, que c'est nécessaire, que c'est souvent contraignant à préparer, que cela ne remplit pas l'estomac, voir que ce n'est pas bon. Mais on trouve rarement la notion de plaisir associé aux frer les gumes. De quoi est-il question ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De devenir entrepreneur en créant son entreprise."
+        },
+        {
+          "option": "B",
+          "text": "De s’informer sur les secteurs porteurs d’emplois."
+        },
+        {
+          "option": "C",
+          "text": "De suivre une formation diplômante à l’université."
+        },
+        {
+          "option": "D",
+          "text": "D’élargir sa recherche d’emploi à d’autres domaines."
+        }
+      ],
+      "audioFile": "test-8_q28.mp3",
+      "correctAnswer": "D",
+      "transcript": "Quand un français s'aperçoit que ses compétences ne sont pas en adéquation avec le marché du travail québécois, il commet généralement la même erreur. Plutôt que d'aller chercher une autre expérience en se disant, ce n'est pas grave, je vais peut-être obtenir un poste avec mon aide responsabilité, mais je vais chercher à développer de nouvelles compétences en occupant un nouvel emploi dans un secteur différent. Il essaie de retourner à l'université et refaire un certificat. Que conseiller-vous alors ? En tant qu'enseignant à l'université, je lui dis, tu pourrais trouver un emploi demain matin. Si tu mises es sur le développement de tes compétences, plutôt que sur ton bout de papier. Que recommande cette universitaire pour trouver un travail au Québec ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’absence d’éléments ornementaux."
+        },
+        {
+          "option": "B",
+          "text": "La limitation du nombre d’étages."
+        },
+        {
+          "option": "C",
+          "text": "Le respect d’obligations légales."
+        },
+        {
+          "option": "D",
+          "text": "L’utilisation d’un matériau unique."
+        }
+      ],
+      "audioFile": "test-8_q29.mp3",
+      "correctAnswer": "D",
+      "transcript": "Monsieur Rino, vous êtes architecte et vous allez nous présenter une avenue à Paris d'attendre la fin du 19e siècle. La facade d'Osmanyan est-elle toujours en pierre ? Oui, c'était une obligation qui figureait dans l'acte de vente. C'était la manière finalement dont, au semaine, les Giffers aient puisqu'il n'y avait pas de loi. Pourquoi ? Le permis de construire n'existait pas ? Le permis de construire en effet viendra plus tard. Donc on leur disait simplement, vous devez utiliser de la pierre pour les facades ? C'est ça. Quand les propriétaires achetaient le terrain pour construire, on leur imposait une pierre de taille. Dans les belles avenues comme celle de l'opéra, on indiquait aussi que les lignes devaient filer pour donner à une certaine harmonie, une certaine homogénéité, une certaine monotonie pour ce qui n'apprécie pas cet esthétique. L'idée d'Osmann, c'était qu'à partir du moment où on construisait un immeuble dans une avenue, les immeubles suivants devaient le prendre comme modèle. Quel principe retrouve-t-on dans l'architecture osmanienne ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un groupe de centres d’appels téléphoniques."
+        },
+        {
+          "option": "B",
+          "text": "Un service de livraison express du courrier."
+        },
+        {
+          "option": "C",
+          "text": "Un spécialiste de la création de sites internet."
+        },
+        {
+          "option": "D",
+          "text": "Un fournisseur pour la restauration à domicile."
+        }
+      ],
+      "audioFile": "test-8_q30.mp3",
+      "correctAnswer": "B",
+      "transcript": "Collie.com, toujours à votre service. Nous acheminons chaque jour plus de 75 millions de plis. Si, malgré tous nos efforts, un envoie n'est pas parvenu à son destinataire, des professionnels sont à votre disposition pour réaliser les recherches nécessaires et s'engage à vous tenir informé dans les plus bref d'élèves. Pour se faire, connectez-vous à notre site www.collie.com ou appeler le 08-77-35-35. Nous serons toujours à votre écoute. À quel type d'entreprise appartient ce service ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est un temps de découverte et l’humanité."
+        },
+        {
+          "option": "B",
+          "text": "C’est une occasion de dépenser son énergie."
+        },
+        {
+          "option": "C",
+          "text": "C’est une opportunité d’apprécier la solitude."
+        },
+        {
+          "option": "D",
+          "text": "C’est une possibilité quotidienne d’évasion."
+        }
+      ],
+      "audioFile": "test-8_q31.mp3",
+      "correctAnswer": "A",
+      "transcript": "Je suis un marcheur, et mes vacances se passent à marcher parce que ça me permet de réfléchir, que l'orite me de la marcher musicale pour les oreilles, et blouissant pour les paysages. Et que les médecins m'ont démontré que l'activité musculaire permette et déviter des fractures des eaux importants, et que la vieillesse doit marcher. Je ne marche pas à n'importe où je marcheuse sur des centièdes grandes rondonnées, et j'y ai souvent fait des rencontres vraiment merveilleuses. On y rencontre, à la fois le paysage, les autres, mais on se rencontre aussi soi-même. Comment la personne considère-t-elle la marche ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles appuient leur gestion sur la concertation."
+        },
+        {
+          "option": "B",
+          "text": "Elles garantissent des évolutions de carrière."
+        },
+        {
+          "option": "C",
+          "text": "Elles œuvrent dans des secteurs traditionnels."
+        },
+        {
+          "option": "D",
+          "text": "Elles s’engagent dans des projets audacieux."
+        }
+      ],
+      "audioFile": "test-8_q32.mp3",
+      "correctAnswer": "A",
+      "transcript": "Les chiffres parlent de même. Selon une étude internationale, près de la moitié des 300 plus grandes coopératives de la planète, on 70 ans et plus. Elle crée souvent davantage d'emplois et font faillite moins souvent que les entreprises capitalistes classiques. Monique le roue. De façon générale, on constate que les entreprises coopératives sont plus résiliantes. Leur prise de risques globalement qu'elles soient petites moyennes ou grandes, se fait d'une façon généralement plus prudente. En grande partie grâce à la gouvernance démocratique avec un grand nombre de personnes qui très souvent participent et contribuent à la prise de décision. Comment monique le roue, explique-t-elle le succès des entreprises coopératives?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La conférence qui a eu lieu est uniquement symbolique."
+        },
+        {
+          "option": "B",
+          "text": "La secrétaire d’État a fait part de son pessimisme."
+        },
+        {
+          "option": "C",
+          "text": "Les discussions s’annoncent longues et difficiles."
+        },
+        {
+          "option": "D",
+          "text": "Tous les points de l’accord ont déjà été traités sans succès."
+        }
+      ],
+      "audioFile": "test-8_q33.mp3",
+      "correctAnswer": "C",
+      "transcript": "C'est au cours de cette réunion internationale qu'un premier accord a été trouvé inextrémice entre les deux pays et de nouvelles négociations commencent aujourd'hui, mais sur le front rien est encore fait. En effet, il aura fallu deux jours de négociation maratons pour parfumé à accoucher de ce document conjoint. Cela marque donc le début d'un processus, mais il faut rester prudent car c'est maintenant que les choses démarrent réellement. Alors, à Morse d'un processus de paix ou conférence symbolique, la secrétaire d'Etat a d'ailleurs précisé hier soir que l'échec n'était pas une option. En fait, on n'est pas encore rentré dans le viv du sujet. Beaucoup de points n'ont pas encore été abordés et n'ont pas été détaillés dans le document conjoint car les deux partis n'ont pas réussi à se mettre d'accord sur la formulation. Pourquoi la journaliste reste-t-elle prudente ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Durcir les normes appliquées à la fabrication de voitures."
+        },
+        {
+          "option": "B",
+          "text": "Inciter les usagers à pratiquer d’autres modes de déplacement."
+        },
+        {
+          "option": "C",
+          "text": "Pousser les industriels à employer des technologies innovantes."
+        },
+        {
+          "option": "D",
+          "text": "Rendre obligatoire l’utilisation de carburants propres."
+        }
+      ],
+      "audioFile": "test-8_q34.mp3",
+      "correctAnswer": "B",
+      "transcript": "Les constructeurs automobiles préparent leur modèle écologique pour profiter de ce nouveau marché. Ou en étant au niveau de la pollution ? Si on regarde la moyenne des émissions des véhicules vendus en France, ça va dans le bon sens grâce à une série de mesures législatives. On voit apparaître des véhicules de moins en moins polluants, dont l'émission est inférieure à 140 grammes. Malheureusement, ça ne résout pas le problème du développement de la civilisation automobile. Si le taux d'équipement augmente à l'échelle mondiale, on se retrouve face à une catastrophe écologique considérable. Il faut donc nous affranchir de ce modèle de civilisation qui repose sur le transport individuel. Que propose cette spécialiste pour éviter une catastrophe écologique ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Animer des ateliers d’écriture thématiques."
+        },
+        {
+          "option": "B",
+          "text": "Faire connaître de jeunes philosophes talentueux."
+        },
+        {
+          "option": "C",
+          "text": "Organiser des lecteurs pendant les repas de midi."
+        },
+        {
+          "option": "D",
+          "text": "Trouver des solutions aux difficultés quotidiennes."
+        }
+      ],
+      "audioFile": "test-8_q35.mp3",
+      "correctAnswer": "D",
+      "transcript": "C'est une idée original et réussie qu'a eu un philosophe, créé l'école de la vie. L'endroit est accueillant, rempli de livres, de fleurs, on petit boire et manger, cette libérerie a pour objectif d'aider les gens avec leur problème de tous les jours en important de nouvelles pistes de réflexion. On y vient aux petits déjeuners ou le week-end pour des ateliers, on y pratique aussi des consultations littéraires d'où l'on repart avec une ordonnance de livres. Quel est le concept de cette libre-éritie ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Favoriser la visibilité des ouvrages peu accessibles."
+        },
+        {
+          "option": "B",
+          "text": "Intervenir dans le choix des publications à venir."
+        },
+        {
+          "option": "C",
+          "text": "Modifier notre regard sur les livres « grand public »."
+        },
+        {
+          "option": "D",
+          "text": "Soutenir les petits éditeurs et leurs parutions."
+        }
+      ],
+      "audioFile": "test-8_q36.mp3",
+      "correctAnswer": "A",
+      "transcript": "Je crois qu'on peut effectivement donner à la critique cette tâche de tris, dans effectivement la masse d'ouvrage qui paraît donc donner une chance à livre, alors que peut-être selon cette logique du marché, il passerait sans doute inaperçu. C'est contrès, je le dis très modestement dans une très faible mesure, cette logique du marché. D'ailleurs, la logique du marché ne produit pas forcément des choses absolument nuls. Mais en revanche, si on ne parlait pas dans certains quotidiens de livres un peu plus difficiles, eh bien ce serait effectivement la mort pour toutes les sciences humaines et la philosophie. Selon cette personne, quelle est le rôle de la critique littéraire ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La relation liant Camille Claudel et Rodin."
+        },
+        {
+          "option": "B",
+          "text": "La richesse du musée Auguste Rodin."
+        },
+        {
+          "option": "C",
+          "text": "Les difficultés rencontrées par Rodin."
+        },
+        {
+          "option": "D",
+          "text": "Les sources d’inspiration de Rodin."
+        }
+      ],
+      "audioFile": "test-8_q37.mp3",
+      "correctAnswer": "A",
+      "transcript": "Camille Claudelle, prestorable pour la posterité, une élève de Rodin. Elle est exposée dans le musée au Guster Rodin, elle est connue comme tel, elle a beaucoup reçu de Rodin, mais elle s'en est servie pour créer une œuvre totalement différente. On connaît évidemment la fameuse phrase, je lui montrerais où ou trouvait de l'or mais lorsqu'elle trouvait bien à elle, c'est très flagrant quand on compare plusieurs œufs. À côté du penseur qui est, c'est vrai, d'une puissance ramassée, tout en musclé, qui dégage une force presque brut, l'homme penché lui est construit comme presque un arbre dont on voit les nervures, dont on saisit les musclés, les nerfs, la titule, et presque plus la pensée que chez le penseur. Sur quoi porte l'intervention ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils font l’objet de manipulations douteuses par les pollueurs."
+        },
+        {
+          "option": "B",
+          "text": "Ils répondent à des critères insuffisamment exigeants."
+        },
+        {
+          "option": "C",
+          "text": "Ils sont destinés à justifier les politiques économiques."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont publiés par des organismes liés aux entreprises."
+        }
+      ],
+      "audioFile": "test-8_q38.mp3",
+      "correctAnswer": "B",
+      "transcript": "Les pays européens sont presque tous d'excellent élèves de l'écologie, mais c'est une bonne nouvelle, s'interroge de Figaro. Pas si sûr, l'Europe, dit Gérard du Puy, dans Libération, ne parait vertueuse que parce que son double décimette était triquée. Les quotas de roge et de CO2, fixés à l'avance, ont été calculés de manière à ne pas trop effarroucher les industriels. Du coup, il ne servait à rien. Mais, reconnaît Gérard du Puy, il serait tout aussi éronné à l'inverse d'avoir des exigences drastiques mais irréalistes. Les industriels savent d'ailleurs agiter un épouvantaï efficace. La méthode la plus simple pour arriver à une absence complète de pollution, c'est de fermer une usine et de la délocaliser sous d'autres cieux. Ce n'est pas toujours une menace en l'air. D'après le journaliste, en quoi les bons résultats européens en matière d'écologie sont-ils comptes estable ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La réalisation est trop extravagante."
+        },
+        {
+          "option": "B",
+          "text": "L’actrice principale est omniprésente."
+        },
+        {
+          "option": "C",
+          "text": "Le montage manque de cohérence."
+        },
+        {
+          "option": "D",
+          "text": "Le scénario manque de singularité."
+        }
+      ],
+      "audioFile": "test-8_q39.mp3",
+      "correctAnswer": "D",
+      "transcript": "Est-ce qu'on peut ne pas aimer à un film quand on a une comédienne aussi extraordinaire que Carine Vière. J'ai beaucoup cette comédienne qui joue sa mère. Mais carré de vers est tellement extraordinaire que effectivement dans les scènes de Radio, elle est fort bien tout le temps à chaque séquence. Et en même temps, je trouve que le film s'est filoge, il y a cette histoire de recherche de la mère. C'est vraiment, je n'ai pas été très passionné. C'est dommage parce que Pino avait fait des courbétrage de grandes qualités. Je trouve qu'on ne retrouve pas dans son ombétrage. L'originalité qu'il y avait dans les courbétrage, on est vraiment dans une histoire encore une fois, sur de réalisme à la française, elle va retrouver la famille, les scènes de bon lieu et tout ça. On est dans une sorte de naturalisme un peu vraiment sans relief. Pourquoi le locuteur nue en style son appréciation du film ?",
+      "repeatedCount": 0
+    }
+  ]
+}

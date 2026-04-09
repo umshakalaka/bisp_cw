@@ -1,0 +1,40 @@
+name: Auto-Generate Access Code
+
+on:
+  schedule:
+    # Run at 9:00 AM on the 1st day of every month (UTC)
+    - cron: "0 9 1 * *"
+  workflow_dispatch: # Allow manual trigger
+
+jobs:
+  generate-code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate new access code
+        run: |
+          echo "🔄 Generating new access code..."
+
+          RESPONSE=$(curl -X POST \
+            -H "Content-Type: application/json" \
+            -d "{\"adminKey\":\"${{ secrets.ADMIN_KEY }}\",\"validityDays\":30}" \
+            https://tcf-umar.netlify.app/.netlify/functions/generate-code)
+
+          echo "Response: $RESPONSE"
+
+          # Check if generation was successful
+          if echo "$RESPONSE" | grep -q '"success":true'; then
+            CODE=$(echo "$RESPONSE" | grep -o '"code":"[0-9]*"' | cut -d'"' -f4)
+            echo "✅ New code generated successfully: $CODE"
+            echo "📱 Code has been posted to Telegram channel"
+          else
+            echo "❌ Failed to generate code"
+            echo "$RESPONSE"
+            exit 1
+          fi
+
+      - name: Notify on failure
+        if: failure()
+        run: |
+          echo "⚠️ Failed to generate access code automatically"
+          echo "Please check the workflow logs and generate manually if needed"

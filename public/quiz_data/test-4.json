@@ -1,0 +1,1020 @@
+{
+  "testNumber": "4",
+  "testUrl": " /comprehension-oral-test-4/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q1.mp3",
+      "correctAnswer": "B",
+      "transcript": "Ah, c'est une bonne idée de peindre des enfants. B, cette sculpture est très intéressante. C'est, il y a beaucoup de visiteurs aujourd'hui. D, j'aime les couleurs de ce tableau.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q2.mp3",
+      "correctAnswer": "A",
+      "transcript": "A, il est interdit de courir. B, le toboggan est fermé. C, métier votre bonnet de bain. D, vous devez sortir de l'eau.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q3.mp3",
+      "correctAnswer": "C",
+      "transcript": "Quel est votre profession ? A Je m'appelle Laurent Dubois. B Je rentre des Bruxelles. C Je suis Avocat à Paris. D Je viens d'avoir 36 ans.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q4.mp3",
+      "correctAnswer": "C",
+      "transcript": "C'est votre premier séjour en France ? Ah ! Non, j'ai fait plusieurs voyages en Asie et en Afrique. B, non, j'ai gardé de très bons souvenirs de ce voyage. C'est, non, je suis déjà venu en vacances avec mes parents. D, non, je suis parti pour deux semaines avec mes amis.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q5.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour Madame, je voudrais des informations sur cette machine à la vée. Est-ce qu'elle fait beaucoup de bruit ? Ah ! Non, elle a un programme silencieux. B, non, elle consomme peu d'énergie. C, non, elle est facile à installer. D, non, elle peut contenir 8 kilos.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q6.mp3",
+      "correctAnswer": "A",
+      "transcript": "Et Sophie, dis-moi pourquoi tu es toujours aussi en forme. Ah, je fais souvent de l'exercice. B, je lis des histoires drols. C'est, je regarde le spard à la télé. D, je vais au cinéma.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q7.mp3",
+      "correctAnswer": "D",
+      "transcript": "Allô la réception ? Monsieur Durant, je suis dans la chambre 405. Vous pouvez vous me faire monter mon repas ? A Avec ou sans sucre, monsieur ? B C'est à quel sujet je vous prie ? C C'est un appel pour l'étranger ? D Vous avez déjà choisi votre menu ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q8.mp3",
+      "correctAnswer": "B",
+      "transcript": "Est-ce que vos amis sud-américains parlent français ? Ah, non, ils ont pris des cours. B, non, je parle espagnol avec eux. C'est, non, nous discutons ensemble. D, non, on se téléphone souvent.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-4_q9.mp3",
+      "correctAnswer": "A",
+      "transcript": "qu'on commence le festival de jazz de Montréal? a début juin b depuis hier c jusqu'à minuit d pendant 10 jours",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aura la visite de sa famille."
+        },
+        {
+          "option": "B",
+          "text": "Il fera une compétition."
+        },
+        {
+          "option": "C",
+          "text": "Il pourra travailler au calme."
+        },
+        {
+          "option": "D",
+          "text": "Il sera en vacances."
+        }
+      ],
+      "audioFile": "test-4_q10.mp3",
+      "correctAnswer": "D",
+      "transcript": "Pierre, tu travailles la semaine prochaine ? Non, on descend avec les enfants dans notre maison de campagne, dans le sud. Tu as de la chance de te reposer un peu. Oui, je vais enfin pouvoir jouer au tennis. Que fera Pierre la semaine prochaine ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour un achat."
+        },
+        {
+          "option": "B",
+          "text": "Pour un envoi."
+        },
+        {
+          "option": "C",
+          "text": "Pour un renseignement."
+        },
+        {
+          "option": "D",
+          "text": "Pour une réclamation."
+        }
+      ],
+      "audioFile": "test-4_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour monsieur. Bonjour. Je déménage bientôt et je voudrais savoir comment faire pour continuer à recevoir mon courrier. C'est simple. Vous devez remplir un formulaire en indiquant votre nouvel adresse. Et ensuite ? Ensuite, nous nous occupons de l'envoi quotidien de votre courrier. Pourquoi l'homme va-t-il au guichet de la poste ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir une aide financière."
+        },
+        {
+          "option": "B",
+          "text": "Obtenir un logement."
+        },
+        {
+          "option": "C",
+          "text": "Participer à un échange."
+        },
+        {
+          "option": "D",
+          "text": "S’inscrire à un cours."
+        }
+      ],
+      "audioFile": "test-4_q12.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour, je suis étudiant en commerce internationale à l'université de Laval, et je voudrais déposer une demande de chambre sur le campus pour le semestre prochain. Avez-vous tous les documents indiqués dans les dossiers ? Je crois. Voici mon passeport, mon attestation de bourse. Je ne vois pas la copie de votre carte d'étudiant. Il nous la faut absolument pour enregistrer votre demande. D'accord, je repasserai cette après-midi. Que veux cet étudiant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "S’entretenir avec un enseignant."
+        },
+        {
+          "option": "B",
+          "text": "Assister à un colloque."
+        },
+        {
+          "option": "C",
+          "text": "S’inscrire à l’université."
+        },
+        {
+          "option": "D",
+          "text": "Suivre un stage."
+        }
+      ],
+      "audioFile": "test-4_q13.mp3",
+      "correctAnswer": "A",
+      "transcript": "Bonjour, vous cherchez qui ? Bonjour, je souhaite ré rencontrer, Mr Bernard. Ah je crois qu'il n'est pas à l'université aujourd'hui. Attendez, je regarde ton planning de la semaine. C'est là, il est absent cet après-midi, l'assistin à colloque. Je peux vous donner un rendez-vous pour demain si vous voulez. Demain ce n'est pas possible, je suis en stage toute la journée. Alors l'indie ? L'indie, oui, ce serait bien. Dans la matinée ce serait possible. Que souhaite cet étudiant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Leur client."
+        },
+        {
+          "option": "B",
+          "text": "Leur collègue."
+        },
+        {
+          "option": "C",
+          "text": "Leur directeur."
+        },
+        {
+          "option": "D",
+          "text": "Leur professeur."
+        }
+      ],
+      "audioFile": "test-4_q14.mp3",
+      "correctAnswer": "B",
+      "transcript": "Est-ce que tu veux participer au cadeau pour Daniel ? Un cadeau ? Pourquoi ? Il part à la retraite à la fin du mois. Il part déjà ? Le service semblera vite sans lui. Et comment va faire le chef sans son secrétaire ? Ah ça ! Il essaye de trouver quelqu'un pour le remplacer, mais je crois qu'il va avoir du mal à trouver un aussi bon employé que lui. Si le remplacent doit plaire au chef, au collègue et aux clients, c'est sûr, ça va être dur. Pour ces personnes, qui est Daniel ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il n’aime pas l’œuvre de ce peintre."
+        },
+        {
+          "option": "B",
+          "text": "La présentation des tableaux lui a déplu."
+        },
+        {
+          "option": "C",
+          "text": "Il a trouvé qu’il avait trop de visiteurs."
+        },
+        {
+          "option": "D",
+          "text": "Il s’est ennuyé en faisant la queue."
+        }
+      ],
+      "audioFile": "test-4_q15.mp3",
+      "correctAnswer": "C",
+      "transcript": "Alors, finalement, tu as vu l'exposition Mathis ? Oui, je suis allé pendant les vacances. Il y avait deux heures d'attente avant de pouvoir entrer. Heureusement, j'avais un beau livre. Ah oui, c'est souvent comme ça. Mais après, tu as vu la disposition du tableau, l'organisation de l'espace, la lumière, c'est vraiment superbe. Oui, il y a un très bel éclairage qui met bien les toiles en valeur, mais dans cette foule, il faut se battre pour les voir. Très sincèrement, j'aurais été plus tranquille chez moi à feuter une revue d'arc contemporain. Pourquoi l'un des interlocuteurs n'a-t-il pas apprécié l'exposition ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aller chez Anne pendant ses congés."
+        },
+        {
+          "option": "B",
+          "text": "Passer le mois de juillet à Montpellier."
+        },
+        {
+          "option": "C",
+          "text": "Prêter son appartement à son amie."
+        },
+        {
+          "option": "D",
+          "text": "Visiter des logements en centre-ville."
+        }
+      ],
+      "audioFile": "test-4_q16.mp3",
+      "correctAnswer": "B",
+      "transcript": "Salut Anne, c'est Julie. J'ai vu une annonce pour un appartement à Montpellier. C'est, dans un immeuble moderne, au 4e étage, il est agréable et se trouve en plein centre-ville. Je veux le louer en juillet. Je serai ravie, dit, passer les vacances avec toi. Tu es réfléchie ? Rappele-moi.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle aurait aimé faire du tourisme."
+        },
+        {
+          "option": "B",
+          "text": "Elle aurait préféré se coucher tôt."
+        },
+        {
+          "option": "C",
+          "text": "Elle espérait avoir plus d’interlocuteurs."
+        },
+        {
+          "option": "D",
+          "text": "Elle s’attendait à un accueil plus favorable."
+        }
+      ],
+      "audioFile": "test-4_q17.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors, ton voyage en Allemagne ? Super ! J'ai pu rencontrer les responsables de programme et leur proposer nos produits. Dans l'ensemble, ils étaient assez intéressés. C'est plutôt encourageant pour la suite. Génial ! Tu as pu visiter un peu la ville ? En dehors du quartier de l'hôtel, pas vraiment, je suis assez déçu. Mais je n'ai pas eu le temps ! Je ne suis resté que trois jours et j'avais beaucoup de personnes à rencontrer. On mangeait tout le temps restaurant de l'entreprise, les journées terminées",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elle trouve ça trop bruyant."
+        },
+        {
+          "option": "B",
+          "text": "Parce que c’est inadapté à ses besoins."
+        },
+        {
+          "option": "C",
+          "text": "Parce que ça consomme trop d’eau."
+        },
+        {
+          "option": "D",
+          "text": "Parce que ses enfants font la vaisselle."
+        }
+      ],
+      "audioFile": "test-4_q18.mp3",
+      "correctAnswer": "B",
+      "transcript": "Maman, tu sais, avec Julie, on a décidé d'acheter un lave-vêcelle. Avec les deux enfants, il y a beaucoup de vêcelle. Mais j'ai peur que ça consomme beaucoup d'eau et que ça soit bruyant. Détrompe-toi. Il paraît qu'on utilise moins d'eau avec un lave-vêcelle quand l'avant à la main. Et les nouveaux la paraît sont vraiment silencieux. Et toi ? Tu n'en veux pas un ? Bon, je suis seule. Même avec un petit appareil, il faudrait que j'attende plusieurs jours avant qu'il soit rempli. Pourquoi la mère refuse-t-elle d'avoir un lave-vêcelle ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Encourager la mobilité des étudiants."
+        },
+        {
+          "option": "B",
+          "text": "Favoriser l’intégration des étrangers."
+        },
+        {
+          "option": "C",
+          "text": "Mettre en relation des francophones."
+        },
+        {
+          "option": "D",
+          "text": "Offrir des emplois aux mères de famille."
+        }
+      ],
+      "audioFile": "test-4_q19.mp3",
+      "correctAnswer": "B",
+      "transcript": "Mon rôle à moire, je suis agent de recrutement. En fait, je suis chargé du projet de démarchage en françaisation. Ce projet visait à contacter les immigrants qui sont installés ici au Québec depuis trois ans ou plus et qui ont besoin de connaître la langue pour faciliter leur vie quotidienne. Des programmes de cours de français existent déjà, mais nous, notre rôle, c'est de contacter les personnes isolées. Par exemple, les femmes qui accosent des charges familiales, une grossesse ou les enfants à garder n'ont pas eu l'occasion d'apprendre le français dès leur arrivée.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a associé le tourisme et le shopping."
+        },
+        {
+          "option": "B",
+          "text": "Il est accessible la journée entière."
+        },
+        {
+          "option": "C",
+          "text": "Il regroupe les personnes âgées."
+        },
+        {
+          "option": "D",
+          "text": "Il s’adresse aux acheteurs à Noël."
+        }
+      ],
+      "audioFile": "test-4_q20.mp3",
+      "correctAnswer": "D",
+      "transcript": "En période de grande bousculade dans les magasins pour les achats de fin d'année, si la perspective des difficultés de circulation ou de stationnement vous engoisse, voici une initiative qui va peut-être vous intéresser. La ville d'engé a mis en place un service original pour que les particuliers puissent faire leur course de Noël sans subir le stress des transports en commun. De 14h à 19h, un chauffeur vient vous chercher à votre domicile et vous conduit en centre ville à proximité des magasins dans lesquels vous souhaitez vous rendre. Ce service est gratuit à condition d'avoir de nombreux achats effectués. Qu'est-ce qui caractérise ce service ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des habitants ont voté pour un maire écologique."
+        },
+        {
+          "option": "B",
+          "text": "Les écologistes refusent la construction d’une autoroute."
+        },
+        {
+          "option": "C",
+          "text": "Le ministère des Transports veut faire construire une autoroute."
+        },
+        {
+          "option": "D",
+          "text": "Un maire propose d’ouvrir une réserve naturelle."
+        }
+      ],
+      "audioFile": "test-4_q21.mp3",
+      "correctAnswer": "B",
+      "transcript": "Tu entendues les informations ? Il paraît que le maire veut faire construire une autoroute qui passe par la réserve naturelle de la région. A BOUM ? Et il va vraiment le faire ? Pour l'instant, il est obligé d'affronter les écologistes et même le ministère des transports. Que se passe-t-il dans la région ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La formation professionnelle des jeunes."
+        },
+        {
+          "option": "B",
+          "text": "L’absence de vérification des sources."
+        },
+        {
+          "option": "C",
+          "text": "Le recours systématique aux technologies."
+        },
+        {
+          "option": "D",
+          "text": "Les mensonges de certains collègues."
+        }
+      ],
+      "audioFile": "test-4_q22.mp3",
+      "correctAnswer": "B",
+      "transcript": "Cette nouvelle façon de faire la foie immédiate par pour celles que vous faisiez à l'époque, n'en voyez spéciale, vous fassiez une telle ou vous faites elle peur. Elle m'inquiète parce que je l'impression qu'on a tendance à oublier le rôle du journaliste. Nous vous, nous sommes là pour trier l'information, pour savoir ce qui est vrai de ce qui ne l'est pas. Aujourd'hui avec la valange d'information que nous avons en particulier sur les réseaux sociaux, on ne sait plus ce qui est vrai ce qui n'est pas vrai. Les rumeurs les plus folles courtes et ensuite on met des jours et des jours à rattraper une information qui était fausse ou les pas. Je pense que le journaliste, les journalistes en général, devraient être beaucoup plus présents dans cette course à l'information et faire attention de ça y faire leur métier. Que critique ce journaliste dans la pratique actuelle de son métier.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elle a toujours très faim."
+        },
+        {
+          "option": "B",
+          "text": "Parce qu’elle surmenée et stressée."
+        },
+        {
+          "option": "C",
+          "text": "Parce qu’elle souffre et qu’elle est fatiguée."
+        },
+        {
+          "option": "D",
+          "text": "Parce qu’elle veut perdre du poids."
+        }
+      ],
+      "audioFile": "test-4_q23.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dr., je ne sais pas ce que j'ai. J'ai très mal au ventre et il est tout gonflé. Je me sens épuisé. Pourtant, je rentre de vacances et jusque là, je me sentais en forme. L'allonger vous, je vais prendre votre tension. Bon, tout est normal. Je pense que c'est juste un problème de digestion, peut-être des repas trop lourds. Alors, ce n'est pas grave, Dr., je peux manger tout ce que je veux. Il faut faire attention pendant quelques jours. Il va falloir migrer un peu. Pourquoi la patiente consultera le médecin ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’une collection de haute couture."
+        },
+        {
+          "option": "B",
+          "text": "D’une exposition de peinture."
+        },
+        {
+          "option": "C",
+          "text": "D’une sélection de films."
+        },
+        {
+          "option": "D",
+          "text": "D’une tournée de chanteurs."
+        }
+      ],
+      "audioFile": "test-4_q24.mp3",
+      "correctAnswer": "C",
+      "transcript": "Près de la moitié des meilleurs longs métrages canadiens produit cette année, proviennent du Québec. La liste a été établie par 10 experts nationaux, parmi lesquels on peut citer la productrice Nicole Robert, seule personne représentant le Québec. Ce choix permet de mettre en fait d'être un groupe de nouveaux jeunes réalisateurs passionnants. Ils ont fait un travail audacieux. Des projections auront lieu dans de nombreuses salles à travers tout le pays, du 14 au 21 janvier, en présence de certains d'entre eux. De quoi parle cette personne ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a répondu à une demande de ses patients."
+        },
+        {
+          "option": "B",
+          "text": "Il consacre son temps à son nouveau métier."
+        },
+        {
+          "option": "C",
+          "text": "Il s’est remis en question suite à un échec."
+        },
+        {
+          "option": "D",
+          "text": "Il veut éviter toute publicité personnelle."
+        }
+      ],
+      "audioFile": "test-4_q25.mp3",
+      "correctAnswer": "D",
+      "transcript": "Psychologue, vous aînés une émission télévisée. Comment faites-vous pour jongler entre vos consultations et vos émissions ? J'ai suspendu mes consultations privées dans un souci éthique. Je ne veux pas utiliser cette émission comme Fond Commerce, comme une manière de rabattre de la clientèle. Je suis un terrain peu utordinaire et je ne veux pas donner l'image de quelqu'un qui va plus vite que les autres. Pour quel raison ce psychologue a-t-il interrompu ces consultations ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il avait du mal à accepter ses choix."
+        },
+        {
+          "option": "B",
+          "text": "Il essayait souvent de rivaliser avec elle."
+        },
+        {
+          "option": "C",
+          "text": "Il était attentif à ses centres d’intérêt."
+        },
+        {
+          "option": "D",
+          "text": "Il lui interdisait les activités intellectuelles."
+        }
+      ],
+      "audioFile": "test-4_q26.mp3",
+      "correctAnswer": "A",
+      "transcript": "— Quel rapport aviez-vous avec votre père ? — Je ne lui parlais plus de mes études. Il avait toujours l'appeur ou peut-être le désir que je n'y arrive pas. Il s'énervait de me voir à longueur de journée dans les livres. Je crois qu'il pensait que j'étais malheureuse. — Comment se comporter-t-il avec vous face au monde extérieur ? — Devant la famille, les clients, de la gêne, presque de la honte que je ne gagne pas encore ma vie à 17 ans. Il craignait qu'on ne me prenne pour une paresseuse et lui pour un crâneur. Il disait que j'apprenais bien, jamais que je travaillais bien. — Quel étape au lieu, il a définition du mot travail ? — Travaillé, c'était seulement travailler de ses mains. — Quel relation le père entretenait-il avec sa fille ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La création d’un livre pour enfant de qualité est un travail d’équipe."
+        },
+        {
+          "option": "B",
+          "text": "Les enfants préfèrent les livres illustrés en trois dimensions."
+        },
+        {
+          "option": "C",
+          "text": "Pour faire un bon livre, l’auteur doit réaliser lui-même les illustrations."
+        },
+        {
+          "option": "D",
+          "text": "Un livre pour enfant doit comporter le moins de texte possible."
+        }
+      ],
+      "audioFile": "test-4_q27.mp3",
+      "correctAnswer": "A",
+      "transcript": "Soit de Adad, vous êtes libéraire à Bordeaux, parmi vos clients vous en comptez de très jeunes. Dans un album pour enfants, l'image est-elle plus importante que le texte ? Il y a des albums sans texte qui sont très forts. Elle a petite marionnette de Gabriel Vincent en est un exemple. Les émotions sont véhiculées par un trait de crayon extrêmement évoquateur et la moindre ligne aurait été de trop. Le bon travail editorial consiste précisément à équilibrer le texte et l'image, tout en laissant l'auteur et l'illustrateur s'exprimer au mieux de leurs compétences. Il y a de grands artistes dans la littérature de jeunesse, qu'il soit hauteur, illustrateur ou les deux à la fois. Et il y a aussi des éditeurs passionnés. C'est rencontre de naissance à des petits ché d'œuvres. Quelle est le point de vue de la libre interroger ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des besoins énergétiques des jeunes."
+        },
+        {
+          "option": "B",
+          "text": "Des bons réflexes pour les repas."
+        },
+        {
+          "option": "C",
+          "text": "Des comportements alimentaires."
+        },
+        {
+          "option": "D",
+          "text": "Des conseils de préparation culinaire."
+        }
+      ],
+      "audioFile": "test-4_q28.mp3",
+      "correctAnswer": "C",
+      "transcript": "Si les enfants ne mangent pas, c'est de frer des gumes, c'est peut-être parce qu'ils ne même pas ça. En fait, les enfants mangent principalement par plaisir, et c'est une fonction que ne remplissent pas les friser les gumes, certes tout le monde est d'accord pour dire que c'est bon à la santé, que c'est nécessaire, que c'est souvent contraignant à préparer, que cela ne remplit pas les stommas, voir que ce n'est pas bon. Mais on trouve rarement la notion de plaisir associé aux frises et les gumes. De quoi est-il question ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Jouer aux cartes."
+        },
+        {
+          "option": "B",
+          "text": "Aller se promener."
+        },
+        {
+          "option": "C",
+          "text": "Regarder la télévision."
+        },
+        {
+          "option": "D",
+          "text": "Visiter la région."
+        }
+      ],
+      "audioFile": "test-4_q29.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors Patrick, ce stage d'informatique à la tulip ? Oh, ne m'en parle pas, horrible ! Je suis ravie d'être au boulot. D'abord, il a plu toute la semaine, avec une tempête, t'aurais vu sœur. On pensait pouvoir faire des ballades en fin de journée. Il n'y a que moi qui voulait encore marcher malgré la pluie. Les autres se retrouvaient au bord pour jouer au carte ou refaire le monde. D'autres ont passé leur temps devant la télé. Eh bien, bravo ! Pour prendre le bonheur, c'est réussi ! Et je ne te décrypault le truc, c'était. Rien à voir à des kilomètres à la ronde. Qu'est-ce que Patrick était le seul à vouloir faire ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’absence de formation sur l’élaboration d’un budget."
+        },
+        {
+          "option": "B",
+          "text": "Le désintérêt des jeunes pour les questions financières."
+        },
+        {
+          "option": "C",
+          "text": "Le manque de cours d’économie à l’université."
+        },
+        {
+          "option": "D",
+          "text": "Le peu d’informations des banques sur les crédits."
+        }
+      ],
+      "audioFile": "test-4_q30.mp3",
+      "correctAnswer": "A",
+      "transcript": "Apprendre à gérer son argent n'est pas une priorité éducative, alors que l'argent nous accompagne toute notre vie, construire un budget, ça s'apprend, mais trop souvent le sujet est considéré tabou par les adultes, donc pas question d'en parler avec les enfants. Dans la sœur de l'école, aucune séance de travail n'est dédié à cette question, pourtant chacun est concerné dans sa vie professionnelle et personnelle par les principales notions que sont les coups, les crédits, les prêts, les taux d'intérêt, l'endettement. L'économie à l'échelle de l'individu, voilà un domaine qui touche chaque français sans que jamais celui-ci, il soit vraiment initié. Que dénonce cette journaliste ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles ont été revendues."
+        },
+        {
+          "option": "B",
+          "text": "Elles seront abandonnées."
+        },
+        {
+          "option": "C",
+          "text": "Elles sont stockées à l’étranger."
+        },
+        {
+          "option": "D",
+          "text": "Elles vont être falsifiées."
+        }
+      ],
+      "audioFile": "test-4_q31.mp3",
+      "correctAnswer": "A",
+      "transcript": "C'est l'un des plus importants vols jamais réalisés dans une galerie de peintures en Europe. Il concerne quatre tableaux de certains des plus grands maîtres de la peinture européenne manées, renouards, cise les échagales. Le montant du préjudice élève à plusieurs centaines de millions de rôres. Ces tableaux sont tellement connus que les enquêteurs pensent que la revente était déjà conclu avant que les trafiquants ne passent à l'acte. Il faut faire vite car ces œuvres sont fragiles. Toutes les polices européennes, copaires, afin de retrouver les malfaiteurs et les tableaux dans les plus bref d'éléves. Quelle est l'hypothèse de la police sur les œuvres volées ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "En écoutant les gens dans la sphère privée."
+        },
+        {
+          "option": "B",
+          "text": "En employant des technologies innovantes."
+        },
+        {
+          "option": "C",
+          "text": "En interrogeant des personnes cultivées."
+        },
+        {
+          "option": "D",
+          "text": "En observant divers types d’interlocuteurs."
+        }
+      ],
+      "audioFile": "test-4_q32.mp3",
+      "correctAnswer": "D",
+      "transcript": "La communication est l'une des plus grandes révolutions de notre époque modernais, la bouleversée, nos existances et la société. Ainsi par le Dominique Volton, sociologue très médiatique, Dominique Volton a passé sa vie à valoriser une conception originale de la communication. Il s'est penché sur les mouvements de libération de la femme, les syndicats, les médias, la politique, une question obsédent Dominique Volton. Comment réussir à cohabiter avec l'autre et un paradoxe l'étonne, malgré les techniques de communication de plus en plus performantes, les hommes, les sociétés ou les cultures ne se comprennent pas mieux qu'il y a 2000 ans. Comment ce sociologue étudit-il la communication ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’humour : elle met en scène des produits ménagers."
+        },
+        {
+          "option": "B",
+          "text": "La provocation : elle présente des tableaux scandaleux."
+        },
+        {
+          "option": "C",
+          "text": "La répétition : elle montre des toiles absolument identiques."
+        },
+        {
+          "option": "D",
+          "text": "Le paradoxe : elle expose une absence d’œuvres."
+        }
+      ],
+      "audioFile": "test-4_q33.mp3",
+      "correctAnswer": "D",
+      "transcript": "Il faut passer devant plusieurs tableaux de la collection permanente avant d'arriver un seuil métallique qui marque l'entrée dans un espace entièrement vide. Il s'agit de l'exposition « vide », une rétrospective présentée actuellement à Paris. 50 ans ou par avant, un artiste l'essive est pour la première fois une salle de musée, c'était en 1958. Iffclin, célèbre notamment pour ses monochromes, avait alors présenté une salle de musée déserte. L'an dernier, le vide, en arcontent en porin, a donc soufflé ses 50 bougies, l'occasion de faire le point sur cette histoire particulière. Le musée par Isien consacre donc une rétrospective aux artistes qui, depuis un domiciel, ont proposé une autre approche du lieu d'exposition. Sur quel registre cette rétrospective jutelle ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il adhère au choix de la méthodologie retenue."
+        },
+        {
+          "option": "B",
+          "text": "Il approuve toutes les conclusions présentées."
+        },
+        {
+          "option": "C",
+          "text": "Il conteste le professionnalisme des sondeurs."
+        },
+        {
+          "option": "D",
+          "text": "Il met en doute l’interprétation des résultats."
+        }
+      ],
+      "audioFile": "test-4_q34.mp3",
+      "correctAnswer": "D",
+      "transcript": "Une étude menée dans 10 pays montre que les Français ont mauvais opinions de leur chef d'entreprise. Bernard Ramannançois, vous êtes directeur d'une école de commerce. Quand pensez-vous ? C'est vrai que les dirigeants français ressortent moins bien notés. Alors, ce qu'il s'agit d'organiser le travail de leur équipe ou d'accompagner leur collaborateur dans leur évolution professionnelle, ils sont vingt points en dessous des dirigeants internationaux. Maintenant, est-ce que cette étude prouve que les chefs d'entreprise sont moins bons ou est-ce que ça pousse que les gens qui ont répondu aux questionnaires, quand ils sont français, sont capables d'être plus critiques que leur homologue européen ? Car encore une fois, il s'agit de perception qu'on les salariait de leur patron.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est un exemple de réussite par le sport."
+        },
+        {
+          "option": "B",
+          "text": "C’est un modèle rare de mixité culturelle."
+        },
+        {
+          "option": "C",
+          "text": "C’est un symbole fort de cette province."
+        },
+        {
+          "option": "D",
+          "text": "C’est une référence pour son style de jeu."
+        }
+      ],
+      "audioFile": "test-4_q35.mp3",
+      "correctAnswer": "C",
+      "transcript": "Fondé en 1909, les canadiens de Montréal et la plus ancienne équipe de hockey toujours en activité. Les joueurs qui ont composé cet ancestral franchise ont longtemps été en grande majorité d'origine canadienne puis nord-américaine. Mais ce qui a marqué longtemps l'histoire de ce fameux club de hockey est que ces héros surglaces ont été francophones. Dans un Québec dont les destinés étaient surtout menés par des compagnies anglaises et où les tiollemains de la communauté minoritaire semblent à inexorables, le fait d'avoir des joueurs de hockey francophones héroïques parmi les meilleurs du monde a été pour les Québécois, un tremplin extraordinaire et un encouragement à décrocher leur propre succès. Qu'apprentons sur l'équipe des canadiens de Montréal ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De sa propre personnalité."
+        },
+        {
+          "option": "B",
+          "text": "D’un ouvrage scientifique."
+        },
+        {
+          "option": "C",
+          "text": "D’une action humanitaire."
+        },
+        {
+          "option": "D",
+          "text": "D’une période de sa vie."
+        }
+      ],
+      "audioFile": "test-4_q36.mp3",
+      "correctAnswer": "A",
+      "transcript": "Le biographie de la fin est un livre que j'ai écrit il y a quelques années, c'était en 2005 et ou 2004. Ça répondait à un question assez énorme, je voulais de même que les physiciens essayent de résumer toute la note de nature à une seule loi, je voulais me résumer moi-même en un seul mot. Je me suis demandé, quel était le mot le plus susceptible de me résumer. Après avoir quelques peu réfléchi, j'en suis arrivé à la conclusion que le mot fin, Gui, Hanga, était celui qui me résumait le mieux. Bien sûr, fin est à prendre à son sens le plus large, non seulement la fin des aliments, mais aussi la fin de tout, la fin des êtres humains, la fin des livres, la fin de la beauté, la fin de tout ce qui existe.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Que les œuvres d’art y soient dégradées."
+        },
+        {
+          "option": "B",
+          "text": "Que leur taux de fréquentation chute."
+        },
+        {
+          "option": "C",
+          "text": "Qu’ils deviennent des espaces désuets."
+        },
+        {
+          "option": "D",
+          "text": "Qu’ils soient détournés de leur objectif."
+        }
+      ],
+      "audioFile": "test-4_q37.mp3",
+      "correctAnswer": "D",
+      "transcript": "Les musées sont de moins en moins ces de morts et poussiereux qui habitent encore votre imaginaire. Des corps vivants, animation, sont éliminaires, chasse au trésor, jeûreau, tout en exposant les collections, les musées innoves et proposent aussi de se divertir. Mais se divertir jusqu'au coup, jusqu'à ne plus voir l'œuvre et seulement son emballage, c'est le risque que pointe certains dans cette course à l'attractivité. Quel inquiétude exprime l'intervenant concernant les musées ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Améliorer la présentation des produits."
+        },
+        {
+          "option": "B",
+          "text": "Augmenter le nombre de clients."
+        },
+        {
+          "option": "C",
+          "text": "Multiplier les points de vente."
+        },
+        {
+          "option": "D",
+          "text": "Maintenir des tarifs compétitifs."
+        }
+      ],
+      "audioFile": "test-4_q38.mp3",
+      "correctAnswer": "D",
+      "transcript": "La qualité, vous savez, la qualité, surtout la très grande qualité, tout ça, c'est un prix. Si on veut trouver une place sur le marché, il faut donc, et c'est de faire une exercice, arriver à produire des aliments, à des coups qui sont quand même abordables. Et c'est l'exercice qui occupe en ce moment ce fibré de carole et y. C'est une petite fabrique de pâte et de sauce qui est installée à sa brevoie à mon dérégie, que cherche à faire cette entreprise.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle tend à devenir une forme d’expression spécifique."
+        },
+        {
+          "option": "B",
+          "text": "Elle reste cantonnée aux frontières du continent africain."
+        },
+        {
+          "option": "C",
+          "text": "Elle réunit plusieurs générations au sein d’un même lectorat."
+        },
+        {
+          "option": "D",
+          "text": "Elle soutient la popularité du français auprès des enfants."
+        }
+      ],
+      "audioFile": "test-4_q39.mp3",
+      "correctAnswer": "D",
+      "transcript": "Au moins de mars dernier, la UF, agent universitaire de la francophonie, organisait à d'accord ses journées scientifiques autour du thème de l'appropriation du français par les écrivains d'Afrique. L'occasion de rencontrer un certain nombre de spécialistes est plus précisément deux écrivains qui s'intéressent à la littérature d'enfance. Il s'agit d'Abdala, Madaria, la Wii et de Guimisodais. Depuis longtemps, ils essaient de serner l'évolution de cette littérature destinée à la jeunesse qui, au départ, ne se différencieient peut-être pas tellement de ce qui est production littéraire et puis en prenant de l'ampleur, commençait avoir une identité propre. Selon la journaliste en Afrique, quelle tendance suit la littérature destinée à la jeunesse?",
+      "repeatedCount": 0
+    }
+  ]
+}

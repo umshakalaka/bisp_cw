@@ -1,0 +1,1020 @@
+{
+  "testNumber": "2",
+  "testUrl": " /comprehension-oral-test-2/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q1.mp3",
+      "correctAnswer": "C",
+      "transcript": "Ah, j'aimerais ouvrir ce collier. C'est un cadeau. B, je n'arrive pas à écrire le courrier pour le directeur. C, je voudrais envoyer cette lettre, s'il vous plaît. D, le facteur est passé. Tu vas chercher le courrier ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q2.mp3",
+      "correctAnswer": "C",
+      "transcript": "A. Arrête de jouer avec le balon. B. Fais attention avant de traverser. C. Mette en bonnet tout de suite. D. Regarde les enfants.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q3.mp3",
+      "correctAnswer": "B",
+      "transcript": "A. Bravo aux cuisiniers ! C'est délicieux ! B. Je voudrais une table près de la fenêtre. C. Un autre café, s'il vous plaît. D. Vous pouvez garder la monnaie.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q4.mp3",
+      "correctAnswer": "A",
+      "transcript": "Alors, Anne, je suis libre demain. Nous déjeunons ensemble. Ah, avec plaisir. B, ça va ? Merci. C'est, je t'en prie. D, pas de quoi.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q5.mp3",
+      "correctAnswer": "C",
+      "transcript": "avez-vous entendu quelque chose ? Ah, merci, je ne veux rien. B, non, c'est par là. C'est, oui, je crois. D, peut-être demain ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q6.mp3",
+      "correctAnswer": "A",
+      "transcript": "J'ai trouvé un nouveau restaurant. Au réserve une table pour deux à midi. Tu es d'accord ? A. Désolé. Je mange avec mes collègues. B. Désolé. Je ne peux pas t'aider. C. Désolé. Je préfère le menu à 18 euros. D. Désolé. Je te réponds dans la soirée.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q7.mp3",
+      "correctAnswer": "B",
+      "transcript": "Salut Charlie ! Je prends l'avion, je dis à quatre heures du matin à cette heure-là, il n'y a pas de transport en commun. Tu pourrais m'emmener à la héropaire en voiture ? Ah ! Avec plaisir, j'adore les voyages. B. Bien sûr, je passe te prendre chez toi ? C. D'accord, je te prêterais ma vallise. D. Parfait, je viens de revoir la gare.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q8.mp3",
+      "correctAnswer": "B",
+      "transcript": "Dimanche il fera beau. J'aimerais bien faire un peu de sport. Tu veux faire du vélo avec moi ? Ah, attends, je prends mes lunettes de soleil. B, bonne idée ? On pourra aller en forêt ? C'est, c'est d'accord, j'arrive tout de suite. D, quel dommage ? Demain s'est fermé.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-2_q9.mp3",
+      "correctAnswer": "C",
+      "transcript": "Salut, Yann ! Je suis une fête, ça me dit, tu viens ? Ouais, super, avec plaisir. Comment on fait pour les chétois ? Ah ! Tu apporte quelque chose à boire. B ! Tu arrives à 20h30 ? C ! Tu descend, dernière arrêt du bus, 78. D ? Tu peux venir avec ta soeur si tu veux.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Écrire."
+        },
+        {
+          "option": "B",
+          "text": "Téléphoner."
+        },
+        {
+          "option": "C",
+          "text": "Lire."
+        },
+        {
+          "option": "D",
+          "text": "Écouter."
+        }
+      ],
+      "audioFile": "test-2_q10.mp3",
+      "correctAnswer": "B",
+      "transcript": "A 20h50 sur notre chaîne, participez à notre émission. Composez le 01 40 0001 pour choisir la meilleure chanson francophone de l'année. Que doit-on faire pour participer ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il eut un accident sur la route."
+        },
+        {
+          "option": "B",
+          "text": "Il fait une chute à la montagne."
+        },
+        {
+          "option": "C",
+          "text": "Il est tombé dans son escalier."
+        },
+        {
+          "option": "D",
+          "text": "Il s’est battu avec un ami."
+        }
+      ],
+      "audioFile": "test-2_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Mais qu'est-ce qui t'as arrivé Olivier ? Tu t'es blessé dans une bagarre ? Non, c'est une histoire idiote. Je suis allé skier avec des copains dans une station près de Montréal. On a passé la journée à descendre les pistes à tout à l'ur. Et c'est comme ça que tu t'es cassé le bras ? Même pas. Je suis rentré chez moi en voiture et là j'ai manqué une marche en montant à l'étage. Comment Olivier, c'est-il cassé le bras ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De faire des rencontres."
+        },
+        {
+          "option": "B",
+          "text": "De manger gratuitement."
+        },
+        {
+          "option": "C",
+          "text": "De trouver un travail."
+        },
+        {
+          "option": "D",
+          "text": "De vivre chez quelqu’un."
+        }
+      ],
+      "audioFile": "test-2_q12.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour monsieur, je suis étudiante, je cherche un logement. Bienvenue chez nous. Est-ce que vous savez comment fonctionne notre association ? Non, pas très bien. Eh bien, vous habitez chez une personne âgée et en échange, vous l'irondez quelques petits services, faire les courses, préparer le repas et surtout lui tenir compagnie. Et combien ça coûte ? Ça dépend du temps passé, auprès de la personne et de ce que vous faites. Vous payerez un petit loyer si vous assurez seulement une présence certainsoir. Que permet cette association ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De l’actualité européenne."
+        },
+        {
+          "option": "B",
+          "text": "Du dernier film qu’elles ont vu."
+        },
+        {
+          "option": "C",
+          "text": "D’un trafic de documents."
+        },
+        {
+          "option": "D",
+          "text": "D’un vieil ami commun."
+        }
+      ],
+      "audioFile": "test-2_q13.mp3",
+      "correctAnswer": "B",
+      "transcript": "Alors tu as aimé ? Boff, je n'ai pas très bien compris la fin. Ah oui, mais enfin, le héros qui de secrètement la France. Et il parou ? Je ne sais pas, en Espagne, il est espagnole. Alors pourquoi le voit-on rentrer dans cette maison ? Pour aller chercher un faux passeport ? Tu t'es endormi pendant la séance, toi, non ? De quoi parlez-ce de personnes ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Conseiller les parents en matière d’alimentation."
+        },
+        {
+          "option": "B",
+          "text": "Créer l’occasion de se retrouver en famille."
+        },
+        {
+          "option": "C",
+          "text": "Découvrir des recettes de grand-mère."
+        },
+        {
+          "option": "D",
+          "text": "Ressembler des enfants du monde entier."
+        }
+      ],
+      "audioFile": "test-2_q14.mp3",
+      "correctAnswer": "B",
+      "transcript": "Cette aide de la gastronomie est l'occasion d'évoquer un plaisir que l'on peut partager très tôt en famille le plaisir de cuisiner à quatre mains, parents et enfants réunis autour d'une même recette. Cuisiner avec son enfant, c'est une activité à la fois ludique, créative, enrichissant pour un enfant puisqu'elle fait appel à tous ses sens et c'est bien entendu un bon moment à passer ensemble. Selon cette personne, que permet la fête de la gastronomie?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Féliciter les acteurs dans leur loge."
+        },
+        {
+          "option": "B",
+          "text": "Remettre un vêtement du vestiaire."
+        },
+        {
+          "option": "C",
+          "text": "Retourner à la salle de spectacle."
+        },
+        {
+          "option": "D",
+          "text": "S’informer sur la programmation."
+        }
+      ],
+      "audioFile": "test-2_q15.mp3",
+      "correctAnswer": "B",
+      "transcript": "Puis-je t'es posé mon manteau ? Certainement, Madame, c'est à votre gauche. Cette année, c'est gratuit pour les abonnés au théâtre. Oh ! Voilà une bonne nouvelle pour débuter la saison. Je vous souhaite une agréable soirée. Que souhaite faire la femme ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’essayer un vêtement près du corps."
+        },
+        {
+          "option": "B",
+          "text": "De changer la taille de l’article choisi."
+        },
+        {
+          "option": "C",
+          "text": "De choisir une tenue multicolore."
+        },
+        {
+          "option": "D",
+          "text": "De compléter son achat avec un pull."
+        }
+      ],
+      "audioFile": "test-2_q16.mp3",
+      "correctAnswer": "A",
+      "transcript": "Vous désirez ? Est-ce que cette veste existe en noir ? Je ne l'ai plus. Mais nous avons ce modèle là plus classique. Pas c'est là ? Oh, elle est trop serrée. Non, je vous assure. C'est l'attendance cette année de porter les vests sinterés. Je ne pourrais pas mettre de gilets en dessous. Oh, vous n'en avez pas besoin. C'est de la purlaine, ça tient chaud. Bon, je l'apprends. Que propose l'avant-deus à la cliente ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À un couturier."
+        },
+        {
+          "option": "B",
+          "text": "À un jardinier."
+        },
+        {
+          "option": "C",
+          "text": "À un traiteur."
+        },
+        {
+          "option": "D",
+          "text": "À un décorateur."
+        }
+      ],
+      "audioFile": "test-2_q17.mp3",
+      "correctAnswer": "D",
+      "transcript": "Vous, en professionnel, qu'est-ce que vous me conseillez pour l'entrée ? Pour l'entrée, Madame Martin, quelque chose de doux, de fleurie dans les roses peut-être. Ah, ça, c'est une bonne idée. Et pour la pièce principale ? Là, au contraire, il faut de la lumière. Je pense que du jaune ou du somon irait bien. A qui Madame Martin demande-t-elle des conseils ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De déjeuner ensemble."
+        },
+        {
+          "option": "B",
+          "text": "De faire une soirée."
+        },
+        {
+          "option": "C",
+          "text": "De participer à un jeu."
+        },
+        {
+          "option": "D",
+          "text": "De rencontrer un invité."
+        }
+      ],
+      "audioFile": "test-2_q18.mp3",
+      "correctAnswer": "A",
+      "transcript": "Tout le monde rêve de faire de la proximité, d'être projés auditeurs, leur contourner une radio associative locale. On a plus de facilité, vous, chaque vendredi, vous ouvrez le local, à 13 heures on peut venir avec son panier et on partage en commun le repas. Tout à fait, et là pour la fin de l'année, on a donc lancé une invitation à tout ce qui voudrait pour venir manger avec nous et réaliser une émission collective de fin d'année, un petit peu fête-y. Que propose chaque semaine cet radio à ces auditeurs ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir de l’expérience dans la vente."
+        },
+        {
+          "option": "B",
+          "text": "Habiter près de Sainton-les-Tonges."
+        },
+        {
+          "option": "C",
+          "text": "Pratiquer régulièrement un sport."
+        },
+        {
+          "option": "D",
+          "text": "Savoir gérer un site internet."
+        }
+      ],
+      "audioFile": "test-2_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Et maintenant, les annonces de radio s'intongent. Vous faites du sport dans un club et avez toujours rêvé de faire de votre passion, votre métier ? Les magasins sportés vous bien recherchent des vendeurs qui soient en même temps des sportifs pour l'ouverture de leur nouvelle boutique à s'entombe les tonges. Si vous êtes intéressé, veuillez déposer votre CV et votre lettre de motivation dans la boutique la plus proche de chez vous ou en ligne sur notre site Internet. Quelle est la condition pour répondre à cette annonce ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La circulation routière est coupée."
+        },
+        {
+          "option": "B",
+          "text": "La commande s’est perdue."
+        },
+        {
+          "option": "C",
+          "text": "Le transporteur est en grève."
+        },
+        {
+          "option": "D",
+          "text": "Les marchandises ont été volées."
+        }
+      ],
+      "audioFile": "test-2_q20.mp3",
+      "correctAnswer": "A",
+      "transcript": "Allez, bonjour ! Je suis Madame Le Roi. J'ai passé une commande de vêtements par téléphone il y a 10 jours avec une livraison à domicile. Et pourtant, rien n'est arrivé pour l'instant. Donnez-moi votre numéro client blanche maison, si vous plaît, je vais vérifier. En effet, la livraison n'a pas été faite, la neige a un interrompultrafique. Le transporteur ne pourra vous livrer que demain. Pourquoi y a-t-il un retard de livraison ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Interviewer un réalisateur."
+        },
+        {
+          "option": "B",
+          "text": "Participer à un festival."
+        },
+        {
+          "option": "C",
+          "text": "Tourner un film."
+        },
+        {
+          "option": "D",
+          "text": "Visiter des studios de cinéma."
+        }
+      ],
+      "audioFile": "test-2_q21.mp3",
+      "correctAnswer": "C",
+      "transcript": "Regisse solivaires, bonjour ! Bonjour, Bonjour Féck ! Regisse, vous lancez une aventure, enfin vous, lisez dans une aventure assez incroyable, qui est de participer à la réalisation d'un film, un film avec un réalisateur professionnel, avec des professionnels du cinéma, et il s'appelle François Chayou. Oui, à l'opposition du Festival de L'Ufron. J'ai rencontré François, je dis que je voulais faire un film. Quel est le projet de Regisse Oliver S et de ses élèves ?",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Visiter des studios de cinéma."
+        },
+        {
+          "option": "B",
+          "text": "Lui apporter un livre."
+        },
+        {
+          "option": "C",
+          "text": "Lui présenter son travail."
+        },
+        {
+          "option": "D",
+          "text": "Lui proposer une interview."
+        }
+      ],
+      "audioFile": "test-2_q22.mp3",
+      "correctAnswer": "C",
+      "transcript": "Quand j'étais adolescent, j'avais écrit un long poème à George Brassinse. J'avais fini de le recopier. Enfin, c'était une espèce de chanson que j'avais fini de recopier dans le bistro en face de l'impasse fleuriment où il habité. Et j'étais allé lui porter. Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré qu'il n'habitait plus là parce que je ne sais pas ce que je lui aurais raconté. Mais j'avais écrit. Et je me dis que si un jour j'avais reçu un petit mot de Brassinse me disant, j'ai eu l'uvo chanson et j'aimerais bien vous en parler. Ça m'a intéressé. Courrez souhaiter cette personne en allant chez George Brassinse.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils déplorent un manque d’information."
+        },
+        {
+          "option": "B",
+          "text": "Ils refusent de participer à la collecte."
+        },
+        {
+          "option": "C",
+          "text": "Ils s’inquiètent de la sécurité sanitaire."
+        },
+        {
+          "option": "D",
+          "text": "Ils souhaitent rencontrer des soignants."
+        }
+      ],
+      "audioFile": "test-2_q23.mp3",
+      "correctAnswer": "A",
+      "transcript": "La question du jour va l'éricantier, pourquoi l'établissement français du sang, on appelle qu'il a aux étudiants ? Les jeunes donnent plus facilement leur sang, il faut le savoir, il voit ça comme un premier acte de citoyenneté, un acte solidaire, d'y style ingest utile, c'est ce qui a eu au sort des sondages, un donneur sur 5 à entre 18 et 24 ans en France, mais souvent, ils déclarent ne pas donner parce qu'ils ne sont pas sollicités, pas assez en tout cas, ou bien parce qu'ils ne savent pas ou aller du coup. La semaine prochaine établissement français du sang lance une campagne pour mobiliser les étudiants, le slogan, on est plus camie, on est donneur de sang. Quelle est l'attitude des jeunes face au don du sang ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La voiture est interdite en centre-ville."
+        },
+        {
+          "option": "B",
+          "text": "Le sens de la circulation été modifié."
+        },
+        {
+          "option": "C",
+          "text": "Le stationnement est devenu payant."
+        },
+        {
+          "option": "D",
+          "text": "Les embouteillages sont fréquents."
+        }
+      ],
+      "audioFile": "test-2_q24.mp3",
+      "correctAnswer": "C",
+      "transcript": "Charlotte, tu as trouvé une place pour te garrer ? Oui, mais j'ai mis au moins un quart d'heure entre les emplacements réservés et les armes minutes. Et tu t'es garré ou ? Rucolbert, après l'intersection avec la rue en s'en s'interdit. Tu as pensé à prendre un ticket de stationnement ? Non, c'est gratuit dans ce quartier. Plus maintenant, la réglementation vient de changer. Bon, j'y retourne avant le passage des policiers municipaux. Quel est le problème soulevé ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’organisation d’ateliers vidéo."
+        },
+        {
+          "option": "B",
+          "text": "La présence de réalisateurs étrangers."
+        },
+        {
+          "option": "C",
+          "text": "La projection de documentaire."
+        },
+        {
+          "option": "D",
+          "text": "La variété de la programmation."
+        }
+      ],
+      "audioFile": "test-2_q25.mp3",
+      "correctAnswer": "D",
+      "transcript": "Christel Nolo, directrice d'une salle de cinéma, nous parle du festival le printemps du cinéma. Je décide moi-même des films que nous présentons. Le but est de proposer le maximum de diversité qu'il y en est pour tous les goûts. C'est l'occasion de mettre en avant des films qui ont bien marché, mais qui n'ont pas assez été exploité. Pour les amateurs de cinéma d'auteur, il y a aussi une sélection de 15 films à réessai déjà récompensés. Qu'est-ce qui est important pour Christel Nolo ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La recherche d’un appartement est rapide."
+        },
+        {
+          "option": "B",
+          "text": "Le système de la colocation est encouragé."
+        },
+        {
+          "option": "C",
+          "text": "Les habitations proposées sont de qualité."
+        },
+        {
+          "option": "D",
+          "text": "Les logements sont bon marché en banlieue."
+        }
+      ],
+      "audioFile": "test-2_q26.mp3",
+      "correctAnswer": "A",
+      "transcript": "Camille, à ton arrivée à Québec, dans quel type de logement risque d'étude ? J'ai d'abord habité un appartement en collocation, dans le quartier de mon calme. Au bout de 6 mois à peine, j'ai emménagé à deux pas du centre-ville. C'est très simple de trouver un logement ici. Ça se fait en quelque jour. Comment a-t-il trouvé ton premier appartement ? Avant de quitter la France, sur un site internet, regroupant les annonces de collocation. Mais je conseille de chercher sur place. Il y a tout ce qu'il faut pour trouver facilement. On peut découvrir le quartier, voir si les pièces sont spacieuses, lumineuses, et surtout bien incinorisées. Ce n'était pas le cas de mon premier logement, malgré le nom de quartier.",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Parce qu’elles étaient difficiles à mettre en œuvre."
+        },
+        {
+          "option": "B",
+          "text": "Parce qu’elles ignoraient la particularité des contextes."
+        },
+        {
+          "option": "C",
+          "text": "Parce qu’elles avaient lieu tôt dans l’année scolaire."
+        },
+        {
+          "option": "D",
+          "text": "Parce qu’elles proposaient des exercices complexes."
+        }
+      ],
+      "audioFile": "test-2_q27.mp3",
+      "correctAnswer": "C",
+      "transcript": "Dans toutes les écoles primaires de France, 815.910 élèves du cours élémentaire vont passer des évaluations nationales en français et mathématiques. Alors ces évaluations nationales sont élus-t-il ? L'évaluation est un acte quotidien pour tous les enseignants. Là, c'est une évaluation institutionnelle que propose le ministère de l'Éducation nationale. Ça a déjà été effectué au mois de janvier pour les élèves du qu'au moyen et, à l'époque, on l'avait d'ailleurs fortement critiqué puisque c'était une évaluation qui intervenait au mois de janvier, alors qu'une grande partie des programmes n'avaient pas été effectuées. Pour quelle raison ces évaluations ont allé t'écritiquer ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’état actuel de la biodiversité."
+        },
+        {
+          "option": "B",
+          "text": "L’existence de plantes menaçantes."
+        },
+        {
+          "option": "C",
+          "text": "La découverte de nouvelles espèces menacées."
+        },
+        {
+          "option": "D",
+          "text": "Le rôle de l’ONU dans la préservation des espèces."
+        }
+      ],
+      "audioFile": "test-2_q28.mp3",
+      "correctAnswer": "A",
+      "transcript": "Si les normales que des espèces apparaissent et disparaissent au gré de l'évolution, il est par contre inédit qu'une seule espèce, la nôtre, mettent en danger l'existence de l'ensemble du vivant. Les spécialistes sont en effet une anime pour dire que la biodiversité est aujourd'hui menacée par les activités humaines. Une récent étude britannique estime ainsi qu'une plante sur 5 dans le monde est menacée. L'ONU affirme de son côté que le rythmanuel des disparitions des espèces est désormais sans foi plus élevé que ce qu'il devrait être naturellement. Il y a donc pure gens à réagir pour préserver la vie sur terre et préserver l'existence de notre propre espèce. Quel est le sujet de cette émission ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’apprendre à élaborer des itinéraires de visites."
+        },
+        {
+          "option": "B",
+          "text": "D’expérimenter une manière différente de voyager."
+        },
+        {
+          "option": "C",
+          "text": "De découvrir des adresses d’hôpital à l’étranger."
+        },
+        {
+          "option": "D",
+          "text": "De participer à des actions de solidarité internationale."
+        }
+      ],
+      "audioFile": "test-2_q29.mp3",
+      "correctAnswer": "B",
+      "transcript": "Imagine pouvoir faire le tour du monde sans avoir appellé pour te loger. Imagine partagé des cultures différentes avec des guides personnalisés, totalement gratuit. Arrête d'imaginer, ça existe. Depuis l'an 2000, près de 300 000 personnes l'ont fait, à bon marché, et hors des circuits touristiques programmés grâce à l'hospitalité des membres d'un réseau social qui s'étend sur les 5 continents. Son fondateur, j'ai étudié en allemand de 22 ans, assure que l'objectif final est de promouvoir la paix par les changements interculturels.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À classer les établissements selon un taux de performance."
+        },
+        {
+          "option": "B",
+          "text": "À communiquer sur les progrès de l’élève dans chaque matière."
+        },
+        {
+          "option": "C",
+          "text": "À créer une échelle lisible de classification des élèves."
+        },
+        {
+          "option": "D",
+          "text": "À susciter chez l’élève l’envie de devenir le meilleur de la classe."
+        }
+      ],
+      "audioFile": "test-2_q30.mp3",
+      "correctAnswer": "C",
+      "transcript": "Les faits sur la pantissage effèbent, mais les notes ont d'autres refonctions. La serva disibilisée les hiérarchies à l'intérieur de la classe servent à savoir exactement à quel niveau se trouve les élèves. Donc, ils donnent une indication préclère. Ensuite, elles permettent de faire le trip en termes de re-doulement ou d'orientation. Et elles permettent aussi d'objectification et rééfication du aisement qu'on donne de l'élève, par exemple lorsqu'on communique les résultats au parent. C'est numérique, c'est vrai, c'est... C'est objectif. C'est objectif.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la législation en vigueur."
+        },
+        {
+          "option": "B",
+          "text": "De la paye des employés."
+        },
+        {
+          "option": "C",
+          "text": "Du bon vouloir du client."
+        },
+        {
+          "option": "D",
+          "text": "Du type d’établissement."
+        }
+      ],
+      "audioFile": "test-2_q31.mp3",
+      "correctAnswer": "C",
+      "transcript": "– Bonjour. Alors voilà ma question. Je voudrais savoir comment fonctionne le système des pourbois au Québec, car cela va rire beaucoup d'un pays à l'autre. Est-ce obligatoire ou non ? – Eh bien, c'est une chose courante chez nous de laisser une somme d'argent avec quelqu'un pour le remercier de ses bons services, car le service n'est pas inclus dans le salaire du personnel. Et comment calcultons la somme d'argent qu'on doit laisser ? – En général, on doit laisser entre 15 et 20 % de la somme indiquée sur la facture. – C'est une vraie gymnastique alors au moment de payer. – Non, pas vraiment. Nous autres québécois, on est habitués à ce système. Ça se fait presque automatiquement. – De quoi dépend le montant du pourboire au Québec ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle concerne de moins en moins d’articles."
+        },
+        {
+          "option": "B",
+          "text": "Elle est maîtrisée grâce aux contrôles."
+        },
+        {
+          "option": "C",
+          "text": "Elle met en danger le marché du travail."
+        },
+        {
+          "option": "D",
+          "text": "Elle se concentre sur des objets précieux."
+        }
+      ],
+      "audioFile": "test-2_q32.mp3",
+      "correctAnswer": "C",
+      "transcript": "L'ontant, la copie illégale de produits ne concernait que le domaine du luxe. Aujourd'hui, tous les secteurs de l'économie sont atteints par ce phénomène, pièce automobile, prête à porter, jouets ou encore médicaments. La douane française, à ses i plus de 5 millions d'articles, soit deux fois plus que l'année dernière, et on estime que cette contrefaçon contribue à supprimer 30 000 emplois en France chaque année. Quel constat la journaliste fait-elle sur la contrefaçon ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La télévision touche des droits importants sur les compétitions."
+        },
+        {
+          "option": "B",
+          "text": "Les comportements machistes perdurent dans l’univers sportif."
+        },
+        {
+          "option": "C",
+          "text": "Les fédérations sont souvent impliquées dans des scandales."
+        },
+        {
+          "option": "D",
+          "text": "Les grandes équipes concentrent la majorité des financements."
+        }
+      ],
+      "audioFile": "test-2_q33.mp3",
+      "correctAnswer": "B",
+      "transcript": "Le monde bouge par tout relentement, c'est vraiment une bouge même quand on parle de sport féminin, non que nous une célébrion depuis longtemps nos champions, une médaïdor aux géos n'a pas de sexe, c'est une médaïdor pour la France un point c'est tout, mais dès qu'il s'agit de s'intéresser à l'actualité des équipes féminines de sport collectif et de retransmettre leurs compétitions, bah là les médias ont souvent tendance à détourner caméras et micro et quand on scrute d'un peu près les instances dirigeant des clubs et des défédérations, là encore beaucoup de test austéron et encore bien peu de parité.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un aménagement territorial en fonction des données météorologiques."
+        },
+        {
+          "option": "B",
+          "text": "Un programme de réduction des différentes sources de pollution."
+        },
+        {
+          "option": "C",
+          "text": "Une analyse comparative entre les modes de vie citadins et ruraux."
+        },
+        {
+          "option": "D",
+          "text": "Une proposition de prévention renforcée des grands cataclysmes."
+        }
+      ],
+      "audioFile": "test-2_q34.mp3",
+      "correctAnswer": "A",
+      "transcript": "Dans le cadre du crâde, je coordonne un projet de recherche justement sur l'adaptation du milieu urbain au changement climatique. L'adaptation, ça veut dire non pas la ténuation nécessairement des gaz à effet de serre mais plutôt puisque le climat change, il faut s'y adapter, il faut voir à ce que la ville s'y adapte pour anticiper les changements plutôt qu'il réagir et avoir à payer pour tout ce que ça veut dire comme Brie et catastrophe et désorganisation des structures à action. Alors ce qu'on fait nous c'est depuis trois ans on met une démarche participative pour savoir sur quoi se fondez pour justement planifier l'adaptation. Sur quoi porte le projet de recherche mentionné par l'intervenant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De l’absurdité qu’il y a valorisé leur manque de culture scientifique."
+        },
+        {
+          "option": "B",
+          "text": "De la nécessité de mieux défendre les acquis de la culture classique."
+        },
+        {
+          "option": "C",
+          "text": "Du besoin qu’ont les mathématiciens d’avoir une culture générale."
+        },
+        {
+          "option": "D",
+          "text": "Du refus des valeurs humanistes par les milieux scientifiques."
+        }
+      ],
+      "audioFile": "test-2_q35.mp3",
+      "correctAnswer": "A",
+      "transcript": "On l'a dit la culture générale, sur des fourmes, mais en plus, c'est à l'effet d'ignorer les sciences. Ça, c'est assez facile à faire comme constat. Oui, assez facile à faire comme constat, mais ce qui est déplorable, c'est que ces points incorporés, c'est-à-dire ils me sentent. C'est-à-dire qu'on peut très bien aujourd'hui se prétendre cultiverie et les gens qui parlent de culture générale sont très souvent les outspikements des humanistes, comme de culture littéraires, à être cultiver sans avoir de connaissance scientifique. Et j'ai même jusqu'à dire, pis en méprisant, on trouve un que ça pose absolument pour problème de ne pas avoir des cultures scientifiques ou pour faire un exemple que j'aime beaucoup en ce ventin de rien connaître ou mathématiques. Et là, je pense que c'est une profonde erreur, et puis le livre se veut une défense passionnée, je vous ferais dire, de l'importance d'incorporer une notion de culture scientifique. Pour l'auteur, de quoi les gens cultiver doivent-ils se rendre compte ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ses créations sont très romantiques."
+        },
+        {
+          "option": "B",
+          "text": "Ses décors sont créés par des artistes américains."
+        },
+        {
+          "option": "C",
+          "text": "Ses membres sont d’origines variées."
+        },
+        {
+          "option": "D",
+          "text": "Ses spectacles sont donnés dans des sites insolites."
+        }
+      ],
+      "audioFile": "test-2_q36.mp3",
+      "correctAnswer": "D",
+      "transcript": "Au milieu des années 1970, à Grenoble, un étudiant des boussards se convertit à la danse par un mou pour une danseuse qui deviendra sa muse et sa compagne. Après avoir suivi pendant deux ans les cours de Murf Scalingham à New York, il crée un 1979 le groupe Émile Du Bois. Groupes, tribus, ordres, indésordres qui investit des lieux de la ville où on ne s'attendait pas à voir de la danse. Ici une vide, car four, park, gymnase, les lieux ne sont pas attendus et cette danse là encore moins. Quel est la particularité du groupe Émile Du Bois ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De consulter un médecin psychothérapeute."
+        },
+        {
+          "option": "B",
+          "text": "D’attendre que le temps ait fait son œuvre."
+        },
+        {
+          "option": "C",
+          "text": "De prescrire un traitement médicamenteux."
+        },
+        {
+          "option": "D",
+          "text": "D’informer les utilisateurs sur leurs dangers."
+        }
+      ],
+      "audioFile": "test-2_q37.mp3",
+      "correctAnswer": "D",
+      "transcript": "Voilà, la question principal, c'est de savoir si on va médicaliser la crise d'adolescence ou pas sachant qu'aujourd'hui le symptôme principal de la crise d'adolescence chez le garçon, c'est le jeu vidéo excessive ou l'internet excessive. Donc si on dit addiction, on le médicalise et ça veut dire tôt ou târes, pas seulement des psychothérapies, mais des chimieaux terapies pour tous les adolescents joueurs, alors qu'on sait encore une fois d'expérience que 99% arrête de jouer à 17 ou 18 ans, parce qu'ils ont fini leur crise d'adolescence qui sont plus en révoltes contre les parents, qui sont soucieux de s'intégrer à la société et d'avoir une activité professionnelle. Donc la adolescence on la compagne, voilà, ne la pathologisons pas et je suis bien compte, la Calumine Metsin et puis cette position. Que préconise ce spécialiste face à l'angouement des jeunes pour les jeux vidéo ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la tranquillité et de l’intimité."
+        },
+        {
+          "option": "B",
+          "text": "Des facilités de réservation."
+        },
+        {
+          "option": "C",
+          "text": "Un contrat privilégié avec son hôte."
+        },
+        {
+          "option": "D",
+          "text": "Un tarif intéressant toute l’année."
+        }
+      ],
+      "audioFile": "test-2_q38.mp3",
+      "correctAnswer": "A",
+      "transcript": "Ouvrir une chambre d'autre, c'est d'abord opté pour un mode de vie bien particulier où vous partagez la vie de votre quotidien avec des gens de passage, soit toute l'année ou une partie de l'année et c'est une formule conviviale qui a du succès puisqu'on en compte plus de 110 000 en France. Est-ce qu'il y a moins de contraintes pour les gîtres euro ? Oui, tout à fait. Si vous êtes moins disponibles, le gîtreural, pour cela, il vous suffit d'être là à l'arriver au départ des vacanciers. Et en fait, il pose au contraire un logement qui est vraiment indépendamment du vôtre qui est généralement situé à proximité de celui du propriétaire. Mais où le vaconciet va s'éjorner en toute autonomie pendant la semaine ou pour le week-end ? Que peut-on offrir un propriétaire de gît rural ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’absence de temps morts."
+        },
+        {
+          "option": "B",
+          "text": "L’ennui des distractions."
+        },
+        {
+          "option": "C",
+          "text": "L’insuffisance de repos."
+        },
+        {
+          "option": "D",
+          "text": "Le manque d’action."
+        }
+      ],
+      "audioFile": "test-2_q39.mp3",
+      "correctAnswer": "C",
+      "transcript": "On part du principe que nos vies contemporaines étant ce qu'elles sont peu à peu si on y prend pas garde, vont être expulsés de nos journées, tous les temps, de datantes, de non-action. On est sans arrêt soit entre nous en cachés dans des actions, faire des choses avec nos mains ou avec notre cerveau, soit nous nous reposons dans des distractions. On regarde sur la démessage sur Internet, on écoute de la musique, on se passe un film et à aucun moment notre cerveau n'entre sur un mode très simple qui est d'être là, conscient que je suis vivant, conscient que j'appartiens à un ordre naturel et juste contemplé et ressentir ce phénomène.",
+      "repeatedCount": 2
+    }
+  ]
+}

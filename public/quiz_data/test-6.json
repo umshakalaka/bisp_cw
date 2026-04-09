@@ -1,0 +1,1020 @@
+{
+  "testNumber": "6",
+  "testUrl": " /comprehension-oral-test-6/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q1.mp3",
+      "correctAnswer": "A",
+      "transcript": "Ah, je peux ma soeur ici ? B, mon chien peut venir avec moi ? C'est, qu'en passe le prochain bus ? D, vous me donnez un ticket ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q2.mp3",
+      "correctAnswer": "B",
+      "transcript": "A. Bravo aux cuisiniers. C'est délicieux. B. Je voudrais une table près de la fenêtre. C. Un autre café, s'il vous plaît. D. Vous pouvez garder la monnaie.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q3.mp3",
+      "correctAnswer": "A",
+      "transcript": "Vous pouvez fermer la porte, s'il vous plaît. A Bien sûr. B C'est vrai? C Très souvent. D Merci bien.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q4.mp3",
+      "correctAnswer": "D",
+      "transcript": "Excusez-moi, je suis perdu. Je veux aller à la mérie. Ah ! Oui, allez-y. C'est ouvert maintenant. B. Oui, attendez. Elle va bientôt arriver. C. Oui, cherchez dans la bibliothèque. D. Oui. Prenez la première rue à droite.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q5.mp3",
+      "correctAnswer": "B",
+      "transcript": "Bonjour, docteur. Bonjour, monsieur Moulin. Assaye-vous. Quel est le problème? Ah! Il fait très chaud. B. J'ai mal ou ventre? C. Je cherche mes clés. D. Mon téléphone est cassé.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q6.mp3",
+      "correctAnswer": "A",
+      "transcript": "J'ai trouvé un nouveau restaurant au réserve une table pour deux à midi. Tu as d'accord ? Ah ! Désolé, je mange avec mes collègues. B. Désolé, je ne peux pas t'aider. C. Désolé, je préfère le menu à 18 euros. D. D. Désolé. Je te réponde dans la soirée.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q7.mp3",
+      "correctAnswer": "C",
+      "transcript": "Mon neveu vient d'avoir 5 ans. Quel cadeau est-ce que je peux lui offrir ? Ah, ce jouet est beaucoup trop cher. B, c'est un très joli prénom. C'est, pose la question à ses parents ? D, pourquoi pas, c'est une bonne idée.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q8.mp3",
+      "correctAnswer": "B",
+      "transcript": "Dimanche il fera bous. J'aimerais bien faire un peu de sport. Tu veux faire du vélo avec moi ? Ah, attends, je prends mes lunettes de soleil. B, bonne idée ? On pourra aller en forêt ? C'est, c'est d'accord, j'arrive tout de suite. D, quel dommage ? Demain c'est fermé ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q9.mp3",
+      "correctAnswer": "A",
+      "transcript": "Salut, c'est le vie, ça va ? T'as l'air fatigué. Et quand t'es ce que tu pars en vacances ? Ah, j'ai mon vol, mardi prochain. B, je reste cinq jours sur place. C'est, je vais visiter l'Italie. D, je voyage avec mes collègues.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": ""
+        },
+        {
+          "option": "B",
+          "text": ""
+        },
+        {
+          "option": "C",
+          "text": ""
+        },
+        {
+          "option": "D",
+          "text": ""
+        }
+      ],
+      "audioFile": "test-6_q10.mp3",
+      "correctAnswer": "D",
+      "transcript": "Bonjour Yasin ! Tu m'en jolisais aujourd'hui ? Ah ! Oui ! J'adore les légumes ! B ! Oui ! Je peux dîner avec toi ! C ! Oui ! Je préfère manger chez moi ! D ! Oui ! Je vais à la cantine !",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "À l’opéra."
+        },
+        {
+          "option": "B",
+          "text": "Au cabaret."
+        },
+        {
+          "option": "C",
+          "text": "Au cinéma."
+        },
+        {
+          "option": "D",
+          "text": "Au théâtre."
+        }
+      ],
+      "audioFile": "test-6_q11.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour, je voudrais réserver deux places pour le film Négéternel à 20 heures. Où va la femme ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’acheter le programme."
+        },
+        {
+          "option": "B",
+          "text": "De réserver rapidement."
+        },
+        {
+          "option": "C",
+          "text": "De venir en famille."
+        },
+        {
+          "option": "D",
+          "text": "D’être déguisé."
+        }
+      ],
+      "audioFile": "test-6_q12.mp3",
+      "correctAnswer": "B",
+      "transcript": "Je voudrais des informations sur le carnival divaire s'il vous plaît. Oui, madame. Que proposez-vous pour de jeunes enfants ? Il y a des animations, des défiler, un concours de sculpture surnage, en réalité, beaucoup choses à faire. D'accord. Voici la brochure avec toutes les informations, mais il faut s'inscrire vite à certaines activités. Les places sont limitées et il y a déjà beaucoup de participants. Quel conseil donne-t-on à cette personne ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle accueille chez elle des lions malades."
+        },
+        {
+          "option": "B",
+          "text": "Elle est la plus jeune vétérinaire de France."
+        },
+        {
+          "option": "C",
+          "text": "Elle sait soigner les animaux sauvages."
+        },
+        {
+          "option": "D",
+          "text": "Elle travaille dans des endroits dangereux."
+        }
+      ],
+      "audioFile": "test-6_q13.mp3",
+      "correctAnswer": "C",
+      "transcript": "Ces patients sont des giraffes, des pandas ou des tigres. Si ils sont malades, c'est-elle que l'on appelle ? Florence est la seule vétérinaire en France capable de tous les aider. Florence, pourquoi avoir choisi de vous s'occuper de ces animaux en particulier ? Toutes petites, j'apprenais les noms des animaux africains et je rêvais de soigner des liens. Ce rêve est devenue réalité. Dans quels endroits travaillez-vous ? J'interviens dans les eaux, les cirques ou les parcs animaliers. Quelle est la particularité de Florence ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "En assistant à des concerts."
+        },
+        {
+          "option": "B",
+          "text": "En écoutant des disques."
+        },
+        {
+          "option": "C",
+          "text": "En regardant jouer ses proches."
+        },
+        {
+          "option": "D",
+          "text": "En travaillant dans un club."
+        }
+      ],
+      "audioFile": "test-6_q14.mp3",
+      "correctAnswer": "C",
+      "transcript": "Merci d'accueillir, John Fry. Il s'est fait connaître du public international dans les années 80. John, vous étiez un très jeune saxophoniste à l'époque. Oui. J'avais appris le piano et la trompette. Puis finalement le saxophone grâce à mon père, Alfred. C'était un grand, une légende du jazz de Chicago. J'ai mes parents, il y avait un piano au milieu du salon et j'ai grandi en observant mon père Al et ses deux frères répétaient pour leur groupe. Comment John Fry a-t-il eu envie de devenir musicien ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour contrôler l’état des machines en service."
+        },
+        {
+          "option": "B",
+          "text": "Pour donner une formation aux employés."
+        },
+        {
+          "option": "C",
+          "text": "Pour mettre à jour toutes les applications."
+        },
+        {
+          "option": "D",
+          "text": "Pour réparer des équipements informatiques."
+        }
+      ],
+      "audioFile": "test-6_q15.mp3",
+      "correctAnswer": "D",
+      "transcript": "François, souvenez-vous que la formatitien passera cette après-midi au service comptabilité. Oui, je sais. Pour les deux ordinateurs en panne. Oui. Appelez la comptable pour vérifier qu'elle a bien oté le rendez-vous. Elle est en formation jusqu'à la fin de la semaine. Sur le nouveau logiciel de comptabilité, justement. Elle revient lundi. Demandez à notre stagère d'être présent, alors. Je m'en occupe tout de suite. Pourquoi l'informaticiens vient-il ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aura lieu plus tard dans le semestre."
+        },
+        {
+          "option": "B",
+          "text": "Il évaluera le chapitre des maladies."
+        },
+        {
+          "option": "C",
+          "text": "Il se fera dans le grand amphithéâtre."
+        },
+        {
+          "option": "D",
+          "text": "Il sera corrigé par un enseignant extérieur."
+        }
+      ],
+      "audioFile": "test-6_q16.mp3",
+      "correctAnswer": "A",
+      "transcript": "Tiens Julie, qu'est-ce que tu fais là ? Je viens pour le test de biologie. Tu ne sais pas qu'il a été annulé ? Non, j'étais absent au dernier cours. Pourquoi ce changement ? A cause de la grippe, il y a eu beaucoup d'absence cette semaine. Le prof préfère le faire dans deux semaines. Mais puisque tu es là, accompagne-moi en salbe 14, il y a une conférence intéressante. Qu'apprends-t-on à propos du test de Julie ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Confirmer la date d’un entretien d’embauche."
+        },
+        {
+          "option": "B",
+          "text": "Se renseigner sur les conditions de travail."
+        },
+        {
+          "option": "C",
+          "text": "S’informer sur une formation professionnelle."
+        },
+        {
+          "option": "D",
+          "text": "Vérifier si un courrier est bien arrivé."
+        }
+      ],
+      "audioFile": "test-6_q17.mp3",
+      "correctAnswer": "D",
+      "transcript": "Allô ? Pourrais-je parler aux directeurs des ressources humaines ? Le directeur est actuellement en réunion, mais je peux lui transmettre un message ? Je souhaite savoir s'il a bien reçu ma candidature pour le poste d'ingénieur. Je lui ai envoyé mon CV et mal être de motivation il y a deux semaines et je n'ai pas reçu de réponse. Donnez-moi votre nom s'il vous plaît, et je lui dirai de vous recontacter. Quel est l'objet de cet appel ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a été victime d’un vol."
+        },
+        {
+          "option": "B",
+          "text": "Elle a oublié son passeport."
+        },
+        {
+          "option": "C",
+          "text": "Elle a perdu son sac à main."
+        },
+        {
+          "option": "D",
+          "text": "Elle est tombée dans le métro."
+        }
+      ],
+      "audioFile": "test-6_q18.mp3",
+      "correctAnswer": "A",
+      "transcript": "Madame ! Bonjour, monsieur, on m'a volé mon sac hier dans le métro à la station Mont-Royal. Quelles sont les démarches à suivre pour obtenir un autre passeport rapidement ? Eh bien, tout d'abord nous allons enregistrer votre déclaration et ensuite, il vous faudra aller à l'ambassade de France de Montréal pour leur signaler. D'accord, merci, monsieur. Quel est le problème de cette femme ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les accidents sont importants."
+        },
+        {
+          "option": "B",
+          "text": "Les arrêts sont interdits."
+        },
+        {
+          "option": "C",
+          "text": "Les départs sont nombreux."
+        },
+        {
+          "option": "D",
+          "text": "Les embouteillages sont finis."
+        }
+      ],
+      "audioFile": "test-6_q19.mp3",
+      "correctAnswer": "C",
+      "transcript": "Bonjour à tous, voici des informations sur la circulation et les premiers problèmes ce matin sur les routes de France. Pour le premier week-end des vacances scolaires, il y a beaucoup de monde sur les routes, donc faites très attention quand vous êtes en voiture. Et n'oubliez pas de vous arrêter toutes les deux heures pour faire une pause. Quelle information donne le journaliste ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le nombre d’élèves est en baisse."
+        },
+        {
+          "option": "B",
+          "text": "Les frais de scolarité sont élevés."
+        },
+        {
+          "option": "C",
+          "text": "Leurs programmes sont inadaptés."
+        },
+        {
+          "option": "D",
+          "text": "Leurs financements sont fragilisés."
+        }
+      ],
+      "audioFile": "test-6_q20.mp3",
+      "correctAnswer": "D",
+      "transcript": "Éleine Carrère-Denkoz, votre article nous informe du danger qui menace l'existence et le développement des lycées français de l'étranger. Oui, ces lycées étaient payants. Ils sont devenus gratuites en 2007. Cette décision, ou départ généreuse, se retourne finalement contre les lycées, car les entreprises qui payent elles ne le font plus. C'est l'état seul qui soutient les lycées, donc, quand cela deviendra trop lourd pour l'Etat, il risque de vouloir enfermer certains. Pour Éleine Carrère-Denkoz, quels sont les problèmes des lycées français de l'étranger ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il fait plus beau qu’hier."
+        },
+        {
+          "option": "B",
+          "text": "Il fait plus mauvais qu’hier."
+        },
+        {
+          "option": "C",
+          "text": "Il pleut plus qu’hier."
+        },
+        {
+          "option": "D",
+          "text": "Il y a moins de soleil qu’hier."
+        }
+      ],
+      "audioFile": "test-6_q21.mp3",
+      "correctAnswer": "A",
+      "transcript": "Quel frois ce matin ? Oui, mais au moins il y a du soleil. C'est sûr, à côté d'yère la pluie toute la journée, c'était l'horreur. Oh oui, j'aime mieux ce frois sec ! Quel temps fait-il aujourd'hui ? C'est sûr, c'est sûr, c'est sûr.",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Lui apporter un livre."
+        },
+        {
+          "option": "B",
+          "text": "Lui demande conseil."
+        },
+        {
+          "option": "C",
+          "text": "Lui présenter son travail."
+        },
+        {
+          "option": "D",
+          "text": "Lui proposer une interview."
+        }
+      ],
+      "audioFile": "test-6_q22.mp3",
+      "correctAnswer": "C",
+      "transcript": "Quand j'étais adolescent, j'avais écrit un long poème à George Brassins. J'avais fini de le recopier. Enfin, c'était une espèce de chanson que j'avais fini de recopier dans le bistro en face de l'impasse fleuriment, où il habité. Et j'étais allé lui porter. Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré qu'il n'habite plus là, parce que je ne sais pas ce que je lui aurais raconté. Mais je l'avais écrit. Et je me dis que si un jour j'avais reçu un petit mot de Brassins me disant, j'ai eu lui vos chansons et j'aimerais bien vous en parler. Ça m'a intéressé. Courrez souhaiter cette personne en allant chez George Brassins.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des circuits respectueux de l’environnement."
+        },
+        {
+          "option": "B",
+          "text": "Des formules adaptées à chaque client."
+        },
+        {
+          "option": "C",
+          "text": "Des tarifs plus bas que la concurrence."
+        },
+        {
+          "option": "D",
+          "text": "Des voyages à caractère humanitaire."
+        }
+      ],
+      "audioFile": "test-6_q23.mp3",
+      "correctAnswer": "B",
+      "transcript": "Ils appellent Olivier, en tant que directrice d'une agent de voyage, en quoi votre agent s'était différent des autres. Tout d'abord, je travaille toujours avec des gens qui garantissent le respect des partenaires locaux. Ensuite, je cherche à définir les motivations des personnes qui viennent ne voir, afin de les orienter vers des formules auxquelles ils n'ont pas forcément pensé. En général, après une discussion avec ces personnes sur la destination souhaitée, ils aperçoivent qu'un séjour classique ne coûte pas moins cher qu'un séjour sur mesure. Que propose cet agent ce de voyage ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La création de numéros innovants."
+        },
+        {
+          "option": "B",
+          "text": "La renaissance des traditions oubliées."
+        },
+        {
+          "option": "C",
+          "text": "L’introduction des animaux sauvages."
+        },
+        {
+          "option": "D",
+          "text": "L’ouverture de formations artistiques."
+        }
+      ],
+      "audioFile": "test-6_q24.mp3",
+      "correctAnswer": "D",
+      "transcript": "jusqu'en 1974, l'année Wani Fratellini et Pierre-Étèque sont créés la première école de cirque en Europe. Il fallait être né dans une famille pour apprendre ce métier. C'était obligatoire. Mais eux, on voulait justement créer une école pour permettre aux jeunes qui n'étaient pas issus des familles de cirque d'apprendre ce métier du cirque. Depuis, ça s'est énormément professionnalisé. De quelle évolution du monde du cirque parle les intervenants ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Augmenter les espaces se terres cultivables."
+        },
+        {
+          "option": "B",
+          "text": "Moderniser les machines de production agricole."
+        },
+        {
+          "option": "C",
+          "text": "Privilégier une agriculture sans produit chimique."
+        },
+        {
+          "option": "D",
+          "text": "Utiliser des semences génétiquement modifiées."
+        }
+      ],
+      "audioFile": "test-6_q25.mp3",
+      "correctAnswer": "C",
+      "transcript": "Les agronomes travaillent beaucoup sur l'agroécologie. Notre modèle est très dépendant du pétrole et du gaz pour les angrais, le transport des dorés, l'énergie pour l'irrigation et avec un pétrole qui devient plus rare et plus cher, il s'agit donc de trouver des techniques moins gourmandes, comme l'explique Olivier Descuteur, rapporteur spécial des Nations Unies pour la Limentation. Dans beaucoup de zones qui ne sont pas encore développées selon les méthodes agro-industrielles de production, il faut effectivement mettre l'absence sur des pratiques agroécologiques, qui par exemple permettent de recycler les déchets dans le champ pour fertiliser le champ, ou qui permettent de combiner l'agroforestorie avec des cultures alimentaires pour économiser les angrais chimiques grâce à la fertilisation des sols par les arbres. Quel piste est envisagé pour améliorer la production agricole ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La peur de faire de la peine à leur entourage familial."
+        },
+        {
+          "option": "B",
+          "text": "Le confort que leur procure leur structure familiale."
+        },
+        {
+          "option": "C",
+          "text": "Le plaisir de voir leur famille comme ils le souhaitent."
+        },
+        {
+          "option": "D",
+          "text": "L’obligation de soutenir financièrement leur famille."
+        }
+      ],
+      "audioFile": "test-6_q26.mp3",
+      "correctAnswer": "B",
+      "transcript": "A peine à ton le temps de s'habituer à être parent que l'on doit préparer nos enfants à devenir autonome, puis à partir, ce moment où le jeune adulte quitte la maison est difficile, effectivement. Ce moment est difficile, tant pour le parent que pour l'enfant, les adolescents qui ont attendus parfois très longtemps ce temps de liberté, eux-mêmes peuvent se retrouver démunis au moment de franchir la porte de la maison. Aujourd'hui, les jeunes adultes vivent de plus en plus longtemps chez leur reparent. Tout à fait, on a vogue des raisons économiques pour rester à la maison plus longtemps, ceci est parfois lié aussi une question d'immaturité, on est bien à la maison, moment et pas pas près de soins de stupides. Quand même un, où j'ai nourrit l'enchi, exactement. Selon la personne interrogée, qu'est-ce qui retient les jeunes adultes chez leur parent ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils espèrent obtenir une allocation de l’État."
+        },
+        {
+          "option": "B",
+          "text": "Ils voient leur futur de manière positive."
+        },
+        {
+          "option": "C",
+          "text": "Ils comptent sur le soutien de leurs proches."
+        },
+        {
+          "option": "D",
+          "text": "Ils refusent d’habiter chez leurs parents."
+        }
+      ],
+      "audioFile": "test-6_q27.mp3",
+      "correctAnswer": "B",
+      "transcript": "Comment les jeunes français envisagent-ils leur avenir ? La réponse est à lire dans le sondage publié aujourd'hui par le tout nouvel observatoire des jeunes et des familles. 1000 jeunes de 18 à 25 ans et 1000 familles ont été interrogés. Première surprise, les jeunes ont plutôt confiance en l'avenir à 52%. Et même si les difficultés économiques les angoisent, 8 sur 10 estimes qu'ils obtiendront ce qu'ils veulent. Mais les principaux obstacles seront, le travail et le logement. Capron ton sur l'attitude des jeunes français face à leur avenir.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Sa mémoire exceptionnelle."
+        },
+        {
+          "option": "B",
+          "text": "Ses aptitudes au jardinage."
+        },
+        {
+          "option": "C",
+          "text": "Ses origines sociales modestes."
+        },
+        {
+          "option": "D",
+          "text": "Son parcours d’apprentissage."
+        }
+      ],
+      "audioFile": "test-6_q28.mp3",
+      "correctAnswer": "D",
+      "transcript": "Les honnards reçoit une éducation relativement libre, comme l'été, celle de la plupart des villages de son âge, on imagine les honnards aujourd'hui comme un puits de science. Une sorte de grand sage qui très jeune aurait été formée à la culture humaniste traditionnelle, évidemment ça n'est pas le cas. C'est un enfant qui s'est mis en quelque sorte à l'école de la nature, qui scrute, qui observe tout. Il est passionné partout ce qu'il l'entoure et il s'aperçoit vite que le sens de l'observation est peut-être le meilleur des enseignements. Qu'est-ce que les honnards a de particulier ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De devenir entrepreneur en créant son entreprise."
+        },
+        {
+          "option": "B",
+          "text": "De s’informer sur les secteurs porteurs d’emplois."
+        },
+        {
+          "option": "C",
+          "text": "De suivre une formation diplômante à l’université."
+        },
+        {
+          "option": "D",
+          "text": "D’élargir sa recherche d’emploi à d’autres domaines."
+        }
+      ],
+      "audioFile": "test-6_q29.mp3",
+      "correctAnswer": "D",
+      "transcript": "Quand un français s'aperçoit que ses compétences ne sont pas en adéquation avec le marché du travail québécois, il commet généralement la même erreur. Plutôt que d'aller chercher une autre expérience en se disant, ce n'est pas grave, je vais peut-être obtenir un poste avec moins de responsabilité, mais je vais chercher à développer de nouvelles compétences en occupant un nouvel emploi dans un secteur différent. Il essaie de retourner à l'université et refaire un certificat. Que conseiller vous alors ? En tant qu'enseignants à l'université, je lui dis, tu pourrais trouver un emploi demain matin. Si tu mises elle sur le développement de tes compétences, plutôt que sur ton bout de papier. Que recommande cette universitaire pour trouver un travail au Québec ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’un appel à projets imaginaires."
+        },
+        {
+          "option": "B",
+          "text": "D’un examen de fin d’études."
+        },
+        {
+          "option": "C",
+          "text": "D’un nouveau plan d’urbanisme."
+        },
+        {
+          "option": "D",
+          "text": "D’une rénovation d’un monument."
+        }
+      ],
+      "audioFile": "test-6_q30.mp3",
+      "correctAnswer": "A",
+      "transcript": "La vieille dame de fer dans tous ces états ou comment les jeunes sont complexes se sont mesurés à cette forme unique qu'est la Tour et Felle. Pour ce concours organisé par la fondation et Felle, adressée aux élèves des écoles d'architecture, la consigne était de rêver. Concevoir un dédifice de très grands de hauteurs sur le champ de mars à Paris, à distance, à coller ou à la place de la Tour et Felle. Trois étudiants suppriment donc carrément la Tour. A la place, ils y construisent un aéroport vertical ou creusent un puits de lumière avec de vaste plateau. D'autres choisissent de la rendre habitable en comblant ses vides par des bêtes de couleur ou la dote d'un jardin suspendu. De quoi traite sur le portage ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’une compétition sportive."
+        },
+        {
+          "option": "B",
+          "text": "D’une croisière maritime."
+        },
+        {
+          "option": "C",
+          "text": "D’une histoire familiale."
+        },
+        {
+          "option": "D",
+          "text": "D’une rencontre amoureuse."
+        }
+      ],
+      "audioFile": "test-6_q31.mp3",
+      "correctAnswer": "C",
+      "transcript": "On fait un petit tour de France, c'est-à-dire qu'on est parti vers le sud, et on s'est arrêté à la rochelle, parce que nos ancêtres viennent de la rochelle. Ils sont partis au 17ème siècle pour le Québec du port de la rochelle, donc on est venu voir le port et essayer de trouver une trace de nos ancêtres. Ce qu'on a commencé par trouver, c'est que c'était plutôt compliqué d'avoir des traces écrites surtout, quand notre ancêtre n'était pas un capitaine de bateau ou quelque chose comme ça. De quoi parle-ce cet intervenant ?",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils nagent en plein air dans la capitale."
+        },
+        {
+          "option": "B",
+          "text": "Ils s’amusent dans un parc d’attractions."
+        },
+        {
+          "option": "C",
+          "text": "Ils se retrouvent à la piscine municipale."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont en vacances au bord de la mer."
+        }
+      ],
+      "audioFile": "test-6_q32.mp3",
+      "correctAnswer": "A",
+      "transcript": "En fait comme on a vite tous le 19 avan en disment de Paris, le canal de l'eau qui est devenu notre espace de baguettes quotidien. Après une journée de travail, généralement on se retrouve au bord du canal, je sens semblent et on se bagne. Aujourd'hui on est entre 15 et 20, à se baigner régulièrement dans le canal de l'eau. On est déjà nettoyant fouchés, qu'on vit de s'amuser, qu'on pas forcément les moyens aussi, partir de Paris. Que font les jeunes parisiens dont parlent ce reportage ?",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la particularité de sa voix."
+        },
+        {
+          "option": "B",
+          "text": "De la reprise d’une œuvre."
+        },
+        {
+          "option": "C",
+          "text": "De sa nouvelle tournée."
+        },
+        {
+          "option": "D",
+          "text": "De son dernier rôle au cinéma."
+        }
+      ],
+      "audioFile": "test-6_q33.mp3",
+      "correctAnswer": "B",
+      "transcript": "C'est une épliquée grande chanson qui est faite dans toute l'histoire de la chanson Franchofone. On a accès à un cour métrage, en fait, c'est même le long métrage à quelques minutes et d'arriver à des peintres tout en universe ou on comprend la complexité du personnage ou on peut mettre dans un contexte spatial où on peut, on a même presque des parfums, on a tout dans cette chanson-là. Donc c'est oui, c'est pour moi, c'est comme si j'avais chanté un grand mède si j'étais en classique J'aurais joué back, j'ai chanté à ce niveau, j'ai chanté cette chanson à la s'invou.",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils consomment plus que la jeune génération."
+        },
+        {
+          "option": "B",
+          "text": "Ils dépensent beaucoup pour leur santé."
+        },
+        {
+          "option": "C",
+          "text": "Ils profitent peu des effets de la croissance."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont à l’origine de créations d’emplois."
+        }
+      ],
+      "audioFile": "test-6_q34.mp3",
+      "correctAnswer": "D",
+      "transcript": "Et plus de 60 ans, ils sont près d'un milliard sur la planète 15 millions en France, et ce nombre à vocation à grossir. Aujourd'hui, les seniors c'est 23% de la population française, bientôt ce sera 30% des seniors qui voyage, qui consomment, qui s'équipe des seniors, dont la santé vacille aussi et qui enle dans la dépendance, un marché juteux pour les entreprises et informidables gissements de croissance et d'emplois qui n'a pas échappé à Michel De Lonnais, la ministre des Géopersonnes âgés. Dans le secteur de l'aide à domicile, on considère qu'il faut 220 000 emplois de plus ici 2020. Accroyable, aucun autre ministère ne peut proposer autant de champs de croissance.",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il considère que le phénomène doit être analysé."
+        },
+        {
+          "option": "B",
+          "text": "Il conteste les méthodes de collecte des données."
+        },
+        {
+          "option": "C",
+          "text": "Il partage la vision catastrophiste des écologistes."
+        },
+        {
+          "option": "D",
+          "text": "Il s’oppose aux décisions du gouvernement."
+        }
+      ],
+      "audioFile": "test-6_q35.mp3",
+      "correctAnswer": "A",
+      "transcript": "20% du bassin artique canadien devenu corrosif pour certains ses habitants. On s'inquiète beaucoup ainsi de l'élargissement de ses fameux zones mortes dans les océans. Là où l'oxygène et la vie se sont retirés. Elles sont particulièrement membresuses, le long de la troisième côte aussi un écanadien, donc le long de la province de la Colombie britannique. De Nigelbert et chercheur scientifique au ministère canadien de Passe et au Céan Canada. Si on lui, il faut savoir dépasser les simplement chètes à l'armiste des journaux, baser souvent sur l'écrit d'alarme des environnements terrestres. Le phénomène des zones mortes ou de l'hypoxie n'est pas nouveau et ce n'est pas obligatoirement une main chose. La preuve en tout cas reste affaire.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils améliorent les facultés d’attention."
+        },
+        {
+          "option": "B",
+          "text": "Ils entravent la liberté de penser."
+        },
+        {
+          "option": "C",
+          "text": "Ils assurent les travaux fastidieux."
+        },
+        {
+          "option": "D",
+          "text": "Ils diminuent les aptitudes cognitives."
+        }
+      ],
+      "audioFile": "test-6_q36.mp3",
+      "correctAnswer": "C",
+      "transcript": "Les nouveaux outils aujourd'hui que nous utilisons aux quotidiens, ce qu'ils ont stimulé de nouvelles intelligences, où est-ce qu'elles ont montés et ce qu'ils ont amouindrés d'autres capacités ? Alors, on peut considérer qu'en effet, les nouveaux outils numériques, par exemple, ordinateurs, robots, font qu'on va déléguer au machine, certaines tâches inservissantes pour l'homme. Ou pour l'homme émoire, par exemple, on est élevé le calcul mentage. C'est un autre aspect, la mémoire, la mémoire c'est le second, c'est que la mémoire est devenu plutôt externe. La mémoire étant externe et finalement, les tâches qui nécessitaient beaucoup de temps, de concentration, de labores plus automatiques, peuvent être déléguées au machine. Donc, il y a un espace de nouveauté.",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le nombre de médiateurs est insuffisant pour répondre à la demande."
+        },
+        {
+          "option": "B",
+          "text": "Les banques influencent les décisions prises par les médiateurs."
+        },
+        {
+          "option": "C",
+          "text": "Les demandeurs trouvent que la procédure est trop longue et compliquée."
+        },
+        {
+          "option": "D",
+          "text": "Quelle que soit la nature du litige, le médiateur n’a qu’un pouvoir consultatif."
+        }
+      ],
+      "audioFile": "test-6_q37.mp3",
+      "correctAnswer": "D",
+      "transcript": "Préspects qui vont la loi de 2001, fait obligation au banque de désigner un médiateur qui est là pour justement tenter de régler les problèmes. Et la suba fait voter à l'époque que les modalités pour saisir le médiateur doivent peut-être préciser dans le relevé de banque et dans le contrat. Donc pour savoir comment saisir le médiateur, il faut lire le relevé de banque où le contrat on doit y avoir toutes les précisions. Le médiateur a deux mois pour rendre un avis, se met qu'un avis, en entendre nous bien, et là, on va disons qu'il y a parfois un petit problème. C'est d'abord peu de client dans le recours au médiateur. Il faudrait être beaucoup plus disons nombreux. Et deuxièmeement, ce sont parfois des renvoyeurs de balte, c'est-à-dire ceux qui s'adresse à eux, on le sentiment qu'ils n'ont pas été compris ni entendu. Quels sont les limites du recours au médiateur lors d'un conflit avec sa banque ?",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les remplacer par des copies de qualité."
+        },
+        {
+          "option": "B",
+          "text": "Les rénover selon les techniques originales."
+        },
+        {
+          "option": "C",
+          "text": "Les reproduire avec des matériaux identiques."
+        },
+        {
+          "option": "D",
+          "text": "Leur substituer des créations contemporaines."
+        }
+      ],
+      "audioFile": "test-6_q38.mp3",
+      "correctAnswer": "D",
+      "transcript": "Jérard Nora, vous vous occupez de la restauration de Monument historique. Comment si prends-t-on lorsqu'il faut refaire des éléments dont il ne reste quasiment aucune trace ? Necesité fait loi en la matière. Lorsqu'une peinture ou un vitre-eye par exemple, on complètement disparu dans une église. Nous n'avons pas d'autre choix que de concevoir une œuvre moderne, selon l'estendard actuel. On ne fait pas un pastiche ou une imitation. Ce serait la pire des choses à faire à un monument. On sait que le faux contaminent le vrai et aujourd'hui, il règne une suspicion sur certains monuments parce qu'on a voulu faire du fou à mauvais éciant, sans avoir le talent de ceux qui créaient les originaux au périod d'entérieure. Quel solution l'experge juge-tile préférable concernant les éléments architecturaux que le temps a détruit ?",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Écoutez le document sonore et la question.\n\nChoisissez la bonne réponse",
+      "answers": [
+        {
+          "option": "A",
+          "text": "La fragilité de l’engagement."
+        },
+        {
+          "option": "B",
+          "text": "La multiplicité des contacts."
+        },
+        {
+          "option": "C",
+          "text": "La pauvreté des échanges."
+        },
+        {
+          "option": "D",
+          "text": "L’absence du face-à-face."
+        }
+      ],
+      "audioFile": "test-6_q39.mp3",
+      "correctAnswer": "A",
+      "transcript": "Dans les relations d'amitié virtuel, bien souvent les liens se créent d'un clic, se défonent d'un clic, il y a une précarité de la relation humaine dans ces résolats. Et puis même aussi dans les rencontres on est appelé à faire sur le mode de l'instantanéité, dans le speed dating ou tout le forme de speed meeting, et qui fait qu'on s'aide à l'infect du moment pour décider si on maintient une relation ou pas et donc tout le cas de caractère durable et vertueux des amitié à l'échelle d'une vie, on peut se poser la question de leur existence à l'avenir. Que regrette l'intervenant dans ce type de relation ?",
+      "repeatedCount": 0
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "testNumber": "18",
+  "testUrl": " /comprehension-ecrite-test-18/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La décoration de ses salles."
+        },
+        {
+          "option": "B",
+          "text": "La lecture d’un roman jeunesse."
+        },
+        {
+          "option": "C",
+          "text": "Une activité à faire en famille."
+        },
+        {
+          "option": "D",
+          "text": "Une rencontre avec un auteur."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q1.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 2,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le bus."
+        },
+        {
+          "option": "B",
+          "text": "Le métro."
+        },
+        {
+          "option": "C",
+          "text": "Le train."
+        },
+        {
+          "option": "D",
+          "text": "Le tramway."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q2.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 3,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Acheter une voiture."
+        },
+        {
+          "option": "B",
+          "text": "Aller chez Anthony."
+        },
+        {
+          "option": "C",
+          "text": "Faire des courses samedi."
+        },
+        {
+          "option": "D",
+          "text": "Travailler à Bordeaux."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q3.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 4,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’acheter du matériel en soldes."
+        },
+        {
+          "option": "B",
+          "text": "De participer à un concours."
+        },
+        {
+          "option": "C",
+          "text": "De rencontre des professionnels."
+        },
+        {
+          "option": "D",
+          "text": "De suivre des cours débutants."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q4.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 5,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’aider à organiser une fête."
+        },
+        {
+          "option": "B",
+          "text": "De devenir membre d’une association."
+        },
+        {
+          "option": "C",
+          "text": "De distribuer des repas gratuits."
+        },
+        {
+          "option": "D",
+          "text": "De participer à un événement sportif."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q5.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 6,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’écrire aux invités."
+        },
+        {
+          "option": "B",
+          "text": "D’organiser la fête."
+        },
+        {
+          "option": "C",
+          "text": "De garder des enfants."
+        },
+        {
+          "option": "D",
+          "text": "De préparer des danses."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q6.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 7,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour changer un horaire."
+        },
+        {
+          "option": "B",
+          "text": "Pour organiser une fête."
+        },
+        {
+          "option": "C",
+          "text": "Pour présenter des élèves."
+        },
+        {
+          "option": "D",
+          "text": "Pour proposer une sortie."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q7.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 8,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Écrire un message."
+        },
+        {
+          "option": "B",
+          "text": "Prendre un billet d’avion."
+        },
+        {
+          "option": "C",
+          "text": "Réserver un hôtel."
+        },
+        {
+          "option": "D",
+          "text": "S’inscrire à un jeu."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q8.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "answers": [
+        {
+          "option": "A",
+          "text": "De donner des cours."
+        },
+        {
+          "option": "B",
+          "text": "De garder des enfants."
+        },
+        {
+          "option": "C",
+          "text": "De rencontre des voisins."
+        },
+        {
+          "option": "D",
+          "text": "De suivre des formations."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q9.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 10,
+      "answers": [
+        {
+          "option": "A",
+          "text": "À acheter sur internet."
+        },
+        {
+          "option": "B",
+          "text": "À choisir ses produits."
+        },
+        {
+          "option": "C",
+          "text": "À noter les magasins."
+        },
+        {
+          "option": "D",
+          "text": "À trouver des recettes."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q10.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 11,
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est la destination préférée des touristes français."
+        },
+        {
+          "option": "B",
+          "text": "De plus en plus de jeunes souhaitent s’y installer."
+        },
+        {
+          "option": "C",
+          "text": "Elle réunit les caractéristiques de deux continents."
+        },
+        {
+          "option": "D",
+          "text": "On y entend des langues du monde entier."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q11.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 12,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’aider des malades."
+        },
+        {
+          "option": "B",
+          "text": "De faire un don."
+        },
+        {
+          "option": "C",
+          "text": "De s’informer à la mairie."
+        },
+        {
+          "option": "D",
+          "text": "De travailler l’été."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q12.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Écrire une pièce."
+        },
+        {
+          "option": "B",
+          "text": "Jouer dans un film."
+        },
+        {
+          "option": "C",
+          "text": "Organiser un concert."
+        },
+        {
+          "option": "D",
+          "text": "Participer à une course."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q13.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 14,
+      "answers": [
+        {
+          "option": "A",
+          "text": "De découvrir une langue."
+        },
+        {
+          "option": "B",
+          "text": "De faire un spectacle."
+        },
+        {
+          "option": "C",
+          "text": "D’envoyer des photos."
+        },
+        {
+          "option": "D",
+          "text": "D’inventer une recette."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q14.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 15,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Écouter des chansons."
+        },
+        {
+          "option": "B",
+          "text": "Gagner des cadeaux."
+        },
+        {
+          "option": "C",
+          "text": "Goûter des recettes."
+        },
+        {
+          "option": "D",
+          "text": "Jouer dans un film."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q15.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 16,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Avoir un logement spacieux."
+        },
+        {
+          "option": "B",
+          "text": "Exercer un travail satisfaisant."
+        },
+        {
+          "option": "C",
+          "text": "Modifier le rythme quotidien."
+        },
+        {
+          "option": "D",
+          "text": "Se rapprocher du monde agricole."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q16.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Sa position géographique."
+        },
+        {
+          "option": "B",
+          "text": "Ses traditions régionales."
+        },
+        {
+          "option": "C",
+          "text": "Son ambiance créative."
+        },
+        {
+          "option": "D",
+          "text": "Son économie stable."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q17.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 18,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils apprennent à se servir correctement des réseaux sociaux."
+        },
+        {
+          "option": "B",
+          "text": "Ils communiquent plus facilement avec l’instituteur."
+        },
+        {
+          "option": "C",
+          "text": "Ils comprennent mieux l’intérêt des apprentissages proposés."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont attentifs après un moment de détente."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q18.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 19,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils améliorent l’efficacité au travail."
+        },
+        {
+          "option": "B",
+          "text": "Ils dérèglent les rythmes biologiques."
+        },
+        {
+          "option": "C",
+          "text": "Ils fluidifient les relations sociales."
+        },
+        {
+          "option": "D",
+          "text": "Ils modifient les aptitudes mentales."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q19.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 20,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il est facile de s’identifier aux personnages."
+        },
+        {
+          "option": "B",
+          "text": "Les lieux de tournage sont authentiques."
+        },
+        {
+          "option": "C",
+          "text": "On y dresse un portrait juste de la société."
+        },
+        {
+          "option": "D",
+          "text": "Son humour fait passer un message sérieux."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q20.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 21,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Découvrir des recettes locales."
+        },
+        {
+          "option": "B",
+          "text": "Entrer en contact avec les gens."
+        },
+        {
+          "option": "C",
+          "text": "Réaliser une opération publicitaire."
+        },
+        {
+          "option": "D",
+          "text": "Vendre des spécialités françaises."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q21.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 22,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle demande des connaissances techniques poussées."
+        },
+        {
+          "option": "B",
+          "text": "Elle empêche les jeunes utilisateurs de se concentrer."
+        },
+        {
+          "option": "C",
+          "text": "Elle masque les problèmes pédagogiques essentiels."
+        },
+        {
+          "option": "D",
+          "text": "Elle sert sans succès d’argument commercial."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q22.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 23,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Bâtir une église identique dans le quartier."
+        },
+        {
+          "option": "B",
+          "text": "Débuter le réaménagement du boulevard."
+        },
+        {
+          "option": "C",
+          "text": "Entreprendre une rénovation du lieu."
+        },
+        {
+          "option": "D",
+          "text": "Réhabiliter les logements sociaux existants."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q23.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 24,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La langue française et l’anglais jouissent d’un statut équitable."
+        },
+        {
+          "option": "B",
+          "text": "Les ligues sportives internationales comptent peu de francophones."
+        },
+        {
+          "option": "C",
+          "text": "Les textes officiels et les règlements sont traduits en langue française."
+        },
+        {
+          "option": "D",
+          "text": "Très peu de francophones occupent des fonctions à responsabilité."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q24.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "answers": [
+        {
+          "option": "A",
+          "text": "S’ils appartiennent à une espèce adéquate."
+        },
+        {
+          "option": "B",
+          "text": "S’ils ont des feuilles persistantes en hiver."
+        },
+        {
+          "option": "C",
+          "text": "S’ils ont été plantés il y a longtemps."
+        },
+        {
+          "option": "D",
+          "text": "S’ils se trouvent loin des zones de logement."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q25.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Augmenter la surface des terres agricoles."
+        },
+        {
+          "option": "B",
+          "text": "Garantir la qualité des aliments pour animaux."
+        },
+        {
+          "option": "C",
+          "text": "Généraliser l’agriculture biologique."
+        },
+        {
+          "option": "D",
+          "text": "Lutter contre la démographie galopante."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q26.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 27,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Améliorer la puissance de la réception."
+        },
+        {
+          "option": "B",
+          "text": "Diminuer les risques sanitaires."
+        },
+        {
+          "option": "C",
+          "text": "Limiter les dépenses de la ville."
+        },
+        {
+          "option": "D",
+          "text": "Respecter les normes internationales."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q27.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 28,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La constitution d’une culture nationale."
+        },
+        {
+          "option": "B",
+          "text": "La stimulation de la croissance économique."
+        },
+        {
+          "option": "C",
+          "text": "L’amélioration des comportements sanitaires."
+        },
+        {
+          "option": "D",
+          "text": "Le développement d’une conscience civique."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q28.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 29,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les changements de climat."
+        },
+        {
+          "option": "B",
+          "text": "Les méthodes de culture."
+        },
+        {
+          "option": "C",
+          "text": "Les oiseaux prédateurs."
+        },
+        {
+          "option": "D",
+          "text": "Les politiques publiques."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q29.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 30,
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’accès universel à des aliments bon marché."
+        },
+        {
+          "option": "B",
+          "text": "L’innovation des procédés de production."
+        },
+        {
+          "option": "C",
+          "text": "Le développement du commerce équitable."
+        },
+        {
+          "option": "D",
+          "text": "Le partage d’expériences traditionnelles."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q30.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’attirer l’attention de l’interlocuteur."
+        },
+        {
+          "option": "B",
+          "text": "D’imaginer des solutions originales."
+        },
+        {
+          "option": "C",
+          "text": "De solliciter davantage la raison."
+        },
+        {
+          "option": "D",
+          "text": "De trouver des réponses rapides."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q31.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 32,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Encourager le dialogue avec le public."
+        },
+        {
+          "option": "B",
+          "text": "Former des acteurs en banlieue."
+        },
+        {
+          "option": "C",
+          "text": "Réaliser une œuvre à plusieurs mains."
+        },
+        {
+          "option": "D",
+          "text": "Sensibiliser à l’égalité des sexes."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q32.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 33,
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est un handicap qui peut se transformer en atout."
+        },
+        {
+          "option": "B",
+          "text": "Il décuple l’ensemble des aptitudes cérébrales."
+        },
+        {
+          "option": "C",
+          "text": "Il est officiellement reconnu comme une maladie."
+        },
+        {
+          "option": "D",
+          "text": "Ses effets touchent plus particulièrement les seniors."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q33.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 34,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Attirer l’attention grâce à un coup de publicité."
+        },
+        {
+          "option": "B",
+          "text": "Concurrencer les autres moyens de locomotion."
+        },
+        {
+          "option": "C",
+          "text": "Multiplier le nombre de souscripteurs par internet."
+        },
+        {
+          "option": "D",
+          "text": "Permettre de voyager extramuros à moindres frais."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q34.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 35,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils se détériorent après un certain temps."
+        },
+        {
+          "option": "B",
+          "text": "Ils sont dangereux pour la santé."
+        },
+        {
+          "option": "C",
+          "text": "Ils sont nuisibles pour l’environnement."
+        },
+        {
+          "option": "D",
+          "text": "Ils sont vendus à des prix élevés."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q35.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 36,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Encadrer le marché du numérique."
+        },
+        {
+          "option": "B",
+          "text": "Prévenir l’addiction aux jeux vidéo."
+        },
+        {
+          "option": "C",
+          "text": "Protéger les enfants des ondes."
+        },
+        {
+          "option": "D",
+          "text": "Restreindre l’impact des écrans."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q36.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 37,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Je ressentais pleinement l’anxiété des bêtes."
+        },
+        {
+          "option": "B",
+          "text": "Je percevais parfaitement la quiétude de cet instant."
+        },
+        {
+          "option": "C",
+          "text": "Je découvrais inopinément un spectacle effrayant et inquiétant."
+        },
+        {
+          "option": "D",
+          "text": "J’éprouvais un sentiment de crainte face à ces troupeaux d’animaux sauvages."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q37.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 38,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle engendre une baisse du rendement du personnel."
+        },
+        {
+          "option": "B",
+          "text": "Elle est en partie prise en charge par les entreprises."
+        },
+        {
+          "option": "C",
+          "text": "Les employés sont attachés à l’origine des aliments."
+        },
+        {
+          "option": "D",
+          "text": "Les salariés ont tendance à la prendre à l’extérieur."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q38.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 39,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il mobilise une zone spécifique du cerveau."
+        },
+        {
+          "option": "B",
+          "text": "Il s’avère plus spontané chez les enfants."
+        },
+        {
+          "option": "C",
+          "text": "Il s’enrichit des connaissances théoriques."
+        },
+        {
+          "option": "D",
+          "text": "Il semble réservé aux esprits imaginatifs."
+        }
+      ],
+      "imageFile": "ecrite-test-18_q39.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    }
+  ]
+}

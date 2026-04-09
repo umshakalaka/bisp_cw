@@ -1,0 +1,334 @@
+.container {
+  width: 100%;
+  max-width: 900px;
+  min-height: calc(100vh - 200px);
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.header h2 {
+  margin-bottom: 8px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.header p {
+  font-size: 15px;
+  opacity: 0.7;
+}
+
+.filterSection {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 12px;
+}
+
+.radioButton {
+  height: auto !important;
+  padding: 12px 24px !important;
+  border-radius: 8px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.emptyCard {
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 70px 40px;
+}
+
+.emptyIcon {
+  font-size: 72px;
+  color: #d9d9d9;
+  margin-bottom: 24px;
+}
+
+.testGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.card {
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.testCard {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.testCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+:global(.dark) .testCardHeader {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.titleSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.testCardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  flex: 1;
+  line-height: 1.4;
+}
+
+.testTypeBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(22, 119, 255, 0.1);
+  color: #1677ff;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+:global(.dark) .testTypeBadge {
+  background: rgba(22, 119, 255, 0.15);
+  color: #4096ff;
+}
+
+.testCardActions {
+  display: flex;
+  gap: 4px;
+}
+
+.testCardMeta {
+  margin-bottom: 18px;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: rgba(0, 0, 0, 0.02);
+  border-radius: 8px;
+}
+
+:global(.dark) .metaRow {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.metaIcon {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.questionsSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.sectionLabel {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  opacity: 0.6;
+}
+
+.questionsList {
+  flex: 1;
+  max-height: 260px;
+  overflow-y: auto;
+  padding: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+.questionsList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.questionsList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.questionsList::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+:global(.dark) .questionsList::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.questionItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+}
+
+:global(.dark) .questionItem {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.questionItem:last-child {
+  margin-bottom: 0;
+}
+
+.questionInfo {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.questionNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  background: rgba(22, 119, 255, 0.1);
+  color: #1677ff;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+:global(.dark) .questionNumber {
+  background: rgba(22, 119, 255, 0.15);
+  color: #4096ff;
+}
+
+.questionDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.questionSource {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.questionText {
+  font-size: 13px;
+  line-height: 1.5;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deleteQuestionBtn {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  flex-shrink: 0;
+}
+
+.questionItem:hover .deleteQuestionBtn {
+  opacity: 1;
+}
+
+.testCardFooter {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.testCardFooter button {
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 16px;
+  }
+
+  .header h2 {
+    font-size: 24px;
+  }
+
+  .testGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .radioGroup {
+    width: 100%;
+  }
+
+  .radioButton {
+    flex: 1;
+    text-align: center;
+  }
+
+  .metaRow {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .deleteQuestionBtn {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "testNumber": "37",
+  "testUrl": " /comprehension-ecrite-test-37/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’acheter un appartement."
+        },
+        {
+          "option": "B",
+          "text": "D’habiter avec quelqu’un."
+        },
+        {
+          "option": "C",
+          "text": "De rencontrer ses voisins."
+        },
+        {
+          "option": "D",
+          "text": "De visiter son quartier."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q1.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour aller visiter un musée"
+        },
+        {
+          "option": "B",
+          "text": "Pour participer à un concours."
+        },
+        {
+          "option": "C",
+          "text": "Pour prendre un café ensemble."
+        },
+        {
+          "option": "D",
+          "text": "Pour voir un événement sportif."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q2.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 3,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aller à une réunion."
+        },
+        {
+          "option": "B",
+          "text": "Déjeuner avec Claudia."
+        },
+        {
+          "option": "C",
+          "text": "S’occuper des enfants."
+        },
+        {
+          "option": "D",
+          "text": "Téléphoner à l’école."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q3.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 4,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aux clients de l’hôtel."
+        },
+        {
+          "option": "B",
+          "text": "Au service de nettoyage."
+        },
+        {
+          "option": "C",
+          "text": "Au directeur de l’hôtel."
+        },
+        {
+          "option": "D",
+          "text": "Aux serveurs du bar."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q4.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 5,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Découvrir la nourriture locale"
+        },
+        {
+          "option": "B",
+          "text": "Gagner un repas traditionnel."
+        },
+        {
+          "option": "C",
+          "text": "Prendre un cours de cuisine."
+        },
+        {
+          "option": "D",
+          "text": "Visiter une ferme française."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q5.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 6,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’écrire aux invités."
+        },
+        {
+          "option": "B",
+          "text": "D’organiser la fête."
+        },
+        {
+          "option": "C",
+          "text": "De garder des enfants."
+        },
+        {
+          "option": "D",
+          "text": "De préparer des danses."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q6.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 7,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Un journal."
+        },
+        {
+          "option": "B",
+          "text": "Un restaurant."
+        },
+        {
+          "option": "C",
+          "text": "Une association."
+        },
+        {
+          "option": "D",
+          "text": "Une école."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q7.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 8,
+      "answers": [
+        {
+          "option": "A",
+          "text": "De la nourriture."
+        },
+        {
+          "option": "B",
+          "text": "Des cadeaux."
+        },
+        {
+          "option": "C",
+          "text": "Des chansons."
+        },
+        {
+          "option": "D",
+          "text": "Des jeux."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q8.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Continuer ses ventes."
+        },
+        {
+          "option": "B",
+          "text": "Déménager à Montélimar."
+        },
+        {
+          "option": "C",
+          "text": "Rencontrer des clients."
+        },
+        {
+          "option": "D",
+          "text": "Téléphoner à Biotopia."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q9.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 10,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La confirmation d’un rendez-vous."
+        },
+        {
+          "option": "B",
+          "text": "La date des évaluations en français."
+        },
+        {
+          "option": "C",
+          "text": "Les résultats scolaires de son élève."
+        },
+        {
+          "option": "D",
+          "text": "L’explication d’une punition donnée."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q10.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 11,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aller à Houston."
+        },
+        {
+          "option": "B",
+          "text": "Prendre un abonnement."
+        },
+        {
+          "option": "C",
+          "text": "Présenter un film."
+        },
+        {
+          "option": "D",
+          "text": "Répondre à un questionnaire."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q11.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’utiliser des crèmes solaires à base de chocolat."
+        },
+        {
+          "option": "B",
+          "text": "De diminuer sa consommation de chocolat."
+        },
+        {
+          "option": "C",
+          "text": "De manger quotidiennement du chocolat."
+        },
+        {
+          "option": "D",
+          "text": "De suivre un traitement de pilules au chocolat."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q12.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 13,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Annuler son achat."
+        },
+        {
+          "option": "B",
+          "text": "Echanger son article."
+        },
+        {
+          "option": "C",
+          "text": "Obtenir une réduction."
+        },
+        {
+          "option": "D",
+          "text": "Rendre le vêtement."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q13.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 14,
+      "answers": [
+        {
+          "option": "A",
+          "text": "le grand nombre de vendeurs ambulants"
+        },
+        {
+          "option": "B",
+          "text": "les dangers des aliments mal conservés."
+        },
+        {
+          "option": "C",
+          "text": "les méfaits des collations après le bain."
+        },
+        {
+          "option": "D",
+          "text": "l’inconscience des enfants imprudents."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q14.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 15,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour diminuer l’empreinte carbone."
+        },
+        {
+          "option": "B",
+          "text": "Pour donner une image moderne de l’Assemblée"
+        },
+        {
+          "option": "C",
+          "text": "Pour étudier plus rapidement les amendements"
+        },
+        {
+          "option": "D",
+          "text": "Pour faire des économies de papier"
+        }
+      ],
+      "imageFile": "ecrite-test-37_q15.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 16,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Améliorer l’environnement professionnel."
+        },
+        {
+          "option": "B",
+          "text": "Éviter des licenciements abusifs."
+        },
+        {
+          "option": "C",
+          "text": "Modifier les termes d’accords obsolètes."
+        },
+        {
+          "option": "D",
+          "text": "Obtenir des créations de postes."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q16.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 17,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les produits sont toujours plus chers."
+        },
+        {
+          "option": "B",
+          "text": "Les frais d’envoi peuvent en augmenter le coût."
+        },
+        {
+          "option": "C",
+          "text": "Les laboratoires offrent souvent des cadeaux sans valeur."
+        },
+        {
+          "option": "D",
+          "text": "Les produits ne sont pas toujours de très bonne qualité."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q17.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 18,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des promotions."
+        },
+        {
+          "option": "B",
+          "text": "Des vacances."
+        },
+        {
+          "option": "C",
+          "text": "Un jeu."
+        },
+        {
+          "option": "D",
+          "text": "Une fête."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q18.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 19,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle a des conséquences négatives sur l’apprentissage."
+        },
+        {
+          "option": "B",
+          "text": "Elle doit être sévèrement sanctionnée durant la formation."
+        },
+        {
+          "option": "C",
+          "text": "Elle est moins bien tolérée dans le domaine scientifique."
+        },
+        {
+          "option": "D",
+          "text": "Elle est sous-estimée en tant que moyen d’amélioration."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q19.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 20,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Créer un site collaboratif de données."
+        },
+        {
+          "option": "B",
+          "text": "Mener une enquête sur les plantes."
+        },
+        {
+          "option": "C",
+          "text": "Organiser des visites de l’herbier."
+        },
+        {
+          "option": "D",
+          "text": "Proposer des cours de botanique."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q20.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 21,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il convient aux enfants d’âge scolaire."
+        },
+        {
+          "option": "B",
+          "text": "Il dérègle l’organisation des élèves."
+        },
+        {
+          "option": "C",
+          "text": "Il est adapté au rythme biologique."
+        },
+        {
+          "option": "D",
+          "text": "Il modifie le moment du coucher."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q21.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 22,
+      "answers": [
+        {
+          "option": "A",
+          "text": "De limiter le gaspillage alimentaire."
+        },
+        {
+          "option": "B",
+          "text": "De livrer des plats dans les entreprises."
+        },
+        {
+          "option": "C",
+          "text": "De soutenir les magasins de proximité."
+        },
+        {
+          "option": "D",
+          "text": "D’organiser des ventes groupées."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q22.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’attirance pour les études."
+        },
+        {
+          "option": "B",
+          "text": "L’appel des pays chauds."
+        },
+        {
+          "option": "C",
+          "text": "Le besoin d’interaction sociale."
+        },
+        {
+          "option": "D",
+          "text": "Le désir de reconnaissance."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q23.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 24,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aux équipes d’universitaires qui travaillent sur la lumière."
+        },
+        {
+          "option": "B",
+          "text": "Aux étincelles produites par des perturbations orageuses."
+        },
+        {
+          "option": "C",
+          "text": "Aux scientifiques qui guettent des signaux dans l’espace."
+        },
+        {
+          "option": "D",
+          "text": "Aux vibrations transmises par des corps extra-terrestres."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q24.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 25,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Malheureux de vivre en province."
+        },
+        {
+          "option": "B",
+          "text": "Persévérant dans ses études."
+        },
+        {
+          "option": "C",
+          "text": "Rebelle à toute forme d’autorité."
+        },
+        {
+          "option": "D",
+          "text": "Respectueux des valeurs de sa famille."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q25.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’afflux des fans de Brassens dans un espace intime."
+        },
+        {
+          "option": "B",
+          "text": "L’intérêt exclusif des visiteurs du cimetière pour Brassens."
+        },
+        {
+          "option": "C",
+          "text": "La situation peu accessible de la tombe de Brassens."
+        },
+        {
+          "option": "D",
+          "text": "Le malentendu sur le lieu où est enterré Brassens."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q26.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 27,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les conséquences d’un régime végétarien."
+        },
+        {
+          "option": "B",
+          "text": "Les doutes sur les méthodes de production."
+        },
+        {
+          "option": "C",
+          "text": "Les effets de l’usage de produits chimiques."
+        },
+        {
+          "option": "D",
+          "text": "Les problèmes causés par la surpopulation."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q27.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 28,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elles gagnent en visibilité dans ce milieu."
+        },
+        {
+          "option": "B",
+          "text": "Elles remportent des compétitions mixtes."
+        },
+        {
+          "option": "C",
+          "text": "Elles sont rabaissées par les hommes."
+        },
+        {
+          "option": "D",
+          "text": "Elles sont victimes d’accidents fréquents."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q28.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 29,
+      "answers": [
+        {
+          "option": "A",
+          "text": "A Elles détruisent les cellules du cerveau."
+        },
+        {
+          "option": "B",
+          "text": "Elles développent la mémoire à court terme."
+        },
+        {
+          "option": "C",
+          "text": "Elles modifient nos processus cognitifs."
+        },
+        {
+          "option": "D",
+          "text": "Elles provoquent la disparition de l’écriture."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q29.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 30,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils finissent par maîtriser l’ensemble des matières"
+        },
+        {
+          "option": "B",
+          "text": "Ils font des efforts dans les autres matières étudiées."
+        },
+        {
+          "option": "C",
+          "text": "Ils négligent les matières trop faciles pour eux"
+        },
+        {
+          "option": "D",
+          "text": "Ils se fixent des objectifs élevés dans ces matières."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q30.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "answers": [
+        {
+          "option": "A",
+          "text": "D’attirer l’attention de l’interlocuteur."
+        },
+        {
+          "option": "B",
+          "text": "D’imaginer des solutions originales."
+        },
+        {
+          "option": "C",
+          "text": "De solliciter davantage la raison."
+        },
+        {
+          "option": "D",
+          "text": "De trouver des réponses rapides."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q31.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 32,
+      "answers": [
+        {
+          "option": "A",
+          "text": "De participer à l’exploration du monde numérique."
+        },
+        {
+          "option": "B",
+          "text": "De restreindre le temps consacré aux jeux vidéo."
+        },
+        {
+          "option": "C",
+          "text": "De sélectionner des contenus adaptés aux enfants."
+        },
+        {
+          "option": "D",
+          "text": "De surveiller la navigation des jeunes sur la toile."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q32.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 33,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Leur donner le goût de l’observation."
+        },
+        {
+          "option": "B",
+          "text": "Leur permettre d’inventer des activités."
+        },
+        {
+          "option": "C",
+          "text": "Leur procurer des jeux éducatifs."
+        },
+        {
+          "option": "D",
+          "text": "Leur proposer des énigmes à résoudre."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q33.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 34,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Convaincre la clientèle cible."
+        },
+        {
+          "option": "B",
+          "text": "Former les spécialistes du secteur."
+        },
+        {
+          "option": "C",
+          "text": "Rentabiliser les projets à venir."
+        },
+        {
+          "option": "D",
+          "text": "Restaurer d’anciens bâtiments."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q34.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 35,
+      "answers": [
+        {
+          "option": "A",
+          "text": "À gagner du temps."
+        },
+        {
+          "option": "B",
+          "text": "À minimiser les aléas."
+        },
+        {
+          "option": "C",
+          "text": "À réduire les frais."
+        },
+        {
+          "option": "D",
+          "text": "À simplifier les procédures."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q35.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 36,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La quasi-absence d’héroïnes."
+        },
+        {
+          "option": "B",
+          "text": "L’appel constant à la violence."
+        },
+        {
+          "option": "C",
+          "text": "L’atténuation des clichés."
+        },
+        {
+          "option": "D",
+          "text": "L’uniformité des scénarios."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q36.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 5
+    },
+    {
+      "questionNumber": 37,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Attirer davantage d’étudiants brillants."
+        },
+        {
+          "option": "B",
+          "text": "Être à la pointe de la technologie."
+        },
+        {
+          "option": "C",
+          "text": "Ouvrir ses cours à un public élargi."
+        },
+        {
+          "option": "D",
+          "text": "Proposer des disciplines inédites."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q37.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 4
+    },
+    {
+      "questionNumber": 38,
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est un accessoire d’élégance masculine."
+        },
+        {
+          "option": "B",
+          "text": "C’est un signe de reconnaissance entre pairs."
+        },
+        {
+          "option": "C",
+          "text": "C’est une coutume en réunion."
+        },
+        {
+          "option": "D",
+          "text": "C’est une marque de courtoisie."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q38.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 39,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il reconnaît ses aspects pratiques."
+        },
+        {
+          "option": "B",
+          "text": "Il remet en cause ses bienfaits."
+        },
+        {
+          "option": "C",
+          "text": "Il s’inquiète de son usage abusif."
+        },
+        {
+          "option": "D",
+          "text": "Il s’émerveille de sa technologie."
+        }
+      ],
+      "imageFile": "ecrite-test-37_q39.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(50px, 1fr));
+  gap: 8px;
+}
+
+.button {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.button.current {
+  border: 2px solid #1890ff;
+  box-shadow: 0 0 8px rgba(24, 144, 255, 0.5);
+}
+
+.button.correct {
+  background-color: #52c41a;
+  border-color: #52c41a;
+  color: white;
+}
+
+.button.correct:hover {
+  background-color: #73d13d;
+  border-color: #73d13d;
+  color: white;
+}
+
+.button.incorrect {
+  background-color: #ff4d4f;
+  border-color: #ff4d4f;
+  color: white;
+}
+
+.button.incorrect:hover {
+  background-color: #ff7875;
+  border-color: #ff7875;
+  color: white;
+}

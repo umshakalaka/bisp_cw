@@ -1,0 +1,942 @@
+{
+  "testNumber": "12",
+  "testUrl": " /comprehension-ecrite-test-12/",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Frapper et entrer."
+        },
+        {
+          "option": "B",
+          "text": "Prendre rendez-vous."
+        },
+        {
+          "option": "C",
+          "text": "Revenir plus tard."
+        },
+        {
+          "option": "D",
+          "text": "Téléphoner."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q1.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 2,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Des cours particuliers."
+        },
+        {
+          "option": "B",
+          "text": "Des jobs pendant le week-end."
+        },
+        {
+          "option": "C",
+          "text": "Des rencontres entre jeunes."
+        },
+        {
+          "option": "D",
+          "text": "Des voyages à l’étranger."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q2.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 3,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il annonce son absence."
+        },
+        {
+          "option": "B",
+          "text": "Il donne un rendez-vous."
+        },
+        {
+          "option": "C",
+          "text": "Il indique son arrivée."
+        },
+        {
+          "option": "D",
+          "text": "Il signale son retard."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q3.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 4,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Apprendre à jouer d’un instrument."
+        },
+        {
+          "option": "B",
+          "text": "Assister à des concerts."
+        },
+        {
+          "option": "C",
+          "text": "Réserver des billets de spectacle."
+        },
+        {
+          "option": "D",
+          "text": "S’inscrire à des animations."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q4.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 5,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle doit partir une journée."
+        },
+        {
+          "option": "B",
+          "text": "Elle propose un déjeuner."
+        },
+        {
+          "option": "C",
+          "text": "Elle souhaite parler à Françoise."
+        },
+        {
+          "option": "D",
+          "text": "Elle veut visiter une entreprise."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q5.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 6,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aller à un anniversaire."
+        },
+        {
+          "option": "B",
+          "text": "Dîner avec son amie."
+        },
+        {
+          "option": "C",
+          "text": "Partir en week-end."
+        },
+        {
+          "option": "D",
+          "text": "Regarder des films."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q6.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 7,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour annoncer un changement."
+        },
+        {
+          "option": "B",
+          "text": "Pour inviter les élèves à une réunion."
+        },
+        {
+          "option": "C",
+          "text": "Pour modifier l’horaire d’un cours."
+        },
+        {
+          "option": "D",
+          "text": "Pour remercier les élèves de 5e B."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q7.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 8,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Beaux."
+        },
+        {
+          "option": "B",
+          "text": "Calmes."
+        },
+        {
+          "option": "C",
+          "text": "Courageux."
+        },
+        {
+          "option": "D",
+          "text": "Joyeux."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q8.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 9,
+      "answers": [
+        {
+          "option": "A",
+          "text": "À des clients."
+        },
+        {
+          "option": "B",
+          "text": "À madame Létourneau."
+        },
+        {
+          "option": "C",
+          "text": "À des élèves."
+        },
+        {
+          "option": "D",
+          "text": "À des employés."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q9.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 10,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Aux élèves."
+        },
+        {
+          "option": "B",
+          "text": "Aux étudiants."
+        },
+        {
+          "option": "C",
+          "text": "Aux parents."
+        },
+        {
+          "option": "D",
+          "text": "Aux professeurs."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q10.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 11,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Non, parce que c’est une réaction normale."
+        },
+        {
+          "option": "B",
+          "text": "Bien sûr ! il existe des médicaments très efficaces."
+        },
+        {
+          "option": "C",
+          "text": "Oui, grâce à des méthodes très simples."
+        },
+        {
+          "option": "D",
+          "text": "Certainement pas. Il est insurmontable."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q11.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 12,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour accueillir des élèves handicapés."
+        },
+        {
+          "option": "B",
+          "text": "Pour favoriser une autre pédagogie."
+        },
+        {
+          "option": "C",
+          "text": "Pour limiter les problèmes de santé."
+        },
+        {
+          "option": "D",
+          "text": "Pour rénover les salles de classe."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q12.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 13,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle demande un remboursement."
+        },
+        {
+          "option": "B",
+          "text": "Elle doit prendre un rendez-vous."
+        },
+        {
+          "option": "C",
+          "text": "Elle souhaite des renseignements."
+        },
+        {
+          "option": "D",
+          "text": "Elle veut faire une réclamation."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q13.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 14,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Échanger son appartement pendant l’été."
+        },
+        {
+          "option": "B",
+          "text": "Louer un appartement meublé de 20 m²."
+        },
+        {
+          "option": "C",
+          "text": "Partager son appartement pour deux mois."
+        },
+        {
+          "option": "D",
+          "text": "Vendre son appartement près de Paris."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q14.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 15,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Demander des informations sur des produits."
+        },
+        {
+          "option": "B",
+          "text": "Passer une commande de produits."
+        },
+        {
+          "option": "C",
+          "text": "Présenter de nouveaux produits."
+        },
+        {
+          "option": "D",
+          "text": "Proposer une dégustation de produit."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q15.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 16,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Baisser les salaires."
+        },
+        {
+          "option": "B",
+          "text": "Créer des emplois."
+        },
+        {
+          "option": "C",
+          "text": "Diviser le travail."
+        },
+        {
+          "option": "D",
+          "text": "Favoriser la recherche."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q16.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 17,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Exposer l’ensemble de ses qualités professionnelles."
+        },
+        {
+          "option": "B",
+          "text": "Faire la preuve de son désir de travailler."
+        },
+        {
+          "option": "C",
+          "text": "Parler avec enthousiasme de ses projets de formations."
+        },
+        {
+          "option": "D",
+          "text": "Parler des emplois qu’on a déjà occupés."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q17.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 18,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Informer sur de nouvelles méthodes éducatives."
+        },
+        {
+          "option": "B",
+          "text": "Montrer la vie de tous les jours d’un jeune couple."
+        },
+        {
+          "option": "C",
+          "text": "Présenter les relations familiales avec humour."
+        },
+        {
+          "option": "D",
+          "text": "Proposer des solutions à des situations de crise."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q18.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 19,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Accéder à la propriété privée."
+        },
+        {
+          "option": "B",
+          "text": "Avoir un mode de vie économique."
+        },
+        {
+          "option": "C",
+          "text": "Participer à la vie associative."
+        },
+        {
+          "option": "D",
+          "text": "Tenter une nouvelle aventure."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q19.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 5
+    },
+    {
+      "questionNumber": 20,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Moderniser les installations anti-pollution."
+        },
+        {
+          "option": "B",
+          "text": "Modifier les circuits de production."
+        },
+        {
+          "option": "C",
+          "text": "Organiser des formations sur le sujet."
+        },
+        {
+          "option": "D",
+          "text": "Responsabiliser les acteurs concernés."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q20.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 21,
+      "answers": [
+        {
+          "option": "A",
+          "text": "À accueillir des artistes ainsi que leurs œuvres."
+        },
+        {
+          "option": "B",
+          "text": "À créer des ateliers d’arts pour les habitants du quartier."
+        },
+        {
+          "option": "C",
+          "text": "À former une nouvelle génération d’artistes."
+        },
+        {
+          "option": "D",
+          "text": "À transformer des ateliers d’artistes en logement."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q21.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 22,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le progrès passe par les nouvelles technologies."
+        },
+        {
+          "option": "B",
+          "text": "L’attrait de la nouveauté est incontournable."
+        },
+        {
+          "option": "C",
+          "text": "L’homme se laisse dominer par la technologie."
+        },
+        {
+          "option": "D",
+          "text": "La technologie est le reflet de la modernité."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q22.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 23,
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’envoi d’un bilan de ses lectures."
+        },
+        {
+          "option": "B",
+          "text": "La fin des modifications sur sa thèse."
+        },
+        {
+          "option": "C",
+          "text": "Le retard pris dans ses recherches."
+        },
+        {
+          "option": "D",
+          "text": "La date de leur prochaine rencontre."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q23.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 24,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il a écrit une œuvre abondante et variée."
+        },
+        {
+          "option": "B",
+          "text": "Il a toujours rêve de devenir médecin."
+        },
+        {
+          "option": "C",
+          "text": "Il est emballé par les histoires d’épouvante."
+        },
+        {
+          "option": "D",
+          "text": "Il peine à écrire depuis quelques temps."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q24.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 25,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Les sports à risque."
+        },
+        {
+          "option": "B",
+          "text": "Le sport sans douleur."
+        },
+        {
+          "option": "C",
+          "text": "Les dangers du sport."
+        },
+        {
+          "option": "D",
+          "text": "Les bienfaits du sport."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q25.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 26,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Découvrir le travail de recherche en laboratoire."
+        },
+        {
+          "option": "B",
+          "text": "Faire découvrir les formations pour devenir ingénieur."
+        },
+        {
+          "option": "C",
+          "text": "Inaugurer l’ouverture d’un campus universitaire."
+        },
+        {
+          "option": "D",
+          "text": "Obtenir des conseils afin de créer une association."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q26.webp",
+      "correctAnswer": "B",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 27,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils alternent les supports selon le type d’activité."
+        },
+        {
+          "option": "B",
+          "text": "Ils hésitent à utiliser les techniques informatiques."
+        },
+        {
+          "option": "C",
+          "text": "Ils optent toujours pour des ouvrages imprimés."
+        },
+        {
+          "option": "D",
+          "text": "Ils tiennent compte des progrès des apprenants."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q27.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 28,
+      "answers": [
+        {
+          "option": "A",
+          "text": "en grande majorité New York."
+        },
+        {
+          "option": "B",
+          "text": "rarement ailleurs qu’à Francfort."
+        },
+        {
+          "option": "C",
+          "text": "en Russie et aux États-Unis."
+        },
+        {
+          "option": "D",
+          "text": "à Paris et partout en Europe."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q28.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 29,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Que sa candidature est sélectionnée."
+        },
+        {
+          "option": "B",
+          "text": "Que sa proposition est acceptée."
+        },
+        {
+          "option": "C",
+          "text": "Que son dossier est examiné."
+        },
+        {
+          "option": "D",
+          "text": "Que son recrutement est retardé."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q29.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 30,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Ils finissent par maîtriser l’ensemble des matières."
+        },
+        {
+          "option": "B",
+          "text": "Ils font des efforts dans les autres matières étudiées."
+        },
+        {
+          "option": "C",
+          "text": "Ils négligent les matières trop faciles pour eux."
+        },
+        {
+          "option": "D",
+          "text": "Ils se fixent des objectifs élevés dans ces matières."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q30.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 31,
+      "answers": [
+        {
+          "option": "A",
+          "text": "C’est la photographie qui est la forme d’art la moins valorisée."
+        },
+        {
+          "option": "B",
+          "text": "Il y a peu d’événements culturels consacrés à la photographie."
+        },
+        {
+          "option": "C",
+          "text": "Les photographies sont commercialisées à bas prix."
+        },
+        {
+          "option": "D",
+          "text": "N’importe qui peut s’improviser photographe."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q31.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 32,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Encourager le dialogue avec le public."
+        },
+        {
+          "option": "B",
+          "text": "Former des acteurs en banlieue."
+        },
+        {
+          "option": "C",
+          "text": "Réaliser une œuvre à plusieurs mains."
+        },
+        {
+          "option": "D",
+          "text": "Sensibiliser à l’égalité des sexes."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q32.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 33,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Elle concerne uniquement les économies fortes."
+        },
+        {
+          "option": "B",
+          "text": "Elle freine l’utilisation de ressources renouvelables."
+        },
+        {
+          "option": "C",
+          "text": "Elle permet le dépassement des normes édictées."
+        },
+        {
+          "option": "D",
+          "text": "Elle ralentit le progrès dans les États émergents."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q33.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 34,
+      "answers": [
+        {
+          "option": "A",
+          "text": "L’extension d’un système de climatisation à tout un quartier."
+        },
+        {
+          "option": "B",
+          "text": "L’installation de parcs sur les toits des bâtiments parisiens."
+        },
+        {
+          "option": "C",
+          "text": "La construction de pistes cyclables au sommet des immeubles."
+        },
+        {
+          "option": "D",
+          "text": "La création de jardins communs pour planter des légumes."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q34.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 35,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il aimerait que sa région soit plus combative et engagée face aux problèmes locaux."
+        },
+        {
+          "option": "B",
+          "text": "Il réclame de nouvelles dispositions tarifaires pour que les factures soient moins élevées."
+        },
+        {
+          "option": "C",
+          "text": "Il s’indigne en estimant que les reproches faits aux consommateurs sont injustifiés."
+        },
+        {
+          "option": "D",
+          "text": "Il trouve inquiétantes les conséquences de la mauvaise gestion des sources d’énergie."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q35.webp",
+      "correctAnswer": "C",
+      "repeatedCount": 1
+    },
+    {
+      "questionNumber": 36,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Il se sentait trop vieux pour les tournées."
+        },
+        {
+          "option": "B",
+          "text": "Il voulait fuir son image d’idole des jeunes."
+        },
+        {
+          "option": "C",
+          "text": "Le public préférait l’écrivain au chanteur."
+        },
+        {
+          "option": "D",
+          "text": "Ses chansons étaient passées de mode."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q36.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    },
+    {
+      "questionNumber": 37,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Le coût social élevé de prise en charge des maladies génétiques."
+        },
+        {
+          "option": "B",
+          "text": "Le développement de traitements curatifs de pathologies génétiques."
+        },
+        {
+          "option": "C",
+          "text": "Le mode de financement de la recherche génétique fondamentale."
+        },
+        {
+          "option": "D",
+          "text": "Les dérives induites par l’amélioration du patrimoine génétique."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q37.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 3
+    },
+    {
+      "questionNumber": 38,
+      "answers": [
+        {
+          "option": "A",
+          "text": "La pratique de la peinture murale a pris naissance à l’ère gallo-romaine."
+        },
+        {
+          "option": "B",
+          "text": "Les archéologues refusent de reconnaître la valeur des graffitis gallo-romains."
+        },
+        {
+          "option": "C",
+          "text": "Les tagueurs d’aujourd’hui se sont inspirés des œuvres gallo-romaines."
+        },
+        {
+          "option": "D",
+          "text": "L’expression picturale populaire existait durant l’époque gallo-romaine."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q38.webp",
+      "correctAnswer": "D",
+      "repeatedCount": 0
+    },
+    {
+      "questionNumber": 39,
+      "answers": [
+        {
+          "option": "A",
+          "text": "Pour découvrir de nouvelles références."
+        },
+        {
+          "option": "B",
+          "text": "Pour posséder une bibliothèque fournie."
+        },
+        {
+          "option": "C",
+          "text": "Pour s’évader vers des horizons lointains."
+        },
+        {
+          "option": "D",
+          "text": "Pour trouver les remèdes à ses maux."
+        }
+      ],
+      "imageFile": "ecrite-test-12_q39.webp",
+      "correctAnswer": "A",
+      "repeatedCount": 2
+    }
+  ]
+}

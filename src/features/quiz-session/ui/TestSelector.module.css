@@ -1,0 +1,207 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  max-width: 700px;
+  width: 100%;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.helpSection {
+  margin-top: 16px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+    border-radius: 8px;
+  }
+}
+
+.titleSection {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.testTypeSection {
+  margin-bottom: 24px;
+}
+
+.radioGroup {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .radioGroup {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.radioCard {
+  height: auto !important;
+  padding: 0 !important;
+  border-radius: 8px !important;
+  border: 2px solid #d9d9d9 !important;
+  transition: all 0.3s ease !important;
+}
+
+.radioCard:hover {
+  border-color: #1890ff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
+}
+
+.radioCard:global(.ant-radio-button-wrapper-checked) {
+  border-color: #1890ff !important;
+  background: linear-gradient(135deg, #e6f7ff 0%, #bae7ff 100%) !important;
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.2);
+}
+
+.radioCard::before {
+  display: none !important;
+}
+
+.radioContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+@media (max-width: 640px) {
+  .radioContent {
+    padding: 16px;
+    gap: 12px;
+  }
+}
+
+.radioIcon {
+  font-size: 32px;
+  color: #1890ff;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 640px) {
+  .radioIcon {
+    font-size: 24px;
+  }
+}
+
+.radioCard:hover .radioIcon {
+  transform: scale(1.1);
+}
+
+.radioCard:global(.ant-radio-button-wrapper-checked) .radioIcon {
+  color: #0050b3;
+}
+
+.radioTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .radioTitle {
+    font-size: 14px;
+  }
+}
+
+.radioSubtext {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .radioSubtext {
+    font-size: 12px;
+  }
+}
+
+.radioCard:global(.ant-radio-button-wrapper-checked) .radioTitle {
+  color: #0050b3;
+}
+
+.radioCard:global(.ant-radio-button-wrapper-checked) .radioSubtext {
+  color: #096dd9;
+}
+
+.selector {
+  margin: 24px 0 20px;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background: var(--bg-secondary, #f5f5f5);
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #e8e8e8);
+}
+
+.toggleIcon {
+  color: var(--color-text-secondary, #8c8c8c);
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.toggleLabel {
+  flex: 1;
+  font-size: 14px;
+  color: var(--color-text, #333);
+  margin: 0;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -12px;
+  margin-bottom: 20px;
+  padding: 0 4px;
+}
+
+.statItem {
+  font-size: 12px;
+  color: var(--color-text-secondary, #8c8c8c);
+}
+
+.statDivider {
+  font-size: 12px;
+  color: var(--color-text-secondary, #bbb);
+}
+
+.globalStatsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  padding: 0 4px;
+  border-top: 1px dashed var(--border-color, #e8e8e8);
+  padding-top: 8px;
+}
+
+.globalStatItem {
+  font-size: 12px;
+  color: var(--color-text-secondary, #8c8c8c);
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 16px;
+}

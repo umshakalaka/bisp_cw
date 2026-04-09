@@ -1,0 +1,50 @@
+.content {
+  display: contents;
+}
+
+.statsCard {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.questionCard {
+  height: fit-content;
+}
+
+.gridCard {
+  height: fit-content;
+  position: sticky;
+  top: 74px;
+}
+
+.questionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+
+  .statsCard {
+    margin-bottom: 16px;
+  }
+}
